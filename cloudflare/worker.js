@@ -773,6 +773,9 @@ export default {
         const patients = Array.isArray(payload.patients) ? payload.patients : [];
         const appointments = Array.isArray(payload.appointments) ? payload.appointments : [];
 
+        // AVISO DE PRIVACIDAD: este registro se almacena en KV en claro para permitir
+        // la sincronización entre escritorio y web. No es un respaldo cifrado de
+        // información sensible; el respaldo cifrado es el archivo .psios exportado.
         const clinicRecord = {
           updatedAt: payload.updatedAt || new Date().toISOString(),
           username: payload.username || 'Profesional Clínico',

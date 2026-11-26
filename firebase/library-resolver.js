@@ -83,48 +83,77 @@ export class LibraryAssetResolver {
   }
 
   /**
+   * Rutas locales empaquetadas en `public/libros`. Se usan prioritariamente en escritorio
+   * para cumplir la regla de "cero consultas a la nube". En web se mapean al mismo nombre
+   * de archivo dentro del bucket R2.
+   */
+  static getLocalPdfPath(item) {
+    if (!item) return '';
+    if (item.localPdfUrl) return item.localPdfUrl;
+    const map = {
+      'eedp-desarrollo-psicomotor': '/libros/ESCALA DE EVALUACION DEL DESARROLLO PSICOMOTOR DE 0-24 MESES.pdf',
+      'nelson-ortiz-escala-abreviada': '/libros/NELSON ORTIZ escala-abreviada-de-desarrollo.pdf',
+      'test-harris-lateralidad': '/libros/TEST DE HARRIS ( OBSERVACIÓN DE LA LATERALIDAD).pdf',
+      'introduccion-psicometria-tornimbeni': '/libros/INTRODUCCIÓN A LA PSICOMETRÍA SILVIA TORNIMBENI EDGARDO PÉREZ FABIÁN OLAZ.pdf',
+      'domjan-aprendizaje-conducta': '/libros/Principios de aprendizaje y conducta - Domjan 9th.pdf',
+      'kaplan-sinopsis-psiquiatria': '/libros/Sinopsis de psiquiatría KAPLAN & SADOCK.pdf'
+    };
+    return map[item.id] || '';
+  }
+
+  static getLocalCoverPath(item) {
+    if (!item) return '';
+    if (item.localCoverUrl) return item.localCoverUrl;
+    const map = {
+      'eedp-desarrollo-psicomotor': '/libros/PORTADA_ESCALA DE EVALUACION DEL DESARROLLO PSICOMOTOR DE 0-24 MESES.png',
+      'nelson-ortiz-escala-abreviada': '/libros/PORTADA_NELSON ORTIZ escala-abreviada-de-desarrollo.png',
+      'introduccion-psicometria-tornimbeni': '/libros/PORTADA_INTRODUCCIÓN A LA PSICOMETRÍA SILVIA TORNIMBENI EDGARDO PÉREZ FABIÁN OLAZ.webp',
+      'domjan-aprendizaje-conducta': '/libros/PORTADA_Principios de aprendizaje y conducta - Domjan 9th.png',
+      'kaplan-sinopsis-psiquiatria': '/libros/PORTADA_Sinopsis de psiquiatría KAPLAN & SADOCK.jpg'
+    };
+    return map[item.id] || '';
+  }
+
+  /**
    * Resuelve la URL óptima para abrir un libro o recurso PDF.
-   * - Si el recurso tiene URL absoluta o está configurado en Cloudflare, conecta a la nube directamente.
-   * - En la app de escritorio, si es local y no requiere nube, usa la ruta empaquetada.
-   * - En web o modo nube, consulta Cloudflare R2 transparente y fluidamente.
+   * - Escritorio: ruta local empaquetada (sin red).
+   * - Web: mismo archivo servido desde Cloudflare R2.
    */
   static resolvePdfUrl(item) {
     if (!item) return '';
 
     const rawUrl = (item.pdfUrl || '').trim();
-    if (!rawUrl) return '';
+    const localPath = this.getLocalPdfPath(item);
+    const r2Bucket = this.getCloudflareR2Url();
 
-    // Si ya es una URL remota directa (Cloudflare R2, CDN, etc.), devolverla directamente
+    if (this.isDesktopApp() && localPath) {
+      return localPath;
+    }
+
     if (rawUrl.startsWith('http://') || rawUrl.startsWith('https://')) {
+      if (this.isDesktopApp() && localPath) return localPath;
       return rawUrl;
     }
 
-    if (item.id === 'test-harris-lateralidad') {
-      const r2Bucket = this.getCloudflareR2Url();
-      return `${r2Bucket}/TEST%20DE%20HARRIS%20(%20OBSERVACI%C3%93N%20DE%20LA%20LATERALIDAD).pdf`;
-    }
-
-    const fileName = rawUrl.split('/').pop();
+    const fileName = (localPath || rawUrl).split('/').pop();
     if (!fileName) return '';
 
-    const r2Bucket = this.getCloudflareR2Url();
+    if (rawUrl.startsWith('http://') || rawUrl.startsWith('https://')) {
+      return r2Bucket ? `${r2Bucket}/${encodeURIComponent(fileName)}` : rawUrl;
+    }
 
-    // Si el item solicita explícitamente Cloudflare o está alojado en la nube
     if (item.cloudHosted || item.preferCloud || item.useCloud) {
       return r2Bucket ? `${r2Bucket}/${encodeURIComponent(fileName)}` : rawUrl;
     }
 
-    // Si es la aplicación instalada en computadora y el archivo está disponible localmente
     if (this.isDesktopApp()) {
       return rawUrl;
     }
 
-    // 1. Servidor Cloudflare R2 (Principal para Web)
     if (r2Bucket) {
       return `${r2Bucket}/${encodeURIComponent(fileName)}`;
     }
 
-    // Por defecto, ruta local relativa
     return rawUrl;
   }
 
@@ -137,19 +166,21 @@ export class LibraryAssetResolver {
   static resolveCoverUrl(item) {
     if (!item) return '';
     const rawUrl = (item.coverImage || item.coverUrl || '').trim();
-    if (!rawUrl) return '';
+    const localPath = this.getLocalCoverPath(item);
+    const r2Bucket = this.getCloudflareR2Url();
 
-    // Si ya es una URL remota directa (Cloudflare R2, CDN, etc.), devolverla directamente
+    if (this.isDesktopApp() && localPath) return localPath;
+
+    if (!rawUrl) return localPath || '';
+
     if (rawUrl.startsWith('http://') || rawUrl.startsWith('https://')) {
+      if (this.isDesktopApp() && localPath) return localPath;
       return rawUrl;
     }
 
-    const fileName = rawUrl.split('/').pop();
+    const fileName = (localPath || rawUrl).split('/').pop();
     if (!fileName) return '';
 
-    const r2Bucket = this.getCloudflareR2Url();
-
-    // Si el item solicita explícitamente Cloudflare o está alojado en la nube
     if (item.cloudHosted || item.preferCloud || item.useCloud) {
       return r2Bucket ? `${r2Bucket}/${encodeURIComponent(fileName)}` : rawUrl;
     }

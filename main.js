@@ -7,6 +7,8 @@ import { LibraryAssetResolver } from './firebase/library-resolver.js';
 import { getStoredFirebaseConfig, setStoredFirebaseConfig } from './firebase/firebase-config.js';
 import { patientCryptoService } from './patient-crypto-service.js';
 import { ADDITIONAL_CLINICAL_CATALOG, ADDITIONAL_DOCS_HTML, setupAdditionalModalListeners } from './clinical-concepts-data.js';
+import { injectAssessmentWidget } from './assessment-widgets.js';
+import { CLINICAL_PROBLEM_OPTIONS, CLINICAL_PROBLEM_DISCLAIMER } from './clinical-problems-data.js';
 
 
 /* ==========================================================================
@@ -1315,9 +1317,8 @@ const LIBRARY_CATALOG = [
     icon: '👶',
     author: 'Soledad Rodríguez, Violeta Arancibia y Consuelo Undurraga',
     badge: 'Instrumento Estandarizado • 92 Páginas',
-    cloudHosted: true,
-    coverImage: 'https://pub-f80b9608d3c840b094f0f3ba5b2599b0.r2.dev/PORTADA_ESCALA%20DE%20EVALUACION%20DEL%20DESARROLLO%20PSICOMOTOR%20DE%200-24%20MESES.png',
-    pdfUrl: 'https://pub-f80b9608d3c840b094f0f3ba5b2599b0.r2.dev/ESCALA%20DE%20EVALUACION%20DEL%20DESARROLLO%20PSICOMOTOR%20DE%200-24%20MESES.pdf',
+    coverImage: '/libros/PORTADA_ESCALA DE EVALUACION DEL DESARROLLO PSICOMOTOR DE 0-24 MESES.png',
+    pdfUrl: '/libros/ESCALA DE EVALUACION DEL DESARROLLO PSICOMOTOR DE 0-24 MESES.pdf',
     areas: ['EVALUACIÓN CLÍNICA', 'PSICOMETRÍA', 'DESARROLLO INFANTIL', 'NEUROPSICOLOGÍA', 'SEMIOLOGÍA', 'ATENCIÓN TEMPRANA'],
     academicAffiliation: 'Psicólogas e Investigadoras de la Pontificia Universidad Católica de Chile • Servicio Nacional de Salud (SNS) • Editorial Galdoc',
     summary: 'Primer instrumento psicométrico estandarizado para la medición del desarrollo psicomotor en lactantes de 0 a 24 meses. Consta de 75 ítems (5 por cada uno de los 15 grupos etarios) que evalúan cuatro áreas fundamentales: Motora (M), Coordinación (C), Lenguaje (L) y Social (S). Incluye la batería completa de prueba, manual detallado de administración, hojas de registro y perfil, tablas de conversión a Coeficiente de Desarrollo (Puntaje Estándar) y criterios de corrección.',
@@ -1434,11 +1435,247 @@ const LIBRARY_CATALOG = [
         ]
       }
     ],
+    chapters: [
+      { title: 'Portada (Pág. 1)', page: 1 },
+      { title: 'Prólogo Primera Edición (Pág. 2)', page: 2 },
+      { title: 'Prólogo Tercera Edición (Pág. 3)', page: 3 },
+      { title: 'Prefacio (Pág. 4)', page: 4 },
+      { title: 'Antecedentes Teóricos (Pág. 6)', page: 6 },
+      { title: 'Descripción de la Escala y Áreas (Pág. 10)', page: 10 },
+      { title: 'Batería de Prueba y Materiales (Pág. 14)', page: 14 },
+      { title: 'Manual de Administración: Ítems 1-25 (Pág. 17)', page: 17 },
+      { title: 'Manual de Administración: Ítems 26-50 (Pág. 22)', page: 22 },
+      { title: 'Manual de Administración: Ítems 51-75 (Pág. 28)', page: 28 },
+      { title: 'Hojas de Registro y Perfil (Pág. 35)', page: 35 },
+      { title: 'Tablas EM/EC a Coeficiente de Desarrollo (Pág. 42)', page: 42 },
+      { title: 'Cálculo de Edad Cronológica y Edad Mental (Pág. 71)', page: 71 },
+      { title: 'Razón EM/EC y Coeficiente de Desarrollo (Pág. 73)', page: 73 },
+      { title: 'Ejemplos de Corrección y Casos Clínicos (Pág. 75)', page: 75 },
+      { title: 'Características Estadísticas (Pág. 80)', page: 80 },
+      { title: 'Confiabilidad y Error de Medición (Pág. 86)', page: 86 },
+      { title: 'Conversión EM/EC a CD (Pág. 87)', page: 87 },
+      { title: 'Bibliografía Básica (Pág. 89)', page: 89 },
+      { title: 'Índice de Materias (Pág. 91)', page: 91 }
+    ],
     details: {
       edition: '3.ª Edición - Editorial Galdoc / Santiago de Chile',
       pages: '92 páginas completas',
       scope: 'Manual de referencia psicométrica y clínica pediátrica para evaluación del lactante de 0 a 24 meses.',
       clinicalGuidance: 'Instrumento clave para el control de salud infantil, pesquisa precoz de rezago o retraso en neurodesarrollo y diseño de programas de estimulación temprana.'
+    }
+  },
+  {
+    id: 'introduccion-psicometria-tornimbeni',
+    title: 'Introducción a la Psicometría',
+    category: 'books',
+    categoryLabel: 'Manual de Psicometría',
+    isBook: true,
+    code: 'LIB-PSI-TOR-01',
+    icon: '📐',
+    author: 'Silvia Tornimbeni, Edgardo Pérez y Fabián Olaz (compiladores)',
+    badge: 'Paidós • 288 Páginas • 1.ª Edición 2008',
+    coverImage: '/libros/PORTADA_INTRODUCCIÓN A LA PSICOMETRÍA SILVIA TORNIMBENI EDGARDO PÉREZ FABIÁN OLAZ.webp',
+    pdfUrl: '/libros/INTRODUCCIÓN A LA PSICOMETRÍA SILVIA TORNIMBENI EDGARDO PÉREZ FABIÁN OLAZ.pdf',
+    areas: ['PSICOMETRÍA', 'EVALUACIÓN CLÍNICA', 'TESTS PSICOMÉTRICOS', 'INVESTIGACIÓN'],
+    academicAffiliation: 'Universidad Nacional de Córdoba • Paidós, Colección Evaluación Psicológica',
+    summary: 'Manual de referencia para la medición psicológica: clasificación de tests, confiabilidad, validez, interpretación de puntuaciones, construcción y adaptación transcultural de instrumentos, teoría clásica de los tests, teoría de respuesta al ítem y análisis psicométricos con SPSS.',
+    topics: [
+      'Problemática de la medición psicológica y reseña histórica',
+      'Clasificación de los tests: ejecución máxima y comportamiento típico',
+      'Confiabilidad, validez e interpretación referida a normas',
+      'Construcción de tests, adaptación transcultural y análisis de ítems',
+      'Teoría clásica de los tests, TRI y análisis con SPSS'
+    ],
+    indexTree: [
+      { part: 'PRIMERA PARTE: Fundamentos de la medición en psicología', page: 19, items: [
+        { title: '1. Problemática de la medición psicológica', page: 19 },
+        { title: '1.2. Psicometría y tests psicológicos', page: 21 },
+        { title: '1.3. Reseña histórica', page: 28 },
+        { title: '2. Clasificación de los tests', page: 39 },
+        { title: '2.1. Tests de ejecución máxima', page: 40 },
+        { title: '2.2. Tests de comportamiento típico', page: 49 }
+      ]},
+      { part: 'SEGUNDA PARTE: Normas técnicas', page: 69, items: [
+        { title: '3. Confiabilidad', page: 71 },
+        { title: '3.4. Dimensiones de la confiabilidad', page: 80 },
+        { title: '3.5. Métodos para verificar la confiabilidad', page: 81 },
+        { title: '4. Validez', page: 101 },
+        { title: '4.3. Utilidad en contextos de clasificación', page: 125 },
+        { title: '5. Interpretación de puntuaciones', page: 137 },
+        { title: '6. Construcción de tests', page: 161 },
+        { title: '6.4. Análisis factorial y de ítems', page: 169 },
+        { title: '7. Adaptación de tests a otras culturas', page: 191 },
+        { title: '7.4. Métodos de adaptación', page: 197 }
+      ]},
+      { part: 'TERCERA PARTE: Teoría de los tests y apéndice', page: 209, items: [
+        { title: '8. Teoría clásica de los tests', page: 209 },
+        { title: '9. Teoría de respuesta al ítem', page: 217 },
+        { title: 'Apéndice: análisis psicométricos con SPSS', page: 245 },
+        { title: '1. Correlación bivariada', page: 246 },
+        { title: '2. Coeficiente alfa de Cronbach', page: 253 },
+        { title: '3. Análisis de regresión múltiple', page: 258 },
+        { title: 'Referencias bibliográficas', page: 269 }
+      ]}
+    ],
+    chapters: [
+      { title: 'Los autores (Pág. 9)', page: 9 },
+      { title: 'Cap. 1: Problemática de la medición (Pág. 19)', page: 19 },
+      { title: 'Cap. 2: Clasificación de los tests (Pág. 39)', page: 39 },
+      { title: 'Cap. 3: Confiabilidad (Pág. 71)', page: 71 },
+      { title: 'Cap. 4: Validez (Pág. 101)', page: 101 },
+      { title: 'Cap. 5: Interpretación de puntuaciones (Pág. 137)', page: 137 },
+      { title: 'Cap. 6: Construcción de tests (Pág. 161)', page: 161 },
+      { title: 'Cap. 7: Adaptación a otras culturas (Pág. 191)', page: 191 },
+      { title: 'Cap. 8: Teoría clásica de los tests (Pág. 209)', page: 209 },
+      { title: 'Cap. 9: Teoría de respuesta al ítem (Pág. 217)', page: 217 },
+      { title: 'Apéndice: análisis con SPSS (Pág. 245)', page: 245 },
+      { title: 'Referencias bibliográficas (Pág. 269)', page: 269 }
+    ],
+    details: {
+      edition: '1.ª Edición, Paidós, Buenos Aires, 2008. ISBN 978-950-12-6085-4',
+      pages: '288 páginas',
+      scope: 'Fundamentos y normas técnicas de la evaluación psicológica y los tests.',
+      clinicalGuidance: 'Obra de consulta obligada al construir, adaptar o interpretar instrumentos psicométricos.'
+    }
+  },
+  {
+    id: 'domjan-aprendizaje-conducta',
+    title: 'Principios de aprendizaje y conducta',
+    category: 'books',
+    categoryLabel: 'Manual de Aprendizaje y Conducta',
+    isBook: true,
+    code: 'LIB-APR-DOM-01',
+    icon: '🧠',
+    author: 'Michael Domjan • Con contribuciones de James W. Grau • Cuaderno de trabajo de Mark A. Krause',
+    badge: 'Cengage Learning • 6.ª Edición • 12 Capítulos',
+    coverImage: '/libros/PORTADA_Principios de aprendizaje y conducta - Domjan 9th.png',
+    pdfUrl: '/libros/Principios de aprendizaje y conducta - Domjan 9th.pdf',
+    areas: ['APRENDIZAJE', 'PSICOTERAPIA CONDUCTUAL', 'PSICOPATOLOGÍA', 'EVALUACIÓN CLÍNICA', 'INVESTIGACIÓN'],
+    academicAffiliation: 'University of Texas at Austin • Traducción: Dra. María Elena Ortiz Salinas (UNAM)',
+    summary: 'Tratado de aprendizaje y conducta que cubre habituación y sensibilización, condicionamiento clásico e instrumental, programas de reforzamiento, control por estímulos, extinción, control aversivo, cognición comparada y modelos animales aplicados a la conducta humana.',
+    topics: [
+      'Conducta provocada, habituación y sensibilización',
+      'Condicionamiento clásico y instrumental: fundamentos y mecanismos',
+      'Programas de reforzamiento y conducta de elección',
+      'Control de la conducta por el estímulo, extinción y control aversivo',
+      'Cognición comparada, memoria y temas especiales'
+    ],
+    indexTree: [
+      { part: 'FUNDAMENTOS', page: 1, items: [
+        { title: '1. Introducción', page: 1 },
+        { title: '2. Conducta provocada, habituación y sensibilización', page: 31 },
+        { title: '3. Condicionamiento clásico: fundamentos', page: 67 },
+        { title: '4. Condicionamiento clásico: mecanismos', page: 103 }
+      ]},
+      { part: 'APRENDIZAJE INSTRUMENTAL Y CONTROL', page: 143, items: [
+        { title: '5. Condicionamiento instrumental: fundamentos', page: 143 },
+        { title: '6. Programas de reforzamiento y conducta de elección', page: 185 },
+        { title: '7. Condicionamiento instrumental: mecanismos motivacionales', page: 219 },
+        { title: '8. Control de la conducta por el estímulo', page: 257 },
+        { title: '9. Extinción de la conducta condicionada', page: 299 },
+        { title: '10. Control aversivo: evitación y castigo', page: 333 }
+      ]},
+      { part: 'COGNICIÓN COMPARADA', page: 375, items: [
+        { title: '11. Cognición comparada I: mecanismos de la memoria', page: 375 },
+        { title: '12. Cognición comparada II: temas especiales', page: 419 }
+      ]}
+    ],
+    chapters: [
+      { title: 'Cap. 1: Introducción (Pág. 1)', page: 1 },
+      { title: 'Cap. 2: Habituación y sensibilización (Pág. 31)', page: 31 },
+      { title: 'Cap. 3: Condicionamiento clásico: fundamentos (Pág. 67)', page: 67 },
+      { title: 'Cap. 4: Condicionamiento clásico: mecanismos (Pág. 103)', page: 103 },
+      { title: 'Cap. 5: Condicionamiento instrumental (Pág. 143)', page: 143 },
+      { title: 'Cap. 6: Programas de reforzamiento (Pág. 185)', page: 185 },
+      { title: 'Cap. 7: Mecanismos motivacionales (Pág. 219)', page: 219 },
+      { title: 'Cap. 8: Control por el estímulo (Pág. 257)', page: 257 },
+      { title: 'Cap. 9: Extinción (Pág. 299)', page: 299 },
+      { title: 'Cap. 10: Control aversivo (Pág. 333)', page: 333 },
+      { title: 'Cap. 11: Cognición comparada I (Pág. 375)', page: 375 },
+      { title: 'Cap. 12: Cognición comparada II (Pág. 419)', page: 419 }
+    ],
+    details: {
+      edition: 'Sexta edición en español, Cengage Learning, ISBN 978-607-481-327-2',
+      pages: '12 capítulos',
+      scope: 'Principios experimentales del aprendizaje y su traslación a la psicoterapia conductual.',
+      clinicalGuidance: 'Base teórica para diseñar intervenciones de exposición, reforzamiento y cambio de conducta.'
+    }
+  },
+  {
+    id: 'kaplan-sinopsis-psiquiatria',
+    title: 'Sinopsis de Psiquiatría',
+    category: 'books',
+    categoryLabel: 'Manual de Psiquiatría Clínica',
+    isBook: true,
+    code: 'LIB-PSI-KAP-01',
+    icon: '🩺',
+    author: 'Benjamin J. Sadock y Virginia A. Sadock',
+    badge: '10.ª Edición • Wolters Kluwer / Lippincott Williams & Wilkins',
+    coverImage: '/libros/PORTADA_Sinopsis de psiquiatría KAPLAN & SADOCK.jpg',
+    pdfUrl: '/libros/Sinopsis de psiquiatría KAPLAN & SADOCK.pdf',
+    areas: ['PSICOPATOLOGÍA', 'SEMIOLOGÍA', 'EVALUACIÓN CLÍNICA', 'PSIQUIATRÍA', 'URGENCIAS'],
+    academicAffiliation: 'Kaplan & Sadock • Sinopsis de Psiquiatría, 10.ª edición',
+    summary: 'Manual psiquiátrico de referencia con clasificación y escalas, exploración clínica, pruebas neuropsicológicas, delirium y demencia, trastornos por sustancias, psicosis, ánimo, ansiedad, somatomorfos, conducta alimentaria, sueño, personalidad, urgencias y psiquiatría infantil y geriátrica.',
+    topics: [
+      'Clasificación en psiquiatría y escalas de evaluación',
+      'Delirium, demencia y trastornos cognitivos',
+      'Trastornos por sustancias, psicosis, ánimo y ansiedad',
+      'Trastornos de la personalidad, del sueño, urgencias y psicoterapias',
+      'Psiquiatría infantil, del adolescente y geriátrica'
+    ],
+    indexTree: [
+      { part: 'FUNDAMENTOS Y EXPLORACIÓN', page: 178, items: [
+        { title: '5. Pruebas de neuropsicología clínica', page: 178 },
+        { title: '8. Signos y síntomas en psiquiatría', page: 272 },
+        { title: '9. Clasificación y escalas de evaluación', page: 284 },
+        { title: '9.2. Escalas de evaluación psiquiátrica', page: 309 },
+        { title: '10. Delirium, demencia y trastornos cognitivos', page: 319 }
+      ]},
+      { part: 'TRASTORNOS DEL ADULTO', page: 381, items: [
+        { title: '12. Trastornos relacionados con sustancias', page: 381 },
+        { title: '13. Esquizofrenia', page: 467 },
+        { title: '14. Otros trastornos psicóticos', page: 498 },
+        { title: '15. Trastornos del estado de ánimo', page: 527 },
+        { title: '16. Trastornos de ansiedad', page: 579 },
+        { title: '17. Trastornos somatomorfos', page: 634 },
+        { title: '20. Trastornos disociativos', page: 665 },
+        { title: '23. Trastornos de la conducta alimentaria', page: 727 },
+        { title: '24. Sueño normal y trastornos del sueño', page: 749 },
+        { title: '27. Trastornos de la personalidad', page: 791 }
+      ]},
+      { part: 'URGENCIAS, TRATAMIENTOS Y PSIQUIATRÍA INFANTIL', page: 897, items: [
+        { title: '34. Medicina psiquiátrica de urgencia', page: 897 },
+        { title: '34.1. Suicidio', page: 897 },
+        { title: '35. Psicoterapias', page: 924 },
+        { title: '36. Terapias biológicas', page: 976 },
+        { title: '37. Psiquiatría infantil: evaluación y exploración', page: 1127 },
+        { title: '43. Trastornos por déficit de atención', page: 1206 },
+        { title: '49. Depresión y suicidio en la niñez y adolescencia', page: 1258 },
+        { title: '56. Psiquiatría geriátrica', page: 1348 }
+      ]}
+    ],
+    chapters: [
+      { title: 'Cap. 9: Clasificación y escalas (Pág. 284)', page: 284 },
+      { title: 'Cap. 10: Delirium, demencia y cognitivos (Pág. 319)', page: 319 },
+      { title: 'Cap. 12: Trastornos por sustancias (Pág. 381)', page: 381 },
+      { title: 'Cap. 13: Esquizofrenia (Pág. 467)', page: 467 },
+      { title: 'Cap. 15: Trastornos del estado de ánimo (Pág. 527)', page: 527 },
+      { title: 'Cap. 16: Trastornos de ansiedad (Pág. 579)', page: 579 },
+      { title: 'Cap. 17: Trastornos somatomorfos (Pág. 634)', page: 634 },
+      { title: 'Cap. 20: Trastornos disociativos (Pág. 665)', page: 665 },
+      { title: 'Cap. 23: Conducta alimentaria (Pág. 727)', page: 727 },
+      { title: 'Cap. 24: Trastornos del sueño (Pág. 749)', page: 749 },
+      { title: 'Cap. 27: Trastornos de la personalidad (Pág. 791)', page: 791 },
+      { title: 'Cap. 34: Urgencia psiquiátrica (Pág. 897)', page: 897 },
+      { title: 'Cap. 43: Trastornos por déficit de atención (Pág. 1206)', page: 1206 },
+      { title: 'Cap. 49: Suicidio infantil y adolescente (Pág. 1258)', page: 1258 },
+      { title: 'Cap. 56: Psiquiatría geriátrica (Pág. 1348)', page: 1348 }
+    ],
+    details: {
+      edition: '10.ª Edición, ISBN 978-1-60547-573-1',
+      pages: 'Capítulos 1-57',
+      scope: 'Referencia clínica psiquiátrica, diagnóstica y terapéutica.',
+      clinicalGuidance: 'Contrastar siempre los criterios aquí resumidos con la edición vigente del manual diagnóstico aplicable.'
     }
   },
   {
@@ -1451,9 +1688,8 @@ const LIBRARY_CATALOG = [
     "icon": "👶",
     "author": "Dr. Nelson Ortiz Pinilla",
     "badge": "Instrumento Estandarizado • 63 Páginas • 0 a 60 Meses",
-    "cloudHosted": true,
-    "coverImage": "https://pub-f80b9608d3c840b094f0f3ba5b2599b0.r2.dev/PORTADA_NELSON%20ORTIZ%20escala-abreviada-de-desarrollo.png",
-    "pdfUrl": "https://pub-f80b9608d3c840b094f0f3ba5b2599b0.r2.dev/NELSON%20ORTIZ%20escala-abreviada-de-desarrollo.pdf",
+    "coverImage": "/libros/PORTADA_NELSON ORTIZ escala-abreviada-de-desarrollo.png",
+    "pdfUrl": "/libros/NELSON ORTIZ escala-abreviada-de-desarrollo.pdf",
     "areas": [
       "DESARROLLO INFANTIL",
       "NEURODESARROLLO",
@@ -2470,8 +2706,7 @@ const LIBRARY_CATALOG = [
     icon: '✋',
     author: 'Albert J. Harris (Harris Tests of Lateral Dominance)',
     badge: 'Test Clínico de Lateralidad • Digital & Físico',
-    cloudHosted: true,
-    pdfUrl: 'https://pub-f80b9608d3c840b094f0f3ba5b2599b0.r2.dev/TEST%20DE%20HARRIS%20(%20OBSERVACI%C3%93N%20DE%20LA%20LATERALIDAD).pdf',
+    pdfUrl: '/libros/TEST DE HARRIS ( OBSERVACIÓN DE LA LATERALIDAD).pdf',
     chapters: [
       { page: 1, title: 'Hoja de Observación y Baremación del Test de Harris' }
     ],
@@ -5352,7 +5587,7 @@ function getHarrisTestDocHtml() {
             <span>📖</span>
             <span>Abrir en Lector PDF</span>
           </button>
-          <a href="https://pub-f80b9608d3c840b094f0f3ba5b2599b0.r2.dev/TEST%20DE%20HARRIS%20(%20OBSERVACI%C3%93N%20DE%20LA%20LATERALIDAD).pdf" target="_blank" download="TEST DE HARRIS ( OBSERVACION DE LA LATERALIDAD).pdf" class="btn-download-physical-pdf" id="btn-harris-download-top" title="Descargar o abrir test original en formato PDF desde Cloudflare R2">
+          <a href="/libros/TEST DE HARRIS ( OBSERVACIÓN DE LA LATERALIDAD).pdf" target="_blank" download="TEST DE HARRIS ( OBSERVACION DE LA LATERALIDAD).pdf" class="btn-download-physical-pdf" id="btn-harris-download-top" title="Descargar o abrir test original en formato PDF desde Cloudflare R2">
             <span class="pdf-pulse-badge">
               <span class="pdf-red-dot"></span>
               <span class="pdf-label-text">PDF</span>
@@ -5676,7 +5911,7 @@ function getHarrisTestDocHtml() {
             <span>📖</span>
             <span>Abrir en Lector PDF</span>
           </button>
-          <a href="https://pub-f80b9608d3c840b094f0f3ba5b2599b0.r2.dev/TEST%20DE%20HARRIS%20(%20OBSERVACI%C3%93N%20DE%20LA%20LATERALIDAD).pdf" target="_blank" download="TEST DE HARRIS ( OBSERVACION DE LA LATERALIDAD).pdf" class="btn-download-physical-pdf" id="btn-harris-download-bottom" title="Descargar o abrir test original en formato PDF desde Cloudflare R2">
+          <a href="/libros/TEST DE HARRIS ( OBSERVACIÓN DE LA LATERALIDAD).pdf" target="_blank" download="TEST DE HARRIS ( OBSERVACION DE LA LATERALIDAD).pdf" class="btn-download-physical-pdf" id="btn-harris-download-bottom" title="Descargar o abrir test original en formato PDF desde Cloudflare R2">
             <span class="pdf-pulse-badge">
               <span class="pdf-red-dot"></span>
               <span class="pdf-label-text">PDF</span>
@@ -6112,19 +6347,18 @@ class LibraryController {
         matchesCat = item.isBook || Boolean(item.pdfUrl) || item.category === 'books';
       } else if (this.currentCategory === 'instrumentos') {
         matchesCat = (item.areas || []).includes('INSTRUMENTOS DEL VIVENCIAR') || 
-          ['la-conciencia', 'la-atencion', 'la-memoria', 'la-orientacion', 'la-inteligencia', 
-           'evaluacion-trastorno-conciencia', 'evaluacion-trastorno-atencion', 'evaluacion-trastorno-memoria', 
-           'evaluacion-trastorno-orientacion', 'evaluacion-trastorno-inteligencia',
+          ['la-conciencia', 'la-atencion', 'la-memoria', 'la-orientacion',
+           'evaluacion-trastorno-conciencia', 'evaluacion-trastorno-atencion', 'evaluacion-trastorno-memoria',
+           'evaluacion-trastorno-orientacion',
            'evaluacion-memoria-inmediata-trabajo', 'evaluacion-memoria-largo-plazo',
            'evaluacion-conciencia-glasgow', 'evaluacion-conciencia-delirium-cam',
            'evaluacion-deterioro-cognitivo-minimental'].includes(item.id);
       } else if (this.currentCategory === 'elementos') {
         matchesCat = (item.areas || []).includes('ELEMENTOS DEL VIVENCIAR') || 
-          ['el-pensamiento', 'evaluacion-trastorno-pensamiento', 'curso-pensamiento', 'evaluacion-curso-pensamiento', 
-           'contenido-delirios', 'evaluacion-contenido-delirios', 'la-sensopercepcion', 'evaluacion-trastorno-sensopercepcion', 
-           'distorsiones-sensoperceptivas', 'evaluacion-distorsiones-sensoperceptivas', 'alucinaciones-enganos', 
-           'evaluacion-alucinaciones-enganos', 'la-afectividad', 'evaluacion-trastorno-afectividad', 
-           'la-psicomotricidad', 'evaluacion-trastorno-psicomotricidad',
+          ['curso-pensamiento', 'evaluacion-curso-pensamiento',
+           'contenido-delirios', 'evaluacion-contenido-delirios',
+           'distorsiones-sensoperceptivas', 'evaluacion-distorsiones-sensoperceptivas', 'alucinaciones-enganos',
+           'evaluacion-alucinaciones-enganos',
            'evaluacion-afectividad-animo', 'evaluacion-riesgo-suicida', 'evaluacion-ansiedad-panico',
            'evaluacion-sintomas-negativos', 'evaluacion-sintomas-obsesivos-ybocs',
            'evaluacion-signos-extrapiramidales', 'evaluacion-mimica-expresion-facial'].includes(item.id);
@@ -6134,14 +6368,11 @@ class LibraryController {
       } else if (this.currentCategory === 'sindromes') {
         matchesCat = (item.areas || []).includes('SÍNDROMES CLÍNICOS') || (item.areas || []).includes('DIAGNÓSTICO SINDROMÁTICO') || 
           ['grandes-sindromes', 'evaluacion-grandes-sindromes', 'conducta-alimentaria', 'evaluacion-conducta-alimentaria', 
-           'control-impulsos', 'evaluacion-control-impulsos', 'el-sueno', 'evaluacion-trastorno-sueno', 
-           'el-lenguaje', 'evaluacion-trastorno-lenguaje', 'evaluacion-consumo-alcohol-cage',
+           'control-impulsos', 'evaluacion-control-impulsos', 'evaluacion-consumo-alcohol-cage',
            'evaluacion-examen-estado-mental-global', 'evaluacion-fobias-ansiedad-social'].includes(item.id);
       } else if (this.currentCategory === 'infancia') {
         matchesCat = (item.areas || []).includes('DESARROLLO INFANTIL') || (item.areas || []).includes('NEURODESARROLLO') || 
-          ['eedp-desarrollo-psicomotor', 'nelson-ortiz-escala-abreviada', 'el-desarrollo-psicomotor', 'evaluacion-desarrollo-psicomotor', 
-           'test-harris-lateralidad', 'eedp-motor-coordinacion', 'evaluacion-eedp-motor-coordinacion', 
-           'eedp-lenguaje-social', 'evaluacion-eedp-lenguaje-social', 'evaluacion-apego-vinculo-infantil',
+          ['eedp-desarrollo-psicomotor', 'nelson-ortiz-escala-abreviada', 'test-harris-lateralidad', 'evaluacion-apego-vinculo-infantil',
            'neurodesarrollo-infantil-ead', 'evaluacion-tamizaje-neurodesarrollo-ead1',
            'coordinacion-visomotriz-fino-adaptativa', 'evaluacion-motricidad-fino-adaptativa-grafismo',
            'lateralidad-esquema-corporal-desarrollo', 'evaluacion-lateralidad-dominancia-infantil'].includes(item.id);
@@ -6653,6 +6884,11 @@ class LibraryController {
           </div>
         `;
       }
+    }
+
+    // Widgets de evaluación puntuables (C-SSRS, Y-BOCS, MMSE, GCS, CAM, CAGE, LSAS, SAS/BARS, alfa de Cronbach)
+    if (this.modalContent) {
+      injectAssessmentWidget(item.id, this.modalContent, window.psiosClinic || this);
     }
 
     // Listener universal para todos los botones de salto a libros con data-book-id
@@ -8247,6 +8483,72 @@ class ClinicalNotebook {
    7. CLINIC CONTROLLER (Pacientes, Citas, Calendario, Reloj y Sidebar)
    ========================================================================== */
 class ClinicController {
+  static escapeHtml(value) {
+    return String(value ?? '')
+      .replaceAll('&', '&amp;')
+      .replaceAll('<', '&lt;')
+      .replaceAll('>', '&gt;')
+      .replaceAll('"', '&quot;')
+      .replaceAll("'", '&#39;');
+  }
+
+  static normalizeDisorder(value) {
+    if (!value) return null;
+    if (typeof value === 'string') {
+      const label = value.trim();
+      return label ? { id: label, label, code: '', category: '' } : null;
+    }
+    const label = String(value.label || value.title || value.name || '').trim();
+    if (!label) return null;
+    return {
+      id: String(value.id || label),
+      label,
+      code: String(value.code || ''),
+      category: String(value.category || value.categoryLabel || '')
+    };
+  }
+
+  static normalizePatient(patient) {
+    if (!patient || typeof patient !== 'object') return patient;
+    const disorders = Array.isArray(patient.disorders)
+      ? patient.disorders.map(ClinicController.normalizeDisorder).filter(Boolean)
+      : [];
+    const known = new Set(disorders.map(d => d.id));
+    if (Array.isArray(patient.assessments)) {
+      patient.assessments = patient.assessments.filter(a => a && typeof a === 'object');
+    } else {
+      patient.assessments = [];
+    }
+    patient.disorders = disorders.filter(d => !known.has(d.id) || (known.delete(d.id), true));
+    if (!patient.updatedAt) patient.updatedAt = patient.createdAt ? new Date(patient.createdAt).toISOString() : new Date().toISOString();
+    return patient;
+  }
+
+  /** Etiquetas clínicas orientativas + fichas clínicas reales del catálogo PsiOS. */
+  getClinicalDisorderOptions() {
+    const all = [
+      ...CLINICAL_PROBLEM_OPTIONS,
+      ...(Array.isArray(LIBRARY_CATALOG) ? LIBRARY_CATALOG : []),
+      ...(Array.isArray(ADDITIONAL_CLINICAL_CATALOG) ? ADDITIONAL_CLINICAL_CATALOG : [])
+    ];
+    const seen = new Set();
+    return all
+      .filter(item => item && item.isClinicalEntity && !item.isEvaluationProtocol && (item.title || item.label))
+      .map(item => ({
+        id: item.id,
+        label: item.label || item.title,
+        code: item.code || '',
+        category: item.categoryLabel || item.category || '',
+        aliases: Array.isArray(item.aliases) ? item.aliases : []
+      }))
+      .filter(item => {
+        if (seen.has(item.id)) return false;
+        seen.add(item.id);
+        return true;
+      })
+      .sort((a, b) => a.label.localeCompare(b.label, 'es', { sensitivity: 'base' }));
+  }
+
   constructor() {
     this.patients = this.loadPatients();
     this.appointments = this.loadAppointments();
@@ -8281,6 +8583,10 @@ class ClinicController {
     this.patientAgeVal = document.getElementById('patient-age-val');
     this.patientPhoneInput = document.getElementById('patient-input-phone');
     this.patientNotesInput = document.getElementById('patient-input-notes');
+    this.patientDisordersSearch = document.getElementById('patient-disorders-search');
+    this.patientDisordersResults = document.getElementById('patient-disorders-results');
+    this.patientDisordersSelected = document.getElementById('patient-disorders-selected');
+    this.patientDisordersDraft = [];
     this.errPatientName = document.getElementById('err-patient-name');
     this.errPatientBirth = document.getElementById('err-patient-birthdate');
     this.btnClosePatient = document.getElementById('btn-close-patient-modal');
@@ -8298,6 +8604,9 @@ class ClinicController {
     this.btnCloseSheetFooter = document.getElementById('btn-close-patient-sheet-footer');
     this.btnSheetNewAppt = document.getElementById('btn-sheet-new-appt');
     this.btnSheetPrint = document.getElementById('btn-sheet-print');
+    this.btnSheetEditDisorders = document.getElementById('btn-sheet-edit-disorders');
+    this.sheetDisorderEditorOpen = false;
+    this.sheetDisorderDraft = [];
     this.activeSheetPatientId = null;
 
     // Lightbox modal for handwritten notes (Modo Pizarra)
@@ -8355,7 +8664,9 @@ class ClinicController {
     this.formImport = document.getElementById('form-import-patients');
     this.importDropzone = document.getElementById('import-dropzone');
     this.inputImportFile = document.getElementById('input-import-file');
+    this.importFileInput = this.inputImportFile;
     this.importSelectedFile = null;
+    this.selectedImportFile = null;
     this.exportScopeAll = document.getElementById('export-scope-all');
     this.exportScopeSingle = document.getElementById('export-scope-single');
     this.exportSingleSelectWrap = document.getElementById('export-single-select-wrap');
@@ -8367,6 +8678,14 @@ class ClinicController {
     this.importPasswordInput = document.getElementById('import-password-input');
     this.errImportFile = document.getElementById('err-import-file');
     this.errImportPwd = document.getElementById('err-import-pwd');
+    this.btnSubmitExport = document.getElementById('btn-submit-export-patients');
+    this.btnSubmitImport = document.getElementById('btn-submit-import-patients');
+    this.exportPassInput = this.exportPasswordInput;
+    this.importPassInput = this.importPasswordInput;
+    this.exportErrorHint = this.errExportPwd;
+    this.importErrorHint = this.errImportPwd;
+    this.exportScopeSingleDesc = document.getElementById('export-scope-single-desc');
+    this.importDoctorBadge = document.getElementById('import-doctor-badge');
 
     // Dashboard metrics & lists
     this.metricTodayCount = document.getElementById('metric-today-count');
@@ -8426,7 +8745,7 @@ class ClinicController {
       const data = localStorage.getItem('psios_patients_v1');
       if (data) {
         const parsed = JSON.parse(data);
-        return parsed.map(p => ({
+        return parsed.map(p => ClinicController.normalizePatient({
           ...p,
           evolutionNotes: Array.isArray(p.evolutionNotes) ? p.evolutionNotes : []
         }));
@@ -8504,22 +8823,28 @@ class ClinicController {
       }
     ];
     // Retornar pacientes de demostración sin persistir en disco para permitir sincronización limpia desde la nube
-    return initial;
+    return initial.map(p => ClinicController.normalizePatient(p));
   }
 
   savePatients(list, syncItem = null) {
-    this.patients = list;
+    const normalized = (Array.isArray(list) ? list : []).map(p => ClinicController.normalizePatient(p));
+    this.patients = normalized;
+    let target = null;
+    if (syncItem && syncItem.id) {
+      target = normalized.find(p => p.id === syncItem.id);
+      if (target) target.updatedAt = new Date().toISOString();
+    }
     this.lastLocalUpdate = Date.now();
     try {
-      localStorage.setItem('psios_patients_v1', JSON.stringify(list));
+      localStorage.setItem('psios_patients_v1', JSON.stringify(normalized));
       localStorage.setItem('psios_clinic_local_updated_at', this.lastLocalUpdate.toString());
     } catch (e) {
       console.warn('Error saving patients:', e);
     }
-    if (syncItem) {
-      clinicSyncService.syncPatient(syncItem);
-    } else if (Array.isArray(list) && list.length > 0) {
-      clinicSyncService.syncPatient(list[0]);
+    if (target) {
+      clinicSyncService.syncPatient(target);
+    } else if (normalized.length > 0) {
+      clinicSyncService.syncPatient(normalized[0]);
     }
     // Sincronización automática con Cloudflare KV (Escritorio <-> Web)
     this.pushToCloudflare();
@@ -8703,7 +9028,7 @@ class ClinicController {
           if (isRemoteNewer || isFirstSync || forceRemote) {
             // Adoptar exactamente la lista remota de pacientes y citas (incluyendo adiciones y eliminaciones)
             if (Array.isArray(remote.patients)) {
-              this.patients = remote.patients.map(p => ({
+              this.patients = remote.patients.map(p => ClinicController.normalizePatient({
                 ...p,
                 evolutionNotes: Array.isArray(p.evolutionNotes) ? p.evolutionNotes : []
               }));
@@ -8736,7 +9061,7 @@ class ClinicController {
       try {
         const merged = await clinicSyncService.pullPatientsFromCloud(this.patients);
         if (merged && merged.length > 0) {
-          this.patients = merged;
+          this.patients = merged.map(p => ClinicController.normalizePatient(p));
           try {
             localStorage.setItem('psios_patients_v1', JSON.stringify(this.patients));
           } catch {}
@@ -8933,6 +9258,14 @@ class ClinicController {
         this.handlePatientSubmit();
       });
     }
+
+    this.bindDisorderPicker(
+      this.patientDisordersSearch,
+      this.patientDisordersResults,
+      this.patientDisordersSelected,
+      () => this.patientDisordersDraft,
+      () => {}
+    );
 
     // 5. Appointment modal close & form
     if (this.btnCloseAppt) this.btnCloseAppt.addEventListener('click', () => this.closeApptModal());
@@ -9133,6 +9466,9 @@ class ClinicController {
       this.btnSheetPrint.addEventListener('click', () => {
         window.print();
       });
+    }
+    if (this.btnSheetEditDisorders) {
+      this.btnSheetEditDisorders.addEventListener('click', () => this.openSheetDisorderEditor(true));
     }
 
     // Manual Cloudflare Sync Button
@@ -9388,10 +9724,95 @@ class ClinicController {
     this.renderCalendars();
   }
 
+  // --- SELECCIÓN DE PROBLEMAS / TRASTORNOS POR PACIENTE ---
+  renderDisorderResults(query, resultsEl, selectedEl, draft, onChange) {
+    if (!resultsEl || !selectedEl) return;
+    const norm = ClinicController.escapeHtml(query || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    const selectedIds = new Set((draft || []).map(d => d.id));
+    const matches = this.getClinicalDisorderOptions()
+      .filter(d => !selectedIds.has(d.id))
+      .filter(d => !norm || `${d.label} ${d.code} ${d.category} ${(d.aliases || []).join(' ')}`
+        .toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').includes(norm))
+      .slice(0, 12);
+
+    resultsEl.innerHTML = matches.length
+      ? matches.map(d => `
+          <button type="button" class="psios-disorder-option" data-disorder-id="${ClinicController.escapeHtml(d.id)}">
+            <span class="psios-disorder-option-label">${ClinicController.escapeHtml(d.label)}</span>
+            <span class="psios-disorder-option-meta">${ClinicController.escapeHtml([d.code, d.category].filter(Boolean).join(' · '))}</span>
+          </button>`).join('')
+      : `<span class="psios-disorder-empty">Sin coincidencias en el catálogo clínico.</span>`;
+
+    selectedEl.innerHTML = (draft || []).map(d => `
+      <span class="psios-disorder-chip">
+        ${ClinicController.escapeHtml(d.label)}
+        <button type="button" class="psios-disorder-remove" data-remove-disorder="${ClinicController.escapeHtml(d.id)}" title="Quitar ${ClinicController.escapeHtml(d.label)}">✕</button>
+      </span>`).join('') || `<span class="psios-disorder-empty">Sin trastornos seleccionados.</span>`;
+
+    resultsEl.querySelectorAll('[data-disorder-id]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const option = this.getClinicalDisorderOptions().find(d => d.id === btn.getAttribute('data-disorder-id'));
+        if (option && !(draft || []).some(d => d.id === option.id)) draft.push(option);
+        if (onChange) onChange(draft);
+        this.renderDisorderResults('', resultsEl, selectedEl, draft, onChange);
+      });
+    });
+    selectedEl.querySelectorAll('[data-remove-disorder]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const id = btn.getAttribute('data-remove-disorder');
+        const index = draft.findIndex(d => d.id === id);
+        if (index >= 0) draft.splice(index, 1);
+        if (onChange) onChange(draft);
+        this.renderDisorderResults('', resultsEl, selectedEl, draft, onChange);
+      });
+    });
+  }
+
+  bindDisorderPicker(searchEl, resultsEl, selectedEl, getDraft, onChange) {
+    if (!searchEl || !resultsEl || !selectedEl) return;
+    searchEl.addEventListener('input', () => {
+      this.renderDisorderResults(searchEl.value, resultsEl, selectedEl, getDraft(), onChange);
+    });
+    searchEl.addEventListener('focus', () => {
+      this.renderDisorderResults(searchEl.value, resultsEl, selectedEl, getDraft(), onChange);
+    });
+  }
+
+  openSheetDisorderEditor(open = true) {
+    const editor = document.getElementById('sheet-disorder-editor');
+    if (!editor || !this.activeSheetPatientId) return;
+    editor.hidden = !open;
+    if (open) {
+      const patient = this.patients.find(p => p.id === this.activeSheetPatientId);
+      if (patient) this.sheetDisorderDraft = (patient.disorders || []).map(d => ({ ...d }));
+      this.renderDisorderResults(
+        document.getElementById('sheet-disorders-search')?.value || '',
+        document.getElementById('sheet-disorders-results'),
+        document.getElementById('sheet-disorders-selected'),
+        this.sheetDisorderDraft,
+        () => {}
+      );
+      setTimeout(() => document.getElementById('sheet-disorders-search')?.focus(), 50);
+    }
+  }
+
+  saveSheetDisorders() {
+    const patient = this.patients.find(p => p.id === this.activeSheetPatientId);
+    if (!patient) return;
+    patient.disorders = (this.sheetDisorderDraft || []).map(d => ({ ...d }));
+    patient.updatedAt = new Date().toISOString();
+    this.savePatients(this.patients, patient);
+    const patientId = patient.id;
+    this.openPatientSheet(patientId);
+    this.renderAll();
+  }
+
   // --- MODAL: AGREGAR PACIENTE ---
   openPatientModal() {
     if (!this.patientModal) return;
     if (this.patientForm) this.patientForm.reset();
+    this.patientDisordersDraft = [];
+    this.renderDisorderResults('', this.patientDisordersResults, this.patientDisordersSelected, this.patientDisordersDraft, () => {});
     if (this.patientAgeVal) {
       this.patientAgeVal.textContent = '-- años';
       this.patientAgeVal.classList.remove('calculated');
@@ -9446,7 +9867,10 @@ class ClinicController {
       doctorId: currentDoc.doctorId,
       doctorName: currentDoc.doctorName,
       evolutionNotes: [],
-      createdAt: Date.now()
+      disorders: (this.patientDisordersDraft || []).map(d => ({ ...d })),
+      assessments: [],
+      createdAt: Date.now(),
+      updatedAt: new Date().toISOString()
     };
 
     const updated = [newPatient, ...this.patients];
@@ -9454,6 +9878,68 @@ class ClinicController {
 
     this.closePatientModal();
     this.renderAll();
+  }
+
+  /** Guarda un resultado de evaluación en la ficha clínica del paciente. */
+  savePatientAssessment(assessmentId, result, patientId) {
+    const patient = this.patients.find(p => p.id === patientId);
+    if (!patient || !result) return false;
+    if (!Array.isArray(patient.assessments)) patient.assessments = [];
+    patient.assessments.unshift({
+      id: `ass-${Date.now()}`,
+      assessmentId,
+      ...result
+    });
+    patient.updatedAt = new Date().toISOString();
+    this.savePatients(this.patients, patient);
+    this.renderAll();
+    if (this.sheetModal?.classList.contains('active') && this.activeSheetPatientId === patientId) {
+      this.openPatientSheet(patientId);
+    }
+    return true;
+  }
+
+  /** Sugerencias dinámicas derivadas de la edad, notas y trastornos del paciente. */
+  getPatientResourceSuggestions(patient) {
+    const text = [patient.notes, ...(patient.disorders || []).map(d => d.label)]
+      .join(' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    const rules = [
+      { test: /suicid|autolesion|ideacion/, ids: ['evaluacion-riesgo-suicida'] },
+      { test: /ansiedad|ansios|panico|fobia|estres|obses|compuls/, ids: ['evaluacion-ansiedad-panico', 'evaluacion-fobias-ansiedad-social', 'evaluacion-sintomas-obsesivos-ybocs'] },
+      { test: /depres|animo|triste|desesperanza|duelo/, ids: ['evaluacion-afectividad-animo'] },
+      { test: /alcohol|sustancia|drog|consumo|adiccion/, ids: ['evaluacion-consumo-alcohol-cage'] },
+      { test: /memoria|demencia|delir|conciencia|glasgow|cognit|alzheimer/, ids: ['evaluacion-examen-estado-mental-global', 'evaluacion-conciencia-delirium-cam', 'evaluacion-conciencia-glasgow'] },
+      { test: /personalidad|rasgo|limitrofe/, ids: ['evaluacion-trastornos-personalidad'] },
+      { test: /insomnio|sueno|dormir| pesadilla|sonambul/, ids: ['evaluacion-examen-estado-mental-global'] },
+      { test: /psicometr|test|barem|medicion|confiabilidad/, ids: ['introduccion-psicometria-tornimbeni', 'tests-psicologicos-anastasi-urbina', 'confiabilidad-error-estandar-medicion'] },
+      { test: /desarrollo|infantil|lactante|neurodesarrollo|lateralidad|escolar/, ids: ['eedp-desarrollo-psicomotor', 'nelson-ortiz-escala-abreviada', 'test-harris-lateralidad'] }
+    ];
+    if (patient.age !== undefined && patient.age !== null && patient.age <= 6) {
+      rules.push({ test: /.*/, ids: ['eedp-desarrollo-psicomotor', 'nelson-ortiz-escala-abreviada'] });
+    }
+    const pool = [
+      ...(Array.isArray(LIBRARY_CATALOG) ? LIBRARY_CATALOG : []),
+      ...(Array.isArray(ADDITIONAL_CLINICAL_CATALOG) ? ADDITIONAL_CLINICAL_CATALOG : [])
+    ];
+    const seen = new Set();
+    const suggestions = [];
+    rules.forEach(rule => {
+      if (!rule.test.test(text)) return;
+      rule.ids.forEach(id => {
+        if (seen.has(id)) return;
+        const item = pool.find(x => x && x.id === id);
+        if (!item) return;
+        seen.add(id);
+        suggestions.push(item);
+      });
+    });
+    if (suggestions.length === 0) {
+      ['tests-psicologicos-anastasi-urbina', 'introduccion-psicometria-tornimbeni'].forEach(id => {
+        const item = pool.find(x => x && x.id === id);
+        if (item && !seen.has(id)) { seen.add(id); suggestions.push(item); }
+      });
+    }
+    return suggestions.slice(0, 4);
   }
 
   // --- MODAL: FICHA CLÍNICA EXPANDIDA (HOJA COMPLETA DE PACIENTE) ---
@@ -9473,13 +9959,40 @@ class ClinicController {
     if (!patient.doctorId) {
       patient.doctorId = currentDoc.doctorId;
       patient.doctorName = currentDoc.doctorName;
-      this.savePatients(this.patients);
+      this.savePatients(this.patients, patient);
     }
 
     this.activeSheetPatientId = patientId;
     if (!Array.isArray(patient.evolutionNotes)) {
       patient.evolutionNotes = [];
     }
+    this.sheetDisorderEditorOpen = false;
+    this.sheetDisorderDraft = (patient.disorders || []).map(d => ({ ...d }));
+
+    const escape = ClinicController.escapeHtml;
+    const disordersHtml = (patient.disorders || []).length
+      ? patient.disorders.map(d => `<span class="psios-disorder-chip">${escape(d.label)}${d.code ? ` <small>${escape(d.code)}</small>` : ''}</span>`).join('')
+      : '<span class="psios-disorder-empty">Sin trastornos registrados. Usa «Editar trastornos» para seleccionarlos del catálogo.</span>';
+
+    const suggestions = this.getPatientResourceSuggestions(patient);
+    const suggestionsHtml = suggestions.map(item => `
+      <button type="button" class="psios-suggestion-card" data-suggestion-id="${escape(item.id)}">
+        <span class="psios-suggestion-icon">${escape(item.icon || '📘')}</span>
+        <span class="psios-suggestion-body">
+          <strong>${escape(item.title)}</strong>
+          <small>${escape(item.categoryLabel || item.category || 'Recurso de la biblioteca')}</small>
+        </span>
+        <span class="psios-suggestion-arrow">→</span>
+      </button>`).join('');
+
+    const assessmentsHtml = (patient.assessments || []).length
+      ? patient.assessments.slice(0, 5).map(a => `
+          <div class="psios-assessment-history-item">
+            <strong>${escape(a.title || a.assessmentId)}</strong>
+            <span>${escape(a.score ?? '—')}${a.max ? ` / ${escape(a.max)}` : ''} · ${escape(a.date || '')}</span>
+            <small>${escape(a.interpretation || '')}</small>
+          </div>`).join('')
+      : '<span class="psios-disorder-empty">Aún no hay evaluaciones puntuables guardadas para este paciente.</span>';
 
     const avatar = patient.gender === 'female' ? '👩' : (patient.gender === 'male' ? '👨' : '🧑');
     const genderLabels = {
@@ -9675,40 +10188,44 @@ class ClinicController {
           </div>
         </div>
 
-        <!-- Suggested Psychometric Batteries from Library -->
+        <!-- Problemas / trastornos seleccionados para este paciente -->
+        <div class="sheet-section-card" id="sheet-disorders-section">
+          <div class="sheet-section-header">
+            <h3 class="sheet-section-heading">🏷️ Problemas / Trastornos del Paciente</h3>
+            <button type="button" class="btn-row-action" id="btn-sheet-edit-disorders-inline" style="font-size: 0.76rem;">Editar trastornos</button>
+          </div>
+          <div class="psios-disorder-selected" id="sheet-disorders-display">${disordersHtml}</div>
+          <div class="psios-sheet-disorder-editor" id="sheet-disorder-editor" hidden>
+            <input type="text" id="sheet-disorders-search" class="modal-text-input" placeholder="Buscar trastorno, síndrome o cuadro clínico..." autocomplete="off" />
+            <div id="sheet-disorders-results" class="psios-disorder-results"></div>
+            <div id="sheet-disorders-selected" class="psios-disorder-selected"></div>
+            <p class="psios-assess-disclaimer">${escape(CLINICAL_PROBLEM_DISCLAIMER)}</p>
+            <div class="psios-sheet-disorder-actions">
+              <button type="button" class="modal-btn-cancel" id="btn-sheet-disorders-cancel">Cancelar</button>
+              <button type="button" class="modal-btn-submit" id="btn-sheet-disorders-save">Guardar trastornos</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Resultados de evaluaciones guardadas -->
         <div class="sheet-section-card">
           <div class="sheet-section-header">
-            <h3 class="sheet-section-heading">🧠 Baterías Psicométricas y Protocolos Clínicos</h3>
+            <h3 class="sheet-section-heading">📊 Evaluaciones Registradas</h3>
+            <span style="font-size: 0.72rem; color: var(--text-tertiary); font-weight: 600;">Resultados guardados</span>
+          </div>
+          <div class="psios-assessment-history">${assessmentsHtml}</div>
+        </div>
+
+        <!-- Sugerencias dinámicas desde catálogo real -->
+        <div class="sheet-section-card">
+          <div class="sheet-section-header">
+            <h3 class="sheet-section-heading">🧠 Recursos Sugeridos Según Este Perfil</h3>
             <span style="font-size: 0.72rem; color: var(--text-tertiary); font-weight: 600;">Biblioteca PsiOS</span>
           </div>
           <p style="font-size: 0.8rem; color: var(--text-secondary); margin: 0 0 0.5rem 0;">
-            Instrumentos estandarizados disponibles en la Biblioteca Clínica sugeridos para este perfil:
+            Sugerencias calculadas desde la edad, el motivo de consulta y los trastornos seleccionados. No constituyen un diagnóstico.
           </p>
-          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.75rem;">
-            <div style="padding: 0.85rem; border-radius: 12px; background: rgba(59, 130, 246, 0.04); border: 1px solid rgba(59, 130, 246, 0.15);">
-              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.3rem;">
-                <strong style="font-size: 0.85rem; color: #1e40af;">BDI-II (Beck)</strong>
-                <span style="font-size: 0.68rem; background: #dbeafe; color: #1e40af; padding: 0.15rem 0.5rem; border-radius: 9999px; font-weight: 700;">Depresión</span>
-              </div>
-              <span style="font-size: 0.75rem; color: var(--text-secondary); display: block;">21 ítems psicométricos con escala Likert de 4 puntos.</span>
-            </div>
-
-            <div style="padding: 0.85rem; border-radius: 12px; background: rgba(16, 185, 129, 0.04); border: 1px solid rgba(16, 185, 129, 0.15);">
-              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.3rem;">
-                <strong style="font-size: 0.85rem; color: #065f46;">BAI (Beck Ansiedad)</strong>
-                <span style="font-size: 0.68rem; background: #d1fae5; color: #065f46; padding: 0.15rem 0.5rem; border-radius: 9999px; font-weight: 700;">Ansiedad</span>
-              </div>
-              <span style="font-size: 0.75rem; color: var(--text-secondary); display: block;">21 síntomas somáticos y cognitivos de ansiedad.</span>
-            </div>
-
-            <div style="padding: 0.85rem; border-radius: 12px; background: rgba(139, 92, 246, 0.04); border: 1px solid rgba(139, 92, 246, 0.15);">
-              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.3rem;">
-                <strong style="font-size: 0.85rem; color: #5b21b6;">MCMI-IV (Millon)</strong>
-                <span style="font-size: 0.68rem; background: #ede9fe; color: #5b21b6; padding: 0.15rem 0.5rem; border-radius: 9999px; font-weight: 700;">Personalidad</span>
-              </div>
-              <span style="font-size: 0.75rem; color: var(--text-secondary); display: block;">195 ítems para patrones clínicos de personalidad.</span>
-            </div>
-          </div>
+          <div class="psios-suggestion-grid">${suggestionsHtml}</div>
         </div>
 
         <!-- Evolution Notes Section -->
@@ -9901,6 +10418,28 @@ class ClinicController {
           </div>
         </div>
       `;
+
+      const inlineEditDisorders = document.getElementById('btn-sheet-edit-disorders-inline');
+      if (inlineEditDisorders) inlineEditDisorders.addEventListener('click', () => this.openSheetDisorderEditor(true));
+      this.bindDisorderPicker(
+        document.getElementById('sheet-disorders-search'),
+        document.getElementById('sheet-disorders-results'),
+        document.getElementById('sheet-disorders-selected'),
+        () => this.sheetDisorderDraft,
+        () => {}
+      );
+      const cancelDisorders = document.getElementById('btn-sheet-disorders-cancel');
+      if (cancelDisorders) cancelDisorders.addEventListener('click', () => this.openSheetDisorderEditor(false));
+      const saveDisorders = document.getElementById('btn-sheet-disorders-save');
+      if (saveDisorders) saveDisorders.addEventListener('click', () => this.saveSheetDisorders());
+      this.sheetContent.querySelectorAll('[data-suggestion-id]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = [...(LIBRARY_CATALOG || []), ...(ADDITIONAL_CLINICAL_CATALOG || [])].find(x => x.id === btn.getAttribute('data-suggestion-id'));
+          if (!item) return;
+          this.closePatientSheet();
+          this.openResourceModal(item.id);
+        });
+      });
 
       // Render existing evolution notes
       renderEvolutionList();
@@ -10425,7 +10964,7 @@ class ClinicController {
     const query = (this.patientsSearchBox?.value || '').trim().toLowerCase();
     const filtered = myPatients.filter(p => {
       if (!query) return true;
-      const haystack = `${p.name} ${p.notes} ${p.phone}`.toLowerCase();
+      const haystack = `${p.name} ${p.notes} ${p.phone} ${(p.disorders || []).map(d => d.label).join(' ')} ${(p.assessments || []).map(a => a.title).join(' ')}`.toLowerCase();
       return haystack.includes(query);
     });
 
@@ -10465,6 +11004,8 @@ class ClinicController {
           const avatar = p.gender === 'female' ? '👩' : (p.gender === 'male' ? '👨' : '🧑');
           const genderBadge = p.gender === 'female' ? 'Mujer' : (p.gender === 'male' ? 'Hombre' : 'Neutro');
           const docBadge = p.doctorName || currentDoc.doctorName;
+          const disorderChips = (p.disorders || []).slice(0, 3).map(d => `<span class="psios-disorder-chip compact">${ClinicController.escapeHtml(d.label)}</span>`).join('');
+          const assessmentBadge = (p.assessments || []).length ? `<span class="psios-assessment-count">${p.assessments.length} evaluación${p.assessments.length === 1 ? '' : 'es'}</span>` : '';
           return `
             <div class="patient-table-row" data-table-patient-id="${p.id}" style="cursor: pointer;" title="Abrir ficha clínica de ${p.name}">
               <div style="display: flex; align-items: center; gap: 0.75rem;">
@@ -10473,7 +11014,9 @@ class ClinicController {
                   <strong style="color: var(--text-primary); font-size: 0.92rem; display: block;">${p.name}</strong>
                   <div style="display: flex; align-items: center; gap: 0.4rem; margin-top: 0.15rem; flex-wrap: wrap;">
                     <span style="font-size: 0.7rem; color: #059669; font-weight: 600; display: inline-flex; align-items: center; gap: 0.2rem; background: rgba(16, 185, 129, 0.08); padding: 0.1rem 0.45rem; border-radius: 9999px;">🔒 ${docBadge}</span>
-                    <span style="color: var(--text-tertiary); font-size: 0.75rem;">${p.notes.substring(0, 32)}${p.notes.length > 32 ? '...' : ''}</span>
+                    <span style="color: var(--text-tertiary); font-size: 0.75rem;">${ClinicController.escapeHtml((p.notes || '').substring(0, 32))}${(p.notes || '').length > 32 ? '...' : ''}</span>
+                    ${disorderChips}
+                    ${assessmentBadge}
                   </div>
                 </div>
               </div>
@@ -10960,23 +11503,21 @@ class ClinicController {
         throw new Error('El archivo no contiene registros de pacientes válidos.');
       }
 
-      // Reassign imported patients exclusively to the importing doctor
-      const importedPatients = rawPatients.map(p => ({
+      // Reassign imported patients exclusively to the importing doctor and normalize clinical fields
+      const importedPatients = rawPatients.map(p => ClinicController.normalizePatient({
         ...p,
         doctorId: currentDoc.doctorId,
         doctorName: currentDoc.doctorName,
-        importedAt: Date.now()
+        importedAt: Date.now(),
+        updatedAt: new Date().toISOString()
       }));
 
       // Merge into local patient registry (replace matching IDs or append new ones)
       const patientMap = new Map(this.patients.map(p => [p.id, p]));
-      importedPatients.forEach(p => {
-        patientMap.set(p.id, p);
-        clinicSyncService.savePatientToCloud(p);
-      });
+      importedPatients.forEach(p => patientMap.set(p.id, p));
 
       const updatedList = Array.from(patientMap.values());
-      this.savePatients(updatedList);
+      this.savePatients(updatedList, importedPatients[0]);
       this.renderAll();
       this.closeImportModal();
 

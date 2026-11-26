@@ -2,7 +2,7 @@
 
 Sistema Operativo y Plataforma Integral para Psicología Clínica, Psicopatología y Evaluación Neurocognitiva.
 
-**Versión:** Beta 0.0.1
+**Versión:** 1.0.3
 
 ---
 

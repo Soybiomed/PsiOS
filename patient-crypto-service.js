@@ -73,8 +73,8 @@ export class PatientCryptoService {
    * @returns {Promise<string>} Archivo cifrado en formato texto JSON con encabezado PSIOS_ENCRYPTED_PATIENT_PACKAGE.
    */
   async encryptPatientsPackage(patients, passphrase, metadata = {}) {
-    if (!passphrase || passphrase.length < 4) {
-      throw new Error('La contraseña de cifrado debe tener al menos 4 caracteres.');
+    if (!passphrase || passphrase.length < 6) {
+      throw new Error('La contraseña de cifrado debe tener al menos 6 caracteres.');
     }
     if (!Array.isArray(patients) || patients.length === 0) {
       throw new Error('No hay pacientes seleccionados para exportar.');

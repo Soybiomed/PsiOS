@@ -11477,3 +11477,275 @@ body.in-admin-view .hero-right {
 .dark-theme #sec-ead-navegador {
   background: rgba(30, 41, 59, 0.8) !important;
 }
+
+/* ==========================================================================
+   PsiOS · Selector de trastornos y widgets de evaluación puntuable
+   ========================================================================== */
+.psios-disorder-results,
+.psios-disorder-selected {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.45rem;
+  min-height: 1.6rem;
+}
+
+.psios-disorder-results {
+  max-height: 180px;
+  overflow-y: auto;
+  padding: 0.25rem;
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(37, 99, 235, 0.12);
+  border-radius: 10px;
+}
+
+.psios-disorder-option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.1rem;
+  width: 100%;
+  padding: 0.5rem 0.65rem;
+  text-align: left;
+  background: #ffffff;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 9px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.psios-disorder-option:hover {
+  border-color: rgba(37, 99, 235, 0.45);
+  background: rgba(37, 99, 235, 0.07);
+}
+
+.psios-disorder-option-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-primary, #1e293b);
+}
+
+.psios-disorder-option-meta {
+  font-size: 0.68rem;
+  color: var(--text-tertiary, #64748b);
+}
+
+.psios-disorder-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 9999px;
+  background: rgba(37, 99, 235, 0.1);
+  border: 1px solid rgba(37, 99, 235, 0.22);
+  color: #1d4ed8;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.psios-disorder-chip.compact {
+  font-size: 0.64rem;
+  padding: 0.15rem 0.45rem;
+}
+
+.psios-disorder-chip small {
+  font-weight: 500;
+  opacity: 0.75;
+}
+
+.psios-disorder-remove {
+  border: none;
+  background: transparent;
+  color: #dc2626;
+  cursor: pointer;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 0;
+}
+
+.psios-disorder-empty {
+  font-size: 0.76rem;
+  color: var(--text-tertiary, #64748b);
+  font-style: italic;
+}
+
+.psios-assessment-count {
+  padding: 0.15rem 0.45rem;
+  border-radius: 9999px;
+  background: rgba(5, 150, 105, 0.1);
+  color: #047857;
+  font-size: 0.64rem;
+  font-weight: 700;
+}
+
+.psios-sheet-disorder-editor {
+  margin-top: 0.8rem;
+  padding-top: 0.8rem;
+  border-top: 1px dashed rgba(100, 116, 139, 0.35);
+}
+
+.psios-sheet-disorder-actions,
+.psios-assess-actions {
+  display: flex;
+  align-items: end;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.85rem;
+}
+
+.psios-suggestion-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.65rem;
+}
+
+.psios-suggestion-card {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-align: left;
+  padding: 0.75rem;
+  border: 1px solid rgba(37, 99, 235, 0.18);
+  border-radius: 12px;
+  background: rgba(37, 99, 235, 0.04);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.psios-suggestion-card:hover {
+  transform: translateY(-1px);
+  background: rgba(37, 99, 235, 0.09);
+  border-color: rgba(37, 99, 235, 0.35);
+}
+
+.psios-suggestion-icon { font-size: 1.25rem; }
+.psios-suggestion-body { display: flex; flex-direction: column; gap: 0.15rem; flex: 1; }
+.psios-suggestion-body strong { font-size: 0.82rem; color: var(--text-primary, #1e293b); }
+.psios-suggestion-body small { font-size: 0.68rem; color: var(--text-tertiary, #64748b); }
+.psios-suggestion-arrow { color: #2563eb; font-weight: 800; }
+
+.psios-assessment-history { display: flex; flex-direction: column; gap: 0.5rem; }
+
+.psios-assessment-history-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.65rem 0.8rem;
+  border-left: 3px solid #10b981;
+  border-radius: 0 10px 10px 0;
+  background: rgba(16, 185, 129, 0.05);
+}
+
+.psios-assessment-history-item strong { font-size: 0.82rem; color: var(--text-primary, #1e293b); }
+.psios-assessment-history-item span { font-size: 0.74rem; color: #047857; font-weight: 700; }
+.psios-assessment-history-item small { font-size: 0.7rem; color: var(--text-secondary, #475569); }
+
+.psios-assessment-widget {
+  margin-top: 1.25rem;
+  padding: 1rem;
+  border: 1px solid rgba(37, 99, 235, 0.22);
+  border-radius: 14px;
+  background: rgba(37, 99, 235, 0.04);
+}
+
+.psios-assess-header h3 { font-size: 0.95rem; margin: 0.35rem 0; color: var(--text-primary, #1e293b); }
+.psios-assess-header p { font-size: 0.76rem; color: var(--text-secondary, #475569); line-height: 1.5; margin: 0; }
+
+.psios-assess-badge {
+  display: inline-block;
+  font-size: 0.64rem;
+  letter-spacing: 0.06em;
+  font-weight: 800;
+  color: #1d4ed8;
+  background: rgba(37, 99, 235, 0.1);
+  padding: 0.15rem 0.5rem;
+  border-radius: 9999px;
+}
+
+.psios-assess-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.55rem;
+  margin-top: 0.9rem;
+}
+
+.psios-assess-field { display: flex; flex-direction: column; gap: 0.2rem; font-size: 0.74rem; font-weight: 600; color: var(--text-secondary, #475569); }
+.psios-assess-field select,
+.psios-assess-patient select,
+.psios-assess-matrix {
+  width: 100%;
+  padding: 0.45rem 0.55rem;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.45);
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 0.78rem;
+  font-family: inherit;
+}
+
+.psios-assess-matrix { font-family: 'SF Mono', Consolas, monospace; grid-column: 1 / -1; resize: vertical; }
+
+.psios-assess-result {
+  margin-top: 0.85rem;
+  padding: 0.7rem 0.85rem;
+  border-radius: 10px;
+  background: rgba(148, 163, 184, 0.12);
+  font-size: 0.8rem;
+  color: var(--text-secondary, #475569);
+}
+
+.psios-assess-result.positive { background: rgba(16, 185, 129, 0.12); color: #047857; font-weight: 600; }
+.psios-assess-result.warning { background: rgba(239, 68, 68, 0.1); color: #dc2626; font-weight: 600; }
+
+.psios-assess-patient { display: flex; flex-direction: column; gap: 0.2rem; font-size: 0.72rem; font-weight: 700; color: var(--text-secondary, #475569); min-width: 200px; }
+
+.psios-assess-btn {
+  padding: 0.55rem 0.85rem;
+  border-radius: 9px;
+  border: 1px solid rgba(148, 163, 184, 0.45);
+  background: #ffffff;
+  color: #334155;
+  font-weight: 700;
+  font-size: 0.76rem;
+  cursor: pointer;
+}
+
+.psios-assess-btn.primary { background: #2563eb; border-color: #2563eb; color: #ffffff; }
+
+.psios-assess-disclaimer {
+  font-size: 0.68rem;
+  color: #b45309;
+  margin: 0.75rem 0 0;
+  line-height: 1.45;
+}
+
+.psios-clinical-disclaimer {
+  margin-bottom: 1rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid rgba(217, 119, 6, 0.35);
+  background: rgba(245, 158, 11, 0.1);
+  color: #92400e;
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+
+.dark-theme .psios-disorder-results,
+.dark-theme .psios-disorder-option,
+.dark-theme .psios-assess-field select,
+.dark-theme .psios-assess-patient select,
+.dark-theme .psios-assess-matrix,
+.dark-theme .psios-assess-btn {
+  background: rgba(30, 41, 59, 0.85);
+  color: #e2e8f0;
+  border-color: rgba(148, 163, 184, 0.25);
+}
+
+.dark-theme .psios-disorder-option-label,
+.dark-theme .psios-suggestion-body strong,
+.dark-theme .psios-assessment-history-item strong,
+.dark-theme .psios-assess-header h3 { color: #e2e8f0; }
+
+.dark-theme .psios-assessment-widget,
+.dark-theme .psios-suggestion-card,
+.dark-theme .psios-assessment-history-item { background: rgba(30, 41, 59, 0.75); }

@@ -277,7 +277,7 @@ export const ADDITIONAL_CLINICAL_CATALOG = [
     author: 'Psicopatología de la Personalidad • Capponi, Millon & DSM/CIE',
     badge: 'Estructura de Personalidad • Patrones Inflexibles & Dimensiones Yoicas',
     areas: ['PERSONALIDAD', 'PSICOPATOLOGÍA', 'SEMIOLOGÍA', 'PSICOLOGÍA CLÍNICA'],
-    academicAffiliation: 'Ricardo Capponi (Págs. 185-200) • Manual Belloch (Vol. 2, Cap. 18) • APIR (Págs. 15-20)',
+    academicAffiliation: 'Ricardo Capponi (Págs. 185-200) • Kaplan & Sadock, Sinopsis de Psiquiatría • APIR (Págs. 15-20)',
     summary: 'Definición: Patrón persistente, inflexible y generalizado de experiencia interna y comportamiento que se desvía acusadamente de las expectativas culturales del sujeto, con inicio en la adolescencia o adultez temprana, estable en el tiempo y que genera malestar clínicamente significativo o deterioro funcional.\n\nLas 4 Polaridades Yoicas de Ricardo Capponi (1987):\n1. Actividad vs. Pasividad: Tendencia alerta, vigilante y transformadora del entorno frente a la inercia, sometimiento y abandono funcional.\n2. Fusión vs. Aislamiento: Grado de demarcación y distancia interpersonal; oscila entre la disolución dependiente/simbiótica y el aislamiento autístico/esquizoide frío.\n3. Labilidad vs. Estabilidad: Capacidad de mantener metas, valores y estados afectivos consistentes frente a la oscilación impulsiva y la fragilidad del humor.\n4. Omnipotencia vs. Sumisión: Autoimagen inflada y autosuficiente frente a la vivencia de minusvalía, indefensión y subordinación.\n\nLos Tres Grupos Clásicos (Clusters DSM/CIE):\n• Grupo A (Raros / Excéntricos): Trastorno Paranoide, Esquizoide y Esquizotípico (distanciamiento social, desconfianza, pensamiento mágico).\n• Grupo B (Dramáticos / Emocionales / Erráticos): Trastorno Límite (TLP - inestabilidad afectiva, miedo al abandono, autoagresión), Narcisista (grandiosidad, falta de empatía), Histriónico (búsqueda de atención, seducción inapropiada) y Antisocial (desprecio por las normas, falta de culpa).\n• Grupo C (Ansiosos / Temerosos): Trastorno Evitativo (miedo al rechazo, hipersensibilidad), Dependiente (necesidad de cuidado, sumisión) y Obsesivo-Compulsivo de la Personalidad / Anancástico (perfeccionismo, rigidez, control).',
     topics: [
       'Concepto de Personalidad Patológica: Inflexibilidad, Maladaptación y Persistencia',
@@ -617,7 +617,7 @@ export const ADDITIONAL_CLINICAL_CATALOG = [
     author: 'Semiología de la Angustia • Capponi, Belloch & Criterios DSM/CIE',
     badge: 'Elemento del Vivenciar • Síntomas Autonómicos & Cogniciones Catastróficas',
     areas: ['ELEMENTOS DEL VIVENCIAR', 'EVALUACIÓN CLÍNICA', 'EXAMEN MENTAL', 'SEMIOLOGÍA'],
-    academicAffiliation: 'Psicopatología de la Angustia (Capponi Págs. 80-100) • Manual Belloch (Vol. 2, Cap. 2)',
+    academicAffiliation: 'Psicopatología de la Angustia (Capponi Págs. 80-100) • Kaplan & Sadock (Cap. 16) • APIR',
     summary: 'Protocolo semiográfico para examinar la ansiedad anticipatoria, la angustia somatizada y las crisis de angustia (ataques de pánico): registro de los 13 síntomas autonómicos cardinales (taquicardia, opresión torácica, sudoración, disnea), cogniciones catastróficas (miedo a morir, volverse loco o perder el control) y despersonalización comórbida.',
     topics: [
       'Paso 1: Delimitación Temporal del Episodio: Inicio Brusco y Pico Máximo en < 10 Minutos',
@@ -781,7 +781,7 @@ export const ADDITIONAL_CLINICAL_CATALOG = [
     author: 'Liebowitz Social Anxiety Scale (LSAS) & Protocolo Fóbico',
     badge: 'Examen Mental • Miedo a la Evaluación Negativa & Evitación',
     areas: ['EVALUACIÓN CLÍNICA', 'EXAMEN MENTAL', 'SEMIOLOGÍA', 'ELEMENTOS DEL VIVENCIAR'],
-    academicAffiliation: 'Escala LSAS (Liebowitz) • Trastornos Fóbicos en Belloch (Vol. 2) • APIR',
+    academicAffiliation: 'Escala LSAS (Liebowitz) • Kaplan & Sadock (Cap. 16) • APIR',
     summary: 'Protocolo clínico estructurado para discriminar y medir la intensidad del miedo irracional y la evitación en situaciones fóbicas: evaluación de la fobia específica (animal, ambiental, sangre-inyecciones-daño con respuesta bifásica vasovagal, situacional) y de la ansiedad social (temor persistente a la evaluación negativa, humillación, rubor, temblor y conductas de seguridad).',
     topics: [
       'Paso 1: Delimitación del Estímulo Fóbico Específico y Medición de la Ansiedad Evocada',
@@ -1136,6 +1136,98 @@ export const ADDITIONAL_CLINICAL_CATALOG = [
           "Pautas de Conducta Clínica: Errores Iatrogénicos de Forzar el Uso de la Mano Derecha",
           "Plan de Reeducación Psicomotriz y Orientación a Docentes y Padres"
     ]
+  },
+
+  {
+    id: "protocolo-construccion-tests-tornimbeni",
+    title: "Protocolo de Construcción y Análisis de Ítems (Tornimbeni)",
+    category: "evaluacion",
+    categoryLabel: "Protocolo Psicométrico",
+    isClinicalEntity: true,
+    isEvaluationProtocol: true,
+    code: "EVA-PSI-CON-07",
+    icon: "🧮",
+    author: "Protocolo derivado de Tornimbeni, Pérez & Olaz",
+    badge: "Construcción de Tests • Análisis de Ítems",
+    areas: ["PSICOMETRÍA", "EVALUACIÓN CLÍNICA", "TESTS PSICOMÉTRICOS"],
+    academicAffiliation: "Introducción a la Psicometría (Tornimbeni, Pérez & Olaz, 2008), Caps. 2, 6, 7 y Apéndice SPSS, págs. 39-58, 161-190, 191-208, 245-268.",
+    summary: "Guía operativa para definir el dominio, redactar ítems, someterlos a revisión de expertos y analizarlos estadísticamente. Incluye verificación de consistencia interna con alfa de Cronbach y una calculadora interactiva en la ficha del recurso.",
+    topics: [
+      "Clasificación de tests: ejecución máxima frente a comportamiento típico",
+      "Definición del dominio y redacción de ítems",
+      "Revisión de expertos y análisis factorial/de ítems",
+      "Adaptación transcultural: fuentes de sesgo y métodos de adaptación",
+      "Cálculo de alfa de Cronbach desde una matriz de respuestas"
+    ]
+  },
+
+  {
+    id: "protocolo-habitacion-sensibilizacion-domjan",
+    title: "Protocolo de Habituación y Sensibilización (Domjan)",
+    category: "evaluacion",
+    categoryLabel: "Protocolo de Aprendizaje",
+    isClinicalEntity: true,
+    isEvaluationProtocol: true,
+    code: "EVA-APR-HAB-08",
+    icon: "🔁",
+    author: "Protocolo derivado de Domjan, Principios de aprendizaje y conducta",
+    badge: "Respuesta Provocada • Proceso Dual",
+    areas: ["EVALUACIÓN CLÍNICA", "PSICOPATOLOGÍA", "APRENDIZAJE"],
+    academicAffiliation: "Domjan, Principios de aprendizaje y conducta (6.ª ed. en español), Cap. 2, págs. 31-66.",
+    summary: "Protocolo observacional para distinguir habituación, sensibilización, adaptación sensorial y fatiga de respuesta, con registro de ensayos, intensidad del estímulo, latencia y recovery tras un estímulo disinhibidor.",
+    topics: [
+      "Naturaleza de la conducta provocada y patrones de acción modal",
+      "Efectos de la estimulación repetida",
+      "Teoría del proceso dual de habituación y sensibilización",
+      "Diferenciación entre habituación, adaptación sensorial y fatiga",
+      "Aplicaciones a reacciones emocionales y teoría del proceso oponente"
+    ]
+  },
+
+  {
+    id: "protocolo-programas-reforzamiento-domjan",
+    title: "Protocolo de Programas de Reforzamiento (Domjan)",
+    category: "evaluacion",
+    categoryLabel: "Protocolo de Aprendizaje",
+    isClinicalEntity: true,
+    isEvaluationProtocol: true,
+    code: "EVA-APR-REF-09",
+    icon: "📈",
+    author: "Protocolo derivado de Domjan, Principios de aprendizaje y conducta",
+    badge: "Reforzamiento Intermitente • Ley de Igualación",
+    areas: ["EVALUACIÓN CLÍNICA", "APRENDIZAJE", "PSICOTERAPIA CONDUCTUAL"],
+    academicAffiliation: "Domjan, Principios de aprendizaje y conducta (6.ª ed. en español), Caps. 5-6, págs. 143-218.",
+    summary: "Protocolo para planificar y monitorizar programas de reforzamiento (razón e intervalo, simples y concurrentes), registrar tasas de respuesta y aplicar la ley de igualación para analizar la conducta de elección.",
+    topics: [
+      "Reforzamiento positivo, negativo, castigo y entrenamiento por omisión",
+      "Programas simples de razón y de intervalo",
+      "Programas concurrentes y medida de la conducta de elección",
+      "Ley de igualación y autocontrol",
+      "Traslación a psicoeducación y Terapia Conductual"
+    ]
+  },
+
+  {
+    id: "protocolo-criterios-dsm-kaplan",
+    title: "Protocolo de Criterios Nosológicos y Urgencia (Kaplan & Sadock)",
+    category: "evaluacion",
+    categoryLabel: "Protocolo de Psiquiatría Clínica",
+    isClinicalEntity: true,
+    isEvaluationProtocol: true,
+    code: "EVA-PSI-DSM-10",
+    icon: "🩺",
+    author: "Protocolo derivado de Kaplan & Sadock, Sinopsis de Psiquiatría 10.ª ed.",
+    badge: "Criterios DSM-IV-TR • Urgencias",
+    areas: ["PSICOPATOLOGÍA", "SEMIOLOGÍA", "EVALUACIÓN CLÍNICA", "URGENCIAS"],
+    academicAffiliation: "Kaplan & Sadock, Sinopsis de Psiquiatría, 10.ª ed., Caps. 9, 12-17, 23-27 y 34, págs. 284-309, 381-464, 467-633, 727-812, 897-923.",
+    summary: "Protocolo de consulta rápida para verificar criterios de los cuadros más frecuentes y para ordenar la exploración en urgencia psiquiátrica: suicidio, agitación, delirium, intoxicación y psicosis aguda.",
+    topics: [
+      "Clasificación en psiquiatría y escalas de evaluación",
+      "Trastornos del estado de ánimo, ansiedad y psicóticos",
+      "Trastornos relacionados con sustancias y conducta alimentaria",
+      "Trastornos de la personalidad y del sueño",
+      "Medicina psiquiátrica de urgencia: suicidio y urgencias en adultos"
+    ]
   }
 ];
 
@@ -1168,6 +1260,50 @@ function renderCitationsBanner(citations = []) {
           <span><strong>${c.author}:</strong> ${c.title} (Pág. ${c.page}) →</span>
         </button>
       `).join('')}
+    </div>
+  `;
+}
+
+/* Helper para fichas de protocolos añadidas en la auditoría 2026 */
+function renderBibliographyProtocolDoc(config) {
+  const sections = (config.sections || []).map((s, idx) => `
+    <section class="orientation-block-card">
+      <div class="orientation-section-badge">PASO ${idx + 1} · ${s.badge || 'DESARROLLO'}</div>
+      <h3 class="orientation-sec-title">${s.title}</h3>
+      <ul class="orientation-bullet-list">
+        ${(s.points || []).map(p => `<li>${p}</li>`).join('')}
+      </ul>
+    </section>
+  `).join('');
+
+  return `
+    <div class="orientation-doc-container">
+      <div class="orientation-doc-header">
+        <div class="modal-areas-row">
+          <span class="modal-type-pill">🧪 PROTOCOLO DERIVADO DE BIBLIOGRAFÍA CATALOGADA</span>
+          <span class="modal-area-pill">🩺 ÁREA: ${config.area || 'EVALUACIÓN CLÍNICA'}</span>
+        </div>
+        <h2 class="orientation-main-title">${config.title}</h2>
+        <p class="orientation-authors-meta">${config.author}</p>
+        <p class="orientation-doc-subtitle">${config.subtitle}</p>
+      </div>
+      <section class="orientation-block-card">
+        <div class="orientation-section-badge">FUNDAMENTO Y ALCANCE</div>
+        <h3 class="orientation-sec-title">${config.foundationTitle || 'Qué evalúa este protocolo'}</h3>
+        <p class="orientation-doc-p">${config.foundation}</p>
+      </section>
+      ${sections}
+      <section class="orientation-block-card">
+        <div class="orientation-section-badge">REGISTRO Y PUNTUACIÓN</div>
+        <h3 class="orientation-sec-title">${config.scoringTitle || 'Sistema de registro'}</h3>
+        <ul class="orientation-bullet-list">
+          ${(config.scoring || []).map(p => `<li>${p}</li>`).join('')}
+        </ul>
+        <p class="orientation-doc-p" style="margin-top:0.75rem;">
+          ⚠️ Plantilla de trabajo derivada del texto catalogado. No sustituye el manual original ni la formación profesional específica.
+        </p>
+      </section>
+      ${renderCitationsBanner(config.citations || [])}
     </div>
   `;
 }
@@ -2912,7 +3048,7 @@ export const ADDITIONAL_DOCS_HTML = {
           <span class="modal-area-pill">🔬 ÁREA: EXAMEN MENTAL</span>
         </div>
         <h2 class="orientation-main-title">Trastornos de la personalidad y dimensiones yoicas</h2>
-        <p class="orientation-authors-meta">Ricardo Capponi (Págs. 185-200) • Manual Belloch (Vol. 2, Cap. 18) • APIR (Págs. 15-20)</p>
+        <p class="orientation-authors-meta">Ricardo Capponi (Págs. 185-200) • Kaplan & Sadock, Sinopsis de Psiquiatría • APIR (Págs. 15-20)</p>
       </div>
 
       <div class="pedagogical-division-banner">
@@ -4736,7 +4872,7 @@ export const ADDITIONAL_DOCS_HTML = {
           <span class="modal-area-pill">🩺 ÁREA: TRASTORNOS DE ANSIEDAD</span>
         </div>
         <h2 class="orientation-main-title">Evaluación semiológica de la ansiedad, angustia y crisis de pánico</h2>
-        <p class="orientation-authors-meta">Los 13 Síntomas Cardinales del DSM-5 • Ricardo Capponi (Pág. 82) • Belloch (Vol. 2)</p>
+        <p class="orientation-authors-meta">Los 13 Síntomas Cardinales del DSM-5 • Ricardo Capponi (Pág. 82) • Kaplan & Sadock (Cap. 9)</p>
       </div>
 
       <section class="orientation-block-card">
@@ -4986,27 +5122,23 @@ export const ADDITIONAL_DOCS_HTML = {
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
       <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
-      
-        <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="490" title="Saltar directamente a la página 490 en Cap. 17: Ajuste del MMSE por Edad y Escolaridad, Error de Medida (Pág. 490)">
+      </div>
+        <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="137" title="Saltar directamente a la página 137 en Cap. 5: Interpretación referida a normas y error de medida (Pág. 137)">
           <span>📖</span>
-          <span><strong>Anne Anastasi & Susana Urbina:</strong> Cap. 17: Ajuste del MMSE por Edad y Escolaridad, Error de Medida (Pág. 490) →</span>
+          <span><strong>Anne Anastasi & Susana Urbina:</strong> Cap. 5: Interpretación de puntuaciones y error de medida (Pág. 137) →</span>
         </button>
         <button type="button" class="btn-book-citation-jump" data-book-id="nelson-ortiz-escala-abreviada" data-page="50" title="Saltar directamente a la página 50 en Baremos EAD-1: Comparativa entre Involución Senil y Neurodesarrollo Infantil (Pág. 50)">
           <span>📖</span>
           <span><strong>Nelson Ortiz Pinilla:</strong> Baremos EAD-1: Comparativa entre Involución Senil y Neurodesarrollo Infantil (Pág. 50) →</span>
         </button>
-    </div>
-      
         <button type="button" class="btn-book-citation-jump" data-book-id="belloch-psicopatologia-vol1" data-page="177" title="Saltar directamente a la página 177 en Cap. 7: Exploración de la Memoria y Demencias">
           <span>📖</span>
           <span><strong>Belloch, Sandín y Ramos:</strong> Cap. 7: Exploración de la Memoria y Demencias (Pág. 177) →</span>
         </button>
-      
         <button type="button" class="btn-book-citation-jump" data-book-id="capponi-psicopatologia" data-page="149" title="Saltar directamente a la página 149 en Semiología de la Memoria y Diagnóstico de Demencia">
           <span>📖</span>
           <span><strong>Ricardo Capponi:</strong> Semiología de la Memoria y Diagnóstico de Demencia (Pág. 149) →</span>
         </button>
-      
     </div>
   
       </section>
@@ -5664,7 +5796,7 @@ export const ADDITIONAL_DOCS_HTML = {
           <span class="modal-area-pill">🩺 ÁREA: SEMIOLOGÍA CLÍNICA</span>
         </div>
         <h2 class="orientation-main-title">Evaluación semiológica de fobias específicas y ansiedad social (LSAS)</h2>
-        <p class="orientation-authors-meta">Liebowitz Social Anxiety Scale (LSAS) • Manual Belloch (Vol. 2) • APIR</p>
+        <p class="orientation-authors-meta">Liebowitz Social Anxiety Scale (LSAS) • Kaplan & Sadock (Cap. 16) • APIR</p>
       </div>
 
       <section class="orientation-block-card">
@@ -5969,7 +6101,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </button>
     </div>
       
-        <button type="button" class="btn-book-citation-jump" data-book-id="escala-eedp-0-24-meses" data-page="1" title="Saltar directamente a la página 1 en Evaluación del Desarrollo Psicomotor y Coordinación Temprana">
+        <button type="button" class="btn-book-citation-jump" data-book-id="eedp-desarrollo-psicomotor" data-page="1" title="Saltar directamente a la página 1 en Evaluación del Desarrollo Psicomotor y Coordinación Temprana">
           <span>📖</span>
           <span><strong>Soledad Rodríguez et al.:</strong> Evaluación del Desarrollo Psicomotor y Coordinación Temprana (Pág. 1) →</span>
         </button>
@@ -8769,7 +8901,157 @@ export const ADDITIONAL_DOCS_HTML = {
         </button>
       </div>
     </div>
-  `
+  `,
+
+  'protocolo-construccion-tests-tornimbeni': () => renderBibliographyProtocolDoc({
+    title: 'Construcción y análisis de ítems: del dominio al informe psicométrico',
+    author: 'Silvia Tornimbeni, Edgardo Pérez y Fabián Olaz (compiladores) • Paidós, 2008',
+    subtitle: 'Delimita el constructo, redacta reactivos, revisa evidencias y calcula consistencia interna antes de aplicar una prueba.',
+    area: 'PSICOMETRÍA',
+    citations: [
+      { bookId: 'introduccion-psicometria-tornimbeni', bookTitle: 'Introducción a la Psicometría', author: 'Tornimbeni et al.', title: 'Cap. 2: Clasificación de los tests', page: 39 },
+      { bookId: 'introduccion-psicometria-tornimbeni', bookTitle: 'Introducción a la Psicometría', author: 'Tornimbeni et al.', title: 'Cap. 6: Construcción de tests', page: 161 },
+      { bookId: 'introduccion-psicometria-tornimbeni', bookTitle: 'Introducción a la Psicometría', author: 'Tornimbeni et al.', title: 'Apéndice: alfa de Cronbach con SPSS', page: 253 }
+    ],
+    foundation: 'Toda decisión de evaluación depende de qué se quiere medir y de qué evidencias respaldan la interpretación. Este protocolo traduce los capítulos 2, 6, 7 y el apéndice SPSS del libro en una secuencia de trabajo aplicable a pruebas propias o adaptadas.',
+    sections: [
+      { badge: 'DEFINICIÓN DEL DOMINIO', title: '1. Delimita el constructo y la población', points: [
+        'Formula una definición operativa: conductas, cogniciones o atributos que quedan dentro y fuera del dominio.',
+        'Explicitamente distingue entre ejecución máxima (inteligencia, aptitudes, habilidades) y comportamiento típico (motivación, actitudes, personalidad).',
+        'Determina la población objetivo, el rango etario y las condiciones de aplicación previstas.'
+      ]},
+      { badge: 'REDACCIÓN Y REVISIÓN', title: '2. Construye y depura los reactivos', points: [
+        'Redacta más ítems de los necesarios para poder descartar los que no discriminen.',
+        'Registra para cada ítem: enunciado, opciones, clave, área teórica y ejemplo de respuesta esperada.',
+        'Someter la batería a revisión de expertos y documentar acuerdos y desacuerdos.'
+      ]},
+      { badge: 'ANÁLISIS ESTADÍSTICO', title: '3. Analiza los datos del piloto', points: [
+        'Calcula dificultad e índice de discriminación de cada ítem; revisa los extremos.',
+        'Ejecuta análisis factorial exploratorio cuando la muestra lo permita y comprueba la estructura prevista.',
+        'Calcula alfa de Cronbach y su error estándar de medición antes de fijar la versión definitiva.'
+      ]},
+      { badge: 'ADAPTACIÓN CULTURAL', title: '4. Revisa sesgos y adaptación', points: [
+        'Identifica fuentes de sesgo: lenguaje, instrucciones, ejemplos, familiaridad con el formato y contexto cultural.',
+        'Documenta el proceso de traducción/revisión y la equivalencia de las opciones de respuesta.',
+        'No compares puntajes entre grupos culturales sin evidencia de equivalencia y DIF.'
+      ]}
+    ],
+    scoringTitle: 'Registro mínimo antes de administrar',
+    scoring: [
+      'Matriz de especificación: dominio × cantidad de ítems × nivel de dificultad.',
+      'Tabla de ítems con clave, revisión de expertos y decisión final (mantener / revisar / eliminar).',
+      'Valor de alfa de Cronbach y número de sujetos del piloto; usa la calculadora interactiva de esta ficha.'
+    ]
+  }),
+
+  'protocolo-habitacion-sensibilizacion-domjan': () => renderBibliographyProtocolDoc({
+    title: 'Habituación y sensibilización: registro observacional de la estimulación repetida',
+    author: 'Michel Domjan • Principios de aprendizaje y conducta, 6.ª edición en español',
+    subtitle: 'Distingue la disminución de una respuesta provocada por repetición del estímulo de su incremento, evitando confundirla con fatiga o adaptación sensorial.',
+    area: 'APRENDIZAJE',
+    citations: [
+      { bookId: 'domjan-aprendizaje-conducta', bookTitle: 'Principios de aprendizaje y conducta', author: 'Domjan', title: 'Cap. 2: Conducta provocada, habituación y sensibilización', page: 31 },
+      { bookId: 'domjan-aprendizaje-conducta', bookTitle: 'Principios de aprendizaje y conducta', author: 'Domjan', title: 'Teoría del proceso dual', page: 53 }
+    ],
+    foundation: 'La presentación repetida de un estímulo puede reducir la respuesta (habituación) o aumentarla (sensibilización). La teoría del proceso dual permite predecir cuál efecto domina según la intensidad, la frecuencia y el contexto.',
+    sections: [
+      { badge: 'PREPARACIÓN', title: '1. Define la respuesta y el estímulo', points: [
+        'Selecciona una respuesta provocada observable (parpadeo, sobresalto, orientación visual, salivación).',
+        'Registra intensidad, duración y modalidad del estímulo; mantén constantes los parámetros no estudiados.',
+        'Establece una línea base de al menos 3 ensayos antes de introducir la repetición.'
+      ]},
+      { badge: 'APLICACIÓN', title: '2. Aplica la serie de ensayos', points: [
+        'Presenta bloques de 5 ensayos y mide frecuencia, latencia, amplitud y duración de la respuesta.',
+        'Intercala un estímulo disinhibidor breve para comprobar si la caída es habituación y no fatiga.',
+        'Registra el efecto de la intensidad: los estímulos intensos suelen favorecer sensibilización.'
+      ]},
+      { badge: 'TÉCNICA', title: '3. Diferencia los procesos', points: [
+        'Habituación: respuesta decreciente, específica del estímulo y recuperable tras descanso o desinhibición.',
+        'Adaptación sensorial: ocurre en el receptor, no se recupera con un estímulo disinhibidor.',
+        'Fatiga de respuesta: cae por agotamiento motor; mejora con descanso y no depende del significado del estímulo.'
+      ]}
+    ],
+    scoringTitle: 'Hoja de registro sugerida',
+    scoring: [
+      'Columnas: ensayo, intensidad, latencia (s), amplitud (0-3), duración (s), observaciones.',
+      'Resume por bloque: media de amplitud, tendencia y cambio tras el ensayo de desinhibición.',
+      'Conclusión clínica: «habituación», «sensibilización», «adaptación», «fatiga» o «indeterminado».',
+      'Define un criterio de cambio antes de aplicar (p. ej., descenso ≥ 50 % de la línea base).'
+    ]
+  }),
+
+  'protocolo-programas-reforzamiento-domjan': () => renderBibliographyProtocolDoc({
+    title: 'Programas de reforzamiento y conducta de elección',
+    author: 'Michel Domjan • Principios de aprendizaje y conducta, 6.ª edición en español',
+    subtitle: 'Planifica, grafica y ajusta programas de razón e intervalo, y analiza la elección entre alternativas con la ley de igualación.',
+    area: 'PSICOTERAPIA CONDUCTUAL',
+    citations: [
+      { bookId: 'domjan-aprendizaje-conducta', bookTitle: 'Principios de aprendizaje y conducta', author: 'Domjan', title: 'Cap. 5: Condicionamiento instrumental: fundamentos', page: 143 },
+      { bookId: 'domjan-aprendizaje-conducta', bookTitle: 'Principios de aprendizaje y conducta', author: 'Domjan', title: 'Cap. 6: Programas de reforzamiento y conducta de elección', page: 185 }
+    ],
+    foundation: 'Un programa de reforzamiento especifica la regla que determina cuándo una respuesta produce una consecuencia. La tasa de respuesta y la elección entre alternativas son medidas sensibles a esa regla.',
+    sections: [
+      { badge: 'DISEÑO', title: '1. Selecciona el programa', points: [
+        'Define la conducta objetivo en términos observables y la consecuencia reforzante.',
+        'Elige entre razón fija/variable e intervalo fijo/variable, o entre programas concurrentes.',
+        'Registra los criterios de reforzamiento y las condiciones de privación o disponibilidad.'
+      ]},
+      { badge: 'MONITORIZACIÓN', title: '2. Grafica la tasa de respuesta', points: [
+        'Registra respuestas por minuto en sesiones breves y consecutivas.',
+        'Anota la ocurrencia de reforzadores y los cambios de fase del programa.',
+        'Compara la tasa antes y después del cambio de programa; busca estabilidad antes de introducir otro cambio.'
+      ]},
+      { badge: 'ELECCIÓN', title: '3. Aplica la ley de igualación', points: [
+        'Cuando haya dos alternativas, registra respuestas y reforzadores en cada una.',
+        'Compara la proporción de respuestas con la proporción de reforzadores obtenidos.',
+        'Usa la desviación para ajustar la densidad de reforzamiento y favorecer la alternativa deseada.'
+      ]}
+    ],
+    scoringTitle: 'Registro de sesión',
+    scoring: [
+      'Tabla por fase: programa, duración, respuestas, reforzadores, tasa por minuto.',
+      'Gráfico de tasa de respuesta frente a sesión, con marcadores de cambio de fase.',
+      'Para programas concurrentes: proporción de respuestas A/(A+B) y proporción de reforzadores A/(A+B).',
+      'Decisión de ajuste documentada: mantener, aumentar densidad, pasar a intervalo o introducir extinción.'
+    ]
+  }),
+
+  'protocolo-criterios-dsm-kaplan': () => renderBibliographyProtocolDoc({
+    title: 'Criterios nosológicos y orden de exploración en urgencia psiquiátrica',
+    author: 'Benjamin J. Sadock y Virginia A. Sadock • Sinopsis de Psiquiatría, 10.ª edición',
+    subtitle: 'Consulta rápida para verificar criterios diagnósticos y priorizar la exploración en situaciones de riesgo.',
+    area: 'PSICOPATOLOGÍA',
+    citations: [
+      { bookId: 'kaplan-sinopsis-psiquiatria', bookTitle: 'Sinopsis de Psiquiatría', author: 'Kaplan & Sadock', title: 'Cap. 9: Clasificación y escalas', page: 284 },
+      { bookId: 'kaplan-sinopsis-psiquiatria', bookTitle: 'Sinopsis de Psiquiatría', author: 'Kaplan & Sadock', title: 'Cap. 34: Medicina psiquiátrica de urgencia', page: 897 }
+    ],
+    foundation: 'El manual aborda la clasificación, los trastornos por sustancias, los cuadros del estado de ánimo, ansiedad, psicóticos, alimentarios, del sueño y de personalidad, además de la urgencia psiquiátrica. Este protocolo resume el orden de exploración, no sustituye los criterios completos del texto.',
+    sections: [
+      { badge: 'TRIAJE', title: '1. Descarta riesgos inmediatos', points: [
+        'Riesgo suicida: ideación, plan, intención, preparativos, actos previos y acceso a medios (Cap. 34.1, p. 897).',
+        'Riesgo heteroagresivo, agitación psicomotora y restricción de la capacidad de juicio.',
+        'Delirium, intoxicación, abstinencia y causas orgánicas reversibles (Caps. 10 y 12).'
+      ]},
+      { badge: 'CRITERIOS', title: '2. Verifica el cuadro principal', points: [
+        'Estado de ánimo y bipolaridad: Cap. 15, p. 527; distimia y ciclotimia: p. 562.',
+        'Ansiedad: pánico/agorafobia p. 587, fobias p. 597, TOC p. 604, TEPT p. 612, ansiedad generalizada p. 622.',
+        'Psicosis: esquizofrenia p. 467 y otros trastornos psicóticos p. 498.',
+        'Sustancias p. 381, conducta alimentaria p. 727, sueño p. 749, personalidad p. 791.'
+      ]},
+      { badge: 'DERIVACIÓN', title: '3. Define el destino y el registro', points: [
+        'Registra los criterios cumplidos y la información que falta para confirmar o descartar el cuadro.',
+        'Indica si requiere derivación médica, urgencia psiquiátrica o seguimiento ambulatorio.',
+        'Documenta la comunicación al paciente y a la familia cuando corresponda.'
+      ]}
+    ],
+    scoringTitle: 'Checklist de cierre',
+    scoring: [
+      'Riesgo suicida y heteroagresivo evaluado y registrado.',
+      'Causas orgánicas y consumo de sustancias descartados o en estudio.',
+      'Criterios del cuadro principal verificados contra el capítulo correspondiente.',
+      'Plan de tratamiento y derivación consignados en la ficha del paciente.'
+    ]
+  })
 };
 
 /* ==========================================================================
@@ -9765,6 +10047,15 @@ export function setupAdditionalModalListeners(itemId, modalContent, controller) 
   setupBlockABModalListeners(itemId, modalContent, controller);
 
   if (!modalContent || !controller) return;
+
+  // Aviso clínico global para cualquier ficha que incluya recomendaciones farmacológicas concretas.
+  if (!modalContent.querySelector('.psios-clinical-disclaimer') &&
+      /farmacoterapia|antipsicótic|antidepresiv|mg\/día|benzodiazepin/i.test(modalContent.textContent || '')) {
+    const disclaimer = document.createElement('div');
+    disclaimer.className = 'psios-clinical-disclaimer';
+    disclaimer.innerHTML = '⚠️ <strong>Contenido informativo, no prescriptivo.</strong> Las dosis y fármacos citados proceden de textos de referencia y deben contrastarse con la guía clínica vigente antes de cualquier decisión terapéutica.';
+    modalContent.prepend(disclaimer);
+  }
 
   // Jump buttons to exact book pages in Native PDF Reader
   modalContent.querySelectorAll('[data-book-id]').forEach(btn => {

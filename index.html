@@ -416,6 +416,7 @@
               <button type="button" class="lib-chip" data-category="sindromes">🧬 Síndromes Clínicos</button>
               <button type="button" class="lib-chip" data-category="evaluacion">🔬 Evaluación Clínica</button>
               <button type="button" class="lib-chip" data-category="psicopatologia">🧪 Psicopatología</button>
+              <button type="button" class="lib-chip" data-category="procesos">🧩 Procesos Psicológicos</button>
               <button type="button" class="lib-chip" data-category="semiologia">🩺 Semiología</button>
               <button type="button" class="lib-chip" data-category="infancia">👶 Neurodesarrollo & Infancia</button>
               <button type="button" class="lib-chip" data-category="tests">📋 Tests Psicométricos</button>
@@ -425,7 +426,7 @@
             <div class="library-meta-row">
               <div class="library-meta-left">
                 <span class="library-counter-label" id="library-counter-label">Catálogo clínico disponible</span>
-                <span class="library-count-badge" id="library-count-badge">13 recursos disponibles</span>
+                <span class="library-count-badge" id="library-count-badge">Cargando catálogo…</span>
               </div>
               <div class="library-meta-actions">
                 <button type="button" class="lib-sort-btn" id="btn-library-sort" title="Ordenar catálogo alfabéticamente (A-Z / Z-A)" aria-label="Ordenar catálogo alfabéticamente">
@@ -1111,6 +1112,16 @@
             <textarea id="patient-input-notes" class="modal-textarea" rows="3" placeholder="Síntomas iniciales, derivación, motivo de consulta..."></textarea>
           </div>
 
+          <div class="form-group-field" id="patient-disorders-field">
+            <label for="patient-disorders-search" class="field-label">Problemas / Trastornos clínicos (opcional)</label>
+            <input type="text" id="patient-disorders-search" class="modal-text-input" placeholder="Buscar trastorno, síndrome o cuadro clínico..." autocomplete="off" />
+            <div id="patient-disorders-results" class="psios-disorder-results" aria-live="polite"></div>
+            <div id="patient-disorders-selected" class="psios-disorder-selected" aria-live="polite"></div>
+            <small style="display: block; margin-top: 0.35rem; color: var(--text-tertiary); font-size: 0.72rem;">
+              Etiquetas orientativas (DSM-5-TR / CIE-11) tomadas del catálogo clínico de PsiOS; no constituyen un diagnóstico y quedan asociadas a esta historia clínica.
+            </small>
+          </div>
+
           <div class="modal-card-footer">
             <button type="button" class="modal-btn-cancel" id="btn-cancel-patient-modal">Cancelar</button>
             <button type="submit" class="modal-btn-submit" id="btn-submit-patient">Guardar Paciente</button>
@@ -1139,6 +1150,7 @@
             <div style="font-size: 0.8rem; color: var(--text-secondary); line-height: 1.5;">
               <strong style="color: var(--text-primary); display: block; margin-bottom: 0.15rem;">Privacidad Estricta de Datos Médicos</strong>
               El archivo descargado estará protegido con contraseña. Toda la información clínica (datos personales, evolución, notas manuscritas y citas) se empaquetará en un archivo <code>.psios</code> cifrado e ilegible para terceros.
+              <br/><br/><strong style="color: #b45309;">⚠️ Aviso sobre la nube:</strong> la sincronización automática entre equipos usa Cloudflare KV con datos en claro. Para resguardos sensibles o traslado de información, utiliza este archivo cifrado; no dependas únicamente de la copia en la nube.
             </div>
           </div>
 
@@ -1170,10 +1182,10 @@
           <div class="form-group-field">
             <label for="export-password-input" class="field-label">Contraseña de Cifrado <span class="required">*</span></label>
             <div style="position: relative;">
-              <input type="password" id="export-password-input" class="modal-text-input" placeholder="Ingresa una clave segura (mín. 4 caracteres)..." required />
+              <input type="password" id="export-password-input" class="modal-text-input" placeholder="Ingresa una clave segura (mín. 6 caracteres)..." required />
               <button type="button" id="btn-toggle-export-pwd" style="position: absolute; right: 0.75rem; top: 50%; transform: translateY(-50%); background: none; border: none; cursor: pointer; color: var(--text-tertiary); font-size: 0.88rem;">👁️</button>
             </div>
-            <span class="field-error-hint" id="err-export-pwd">La contraseña debe tener al menos 4 caracteres.</span>
+            <span class="field-error-hint" id="err-export-pwd">La contraseña debe tener al menos 6 caracteres.</span>
           </div>
 
           <div class="form-group-field">
@@ -1496,6 +1508,9 @@
             </button>
             <button type="button" class="sheet-action-secondary" id="btn-sheet-export-encrypted" title="Exportar este paciente con cifrado AES-256">
               <span>🔒 Exportar Cifrado</span>
+            </button>
+            <button type="button" class="sheet-action-secondary" id="btn-sheet-edit-disorders" title="Editar los problemas/trastornos asociados a este paciente">
+              <span>🏷️ Editar Trastornos</span>
             </button>
           </div>
           <button type="button" class="modal-btn-cancel" id="btn-close-patient-sheet-footer">Cerrar</button>
