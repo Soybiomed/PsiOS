@@ -2695,6 +2695,436 @@ const LIBRARY_CATALOG = [
     ]
   },
   {
+    id: 'infancia-santrock-7ed',
+    title: 'Psicología del Desarrollo en la Infancia',
+    category: 'books',
+    categoryLabel: 'Tratado de Desarrollo Infantil',
+    isBook: true,
+    code: 'LIB-DES-SAN-01',
+    icon: '👶',
+    author: 'John W. Santrock',
+    badge: 'McGraw-Hill • 7.ª Edición • 17 Capítulos',
+    cloudHosted: true,
+    coverImage: '/libros/PORTADA_INFANCIA-JOHN W. SANTROCK.png',
+    localCoverUrl: '/libros/PORTADA_INFANCIA-JOHN W. SANTROCK.png',
+    pdfUrl: '/libros/INFANCIA-JOHN W. SANTROCK.pdf',
+    localPdfUrl: '/libros/INFANCIA-JOHN W. SANTROCK.pdf',
+    areas: ['DESARROLLO INFANTIL', 'PSICOLOGÍA EVOLUTIVA', 'EDUCACIÓN', 'EVALUACIÓN CLÍNICA'],
+    academicAffiliation: 'University of Texas at Dallas • McGraw-Hill/Interamericana de España, 7.ª edición en español (2004)',
+    summary: 'Tratado clásico del desarrollo infantil desde la concepción hasta la adolescencia. Integra procesos biológicos, cognitivos y socioemocionales, investigación empírica, diversidad cultural y aplicaciones educativas y clínicas a lo largo de 17 capítulos.',
+    topics: [
+      'Historia, teorías y métodos de investigación del desarrollo infantil',
+      'Comienzos biológicos, herencia, desarrollo prenatal y nacimiento',
+      'Desarrollo físico, cognitivo y socioemocional en la primera infancia',
+      'Niñez temprana e intermedia: lenguaje, cognición, moral, familia e iguales',
+      'Adolescencia: pubertad, identidad, relaciones y contexto escolar'
+    ],
+    indexTree: [
+      { part: 'SECCIÓN 1: La naturaleza del desarrollo del niño', page: 28, items: [
+        { title: '1. Introducción', page: 28 },
+        { title: '2. La ciencia del desarrollo del niño', page: 46 }
+      ]},
+      { part: 'SECCIONES 2-3: Comienzos biológicos y primera infancia', page: 76, items: [
+        { title: '3. Comienzos biológicos', page: 76 },
+        { title: '4. Desarrollo prenatal', page: 98 },
+        { title: '5. Nacimiento', page: 122 },
+        { title: '6. Desarrollo físico en la primera infancia', page: 142 },
+        { title: '7. Desarrollo cognitivo en la primera infancia', page: 174 },
+        { title: '8. Desarrollo socioemocional en la primera infancia', page: 196 }
+      ]},
+      { part: 'SECCIONES 4-5: Niñez temprana, intermedia y tardía', page: 220, items: [
+        { title: '9. Desarrollo físico en la niñez temprana', page: 220 },
+        { title: '10. Desarrollo cognitivo en la niñez temprana', page: 240 },
+        { title: '11. Desarrollo socioemocional en la niñez temprana', page: 270 },
+        { title: '12. Desarrollo físico en la niñez intermedia y tardía', page: 308 },
+        { title: '13. Desarrollo cognitivo en la niñez intermedia y tardía', page: 330 },
+        { title: '14. Desarrollo socioemocional en la niñez intermedia y tardía', page: 366 }
+      ]},
+      { part: 'SECCIÓN 6: Adolescencia', page: 402, items: [
+        { title: '15. Desarrollo físico en la adolescencia', page: 402 },
+        { title: '16. Desarrollo cognitivo en la adolescencia', page: 434 },
+        { title: '17. Desarrollo socioemocional en la adolescencia', page: 462 }
+      ]}
+    ],
+    chapters: [
+      { title: 'Cap. 1: Introducción (PDF pág. 28)', page: 28 },
+      { title: 'Cap. 2: La ciencia del desarrollo del niño (PDF pág. 46)', page: 46 },
+      { title: 'Cap. 3: Comienzos biológicos (PDF pág. 76)', page: 76 },
+      { title: 'Cap. 4: Desarrollo prenatal (PDF pág. 98)', page: 98 },
+      { title: 'Cap. 5: Nacimiento (PDF pág. 122)', page: 122 },
+      { title: 'Cap. 6: Desarrollo físico en la primera infancia (PDF pág. 142)', page: 142 },
+      { title: 'Cap. 7: Desarrollo cognitivo en la primera infancia (PDF pág. 174)', page: 174 },
+      { title: 'Cap. 8: Desarrollo socioemocional en la primera infancia (PDF pág. 196)', page: 196 },
+      { title: 'Cap. 9: Desarrollo físico en la niñez temprana (PDF pág. 220)', page: 220 },
+      { title: 'Cap. 10: Desarrollo cognitivo en la niñez temprana (PDF pág. 240)', page: 240 },
+      { title: 'Cap. 11: Desarrollo socioemocional en la niñez temprana (PDF pág. 270)', page: 270 },
+      { title: 'Cap. 12: Desarrollo físico en la niñez intermedia y tardía (PDF pág. 308)', page: 308 },
+      { title: 'Cap. 13: Desarrollo cognitivo en la niñez intermedia y tardía (PDF pág. 330)', page: 330 },
+      { title: 'Cap. 14: Desarrollo socioemocional en la niñez intermedia y tardía (PDF pág. 366)', page: 366 },
+      { title: 'Cap. 15: Desarrollo físico en la adolescencia (PDF pág. 402)', page: 402 },
+      { title: 'Cap. 16: Desarrollo cognitivo en la adolescencia (PDF pág. 434)', page: 434 },
+      { title: 'Cap. 17: Desarrollo socioemocional en la adolescencia (PDF pág. 462)', page: 462 }
+    ],
+    details: {
+      edition: '7.ª edición en español, McGraw-Hill/Interamericana de España, 2004. ISBN 84-481-3794-9',
+      pages: '586 páginas (PDF)',
+      scope: 'Desarrollo físico, cognitivo y socioemocional del niño desde la concepción hasta la adolescencia.',
+      clinicalGuidance: 'Base evolutiva para comprender la normalidad del desarrollo, detectar desviaciones y contextualizar la evaluación clínica infantil.'
+    }
+  },
+  {
+    id: 'psicologia-desarrollo-ciclo-vital-santrock',
+    title: 'Psicología del Desarrollo: El Ciclo Vital',
+    category: 'books',
+    categoryLabel: 'Tratado de Desarrollo Evolutivo',
+    isBook: true,
+    code: 'LIB-DES-SAN-02',
+    icon: '🧬',
+    author: 'John W. Santrock',
+    badge: 'McGraw-Hill • 10.ª Edición • Capítulo 11 (extracto)',
+    cloudHosted: true,
+    coverImage: '/libros/PORTADA_PSICOLOGÍA DEL DESARROLLO-EL CICLO VITAL-JOHN W..png',
+    localCoverUrl: '/libros/PORTADA_PSICOLOGÍA DEL DESARROLLO-EL CICLO VITAL-JOHN W..png',
+    pdfUrl: '/libros/PSICOLOGÍA DEL DESARROLLO-EL CICLO VITAL-JOHN W..pdf',
+    localPdfUrl: '/libros/PSICOLOGÍA DEL DESARROLLO-EL CICLO VITAL-JOHN W..pdf',
+    areas: ['DESARROLLO EVOLUTIVO', 'PSICOLOGÍA DEL CICLO VITAL', 'PSICOLOGÍA EVOLUTIVA', 'EDUCACIÓN'],
+    academicAffiliation: 'McGraw-Hill • 10.ª edición en español • Extracto del capítulo 11',
+    summary: 'Extracto de 39 páginas de la 10.ª edición de Psicología del Desarrollo: El Ciclo Vital (Santrock). Corresponde al capítulo 11, Desarrollo socioemocional en la niñez intermedia y tardía: autoconcepto y autoestima, desarrollo emocional y moral (Kohlberg y Gilligan), género, relaciones paterno-filiales, cambios familiares, amistad, estatus entre iguales, cognición social, acoso escolar y escuela.',
+    topics: [
+      'Autoconcepto, autoestima y desarrollo del yo',
+      'Desarrollo emocional e inteligencia emocional',
+      'Desarrollo moral: niveles de Kohlberg y perspectiva de Gilligan',
+      'Género y socialización',
+      'Familia, relaciones paterno-filiales y cambios sociales',
+      'Iguales, amistad, estatus social, cognición social y acoso escolar',
+      'Escuela, aprendizaje y rendimiento académico'
+    ],
+    indexTree: [
+      { part: 'CAPÍTULO 11: Desarrollo socioemocional en la niñez intermedia y tardía', page: 2, items: [
+        { title: 'Desarrollo emocional y de la personalidad: el yo', page: 5 },
+        { title: 'Desarrollo emocional e inteligencia emocional', page: 8 },
+        { title: 'Desarrollo moral: Kohlberg y Gilligan', page: 10 },
+        { title: 'Género', page: 17 },
+        { title: 'La familia y las relaciones paterno-filiales', page: 22 },
+        { title: 'Los iguales: amigos, estatus y cognición social', page: 24 },
+        { title: 'Acoso escolar (bullying)', page: 28 },
+        { title: 'La escuela y el rendimiento escolar', page: 30 }
+      ]}
+    ],
+    chapters: [
+      { title: 'Cap. 11: Desarrollo socioemocional en la niñez intermedia y tardía (PDF pág. 2)', page: 2 }
+    ],
+    details: {
+      edition: '10.ª edición, McGraw-Hill • Extracto de 39 páginas del capítulo 11',
+      pages: '39 páginas (extracto)',
+      scope: 'Desarrollo socioemocional, moral y escolar en la niñez intermedia y tardía.',
+      clinicalGuidance: 'Material de consulta para evaluar autoestima, razonamiento moral, dinámica familiar, relaciones entre iguales y acoso escolar en escolares.'
+    }
+  },
+  {
+    id: 'pruebas-psicologicas-gregory',
+    title: 'Pruebas Psicológicas: Historia, Principios y Aplicaciones',
+    category: 'books',
+    categoryLabel: 'Tratado de Evaluación Psicológica',
+    isBook: true,
+    code: 'LIB-EVA-GRE-01',
+    icon: '📝',
+    author: 'Robert J. Gregory',
+    badge: 'Pearson • 6.ª Edición • 12 Capítulos',
+    cloudHosted: true,
+    coverImage: '/libros/PORTADA_Pruebas-Psicológicas-Robert J. GREGORY.png',
+    localCoverUrl: '/libros/PORTADA_Pruebas-Psicológicas-Robert J. GREGORY.png',
+    pdfUrl: '/libros/Pruebas-Psicológicas-Robert J. GREGORY.pdf',
+    localPdfUrl: '/libros/Pruebas-Psicológicas-Robert J. GREGORY.pdf',
+    areas: ['EVALUACIÓN PSICOLÓGICA', 'PSICOMETRÍA', 'NEUROPSICOLOGÍA', 'PSICOLOGÍA CLÍNICA', 'INVESTIGACIÓN'],
+    academicAffiliation: 'Wheaton College • Pearson Educación, 6.ª edición en español (2012). ISBN 978-607-32-0864-2',
+    summary: 'Manual de evaluación psicológica que integra la historia de las pruebas, los fundamentos psicométricos (normas, confiabilidad, validez y elaboración de instrumentos), las pruebas de inteligencia y aprovechamiento, la evaluación de poblaciones especiales, la personalidad, la neuropsicología, el ámbito laboral y el marco legal. 12 capítulos.',
+    topics: [
+      'Aplicaciones, consecuencias e implicaciones éticas y sociales de las pruebas',
+      'Historia de la evaluación psicológica en China, Europa y Estados Unidos',
+      'Normas, estandarización, confiabilidad y error de medición',
+      'Validez y desarrollo de pruebas: contenido, criterio y constructo',
+      'Teorías de la inteligencia y pruebas individuales y grupales',
+      'Sesgo, controversias y evaluación de poblaciones especiales',
+      'Pruebas de personalidad, técnicas proyectivas y autoinformes',
+      'Evaluación de la normalidad, fortalezas humanas y neuropsicología',
+      'Evaluación laboral, legislación y futuro de la medición'
+    ],
+    indexTree: [
+      { part: 'FUNDAMENTOS HISTÓRICOS Y PSICOMÉTRICOS', page: 24, items: [
+        { title: '1. Aplicaciones y consecuencias de la evaluación psicológica', page: 24 },
+        { title: '2. Historia de la evaluación psicológica', page: 63 },
+        { title: '3. Normas y confiabilidad', page: 90 },
+        { title: '4. Validez y desarrollo de las pruebas', page: 132 }
+      ]},
+      { part: 'INTELIGENCIA, POBLACIONES ESPECIALES Y PERSONALIDAD', page: 174, items: [
+        { title: '5. Teorías y pruebas individuales de inteligencia y aprovechamiento', page: 174 },
+        { title: '6. Pruebas grupales y controversias en la medición de habilidades', page: 237 },
+        { title: '7. Evaluación de poblaciones especiales', page: 296 },
+        { title: '8. Orígenes de las pruebas de personalidad', page: 337 },
+        { title: '9. Evaluación de la normalidad y las fortalezas humanas', page: 396 }
+      ]},
+      { part: 'NEUROPSICOLOGÍA, ÁMBITO LABORAL Y FUTURO', page: 437, items: [
+        { title: '10. Evaluación y exploración neuropsicológicas', page: 437 },
+        { title: '11. Evaluación laboral y ocupacional', page: 466 },
+        { title: '12. Cuestiones legales y el futuro de las pruebas', page: 504 },
+        { title: 'Glosario', page: 556 },
+        { title: 'Referencias', page: 568 }
+      ]}
+    ],
+    chapters: [
+      { title: 'Cap. 1: Aplicaciones y consecuencias de la evaluación (PDF pág. 24)', page: 24 },
+      { title: 'Cap. 2: Historia de la evaluación psicológica (PDF pág. 63)', page: 63 },
+      { title: 'Cap. 3: Normas y confiabilidad (PDF pág. 90)', page: 90 },
+      { title: 'Cap. 4: Validez y desarrollo de las pruebas (PDF pág. 132)', page: 132 },
+      { title: 'Cap. 5: Teorías y pruebas de inteligencia (PDF pág. 174)', page: 174 },
+      { title: 'Cap. 6: Pruebas grupales y controversias (PDF pág. 237)', page: 237 },
+      { title: 'Cap. 7: Evaluación de poblaciones especiales (PDF pág. 296)', page: 296 },
+      { title: 'Cap. 8: Orígenes de las pruebas de personalidad (PDF pág. 337)', page: 337 },
+      { title: 'Cap. 9: Normalidad y fortalezas humanas (PDF pág. 396)', page: 396 },
+      { title: 'Cap. 10: Evaluación y exploración neuropsicológicas (PDF pág. 437)', page: 437 },
+      { title: 'Cap. 11: Evaluación laboral y ocupacional (PDF pág. 466)', page: 466 },
+      { title: 'Cap. 12: Cuestiones legales y futuro de las pruebas (PDF pág. 504)', page: 504 },
+      { title: 'Glosario (PDF pág. 556)', page: 556 }
+    ],
+    details: {
+      edition: '6.ª edición en español, Pearson Educación, México, 2012. ISBN 978-607-32-0864-2',
+      pages: '650 páginas (PDF)',
+      scope: 'Historia, principios psicométricos y aplicaciones clínicas, educativas, neuropsicológicas y laborales de las pruebas psicológicas.',
+      clinicalGuidance: 'Obra de consulta para seleccionar, administrar e interpretar pruebas con criterios de validez, confiabilidad y equidad, y para fundamentar informes periciales y clínicos.'
+    }
+  },
+  {
+    id: 'psicologia-social-myers-13ed',
+    title: 'Psicología Social',
+    category: 'books',
+    categoryLabel: 'Tratado de Psicología Social',
+    isBook: true,
+    code: 'LIB-SOC-MYE-01',
+    icon: '👥',
+    author: 'David G. Myers y Jean M. Twenge',
+    badge: 'McGraw-Hill • 13.ª Edición • 16 Capítulos',
+    cloudHosted: true,
+    coverImage: '/libros/PORTADA_Psicologia-Social-13e-DAVID G. MYERS.jpg',
+    localCoverUrl: '/libros/PORTADA_Psicologia-Social-13e-DAVID G. MYERS.jpg',
+    pdfUrl: '/libros/Psicologia-Social-13e-DAVID G. MYERS.pdf',
+    localPdfUrl: '/libros/Psicologia-Social-13e-DAVID G. MYERS.pdf',
+    areas: ['PSICOLOGÍA SOCIAL', 'PSICOLOGÍA CLÍNICA', 'INVESTIGACIÓN', 'SALUD PÚBLICA', 'EDUCACIÓN'],
+    academicAffiliation: 'Hope College • San Diego State University • McGraw-Hill Education, 13.ª edición',
+    summary: 'Manual de referencia de psicología social: el yo en un mundo social, juicios y creencias, actitudes y conducta, genética, cultura y género, conformidad y obediencia, persuasión, influencia del grupo, prejuicio, agresión, atracción e intimidad, conducta prosocial, conflicto y pacificación, y aplicaciones clínicas, jurídicas y ambientales. 16 capítulos.',
+    topics: [
+      'Pensamiento social: el yo, juicios, creencias y actitudes',
+      'Influencia social: genética, cultura, género, conformidad, obediencia y persuasión',
+      'Relaciones sociales: atracción, ayuda, agresión, prejuicio y conflicto',
+      'Aplicaciones clínicas, jurídicas y de sostenibilidad',
+      'Métodos de investigación y relevancia de la psicología social para la práctica clínica'
+    ],
+    indexTree: [
+      { part: 'PENSAMIENTO SOCIAL', page: 26, items: [
+        { title: '1. Introducción a la psicología social', page: 26 },
+        { title: '2. El yo en un mundo social', page: 52 },
+        { title: '3. Juicios y creencias sociales', page: 84 },
+        { title: '4. Comportamiento y actitudes', page: 120 },
+        { title: '5. Genética, cultura y género', page: 146 }
+      ]},
+      { part: 'INFLUENCIA Y RELACIONES SOCIALES', page: 179, items: [
+        { title: '6. Conformidad y obediencia', page: 179 },
+        { title: '7. Persuasión', page: 212 },
+        { title: '8. Influencia del grupo', page: 242 },
+        { title: '9. Prejuicio', page: 282 },
+        { title: '10. Agresión', page: 323 },
+        { title: '11. Atracción e intimidad', page: 362 },
+        { title: '12. Ayuda', page: 406 },
+        { title: '13. Conflicto y pacificación', page: 445 }
+      ]},
+      { part: 'APLICACIONES', page: 484, items: [
+        { title: '14. Psicología social en la práctica clínica', page: 484 },
+        { title: '15. Psicología social en los tribunales', page: 516 },
+        { title: '16. Psicología social y futuro sostenible', page: 544 },
+        { title: 'Glosario', page: 610 }
+      ]}
+    ],
+    chapters: [
+      { title: 'Cap. 1: Introducción a la psicología social (PDF pág. 26)', page: 26 },
+      { title: 'Cap. 2: El yo en un mundo social (PDF pág. 52)', page: 52 },
+      { title: 'Cap. 3: Juicios y creencias sociales (PDF pág. 84)', page: 84 },
+      { title: 'Cap. 4: Comportamiento y actitudes (PDF pág. 120)', page: 120 },
+      { title: 'Cap. 5: Genética, cultura y género (PDF pág. 146)', page: 146 },
+      { title: 'Cap. 6: Conformidad y obediencia (PDF pág. 179)', page: 179 },
+      { title: 'Cap. 7: Persuasión (PDF pág. 212)', page: 212 },
+      { title: 'Cap. 8: Influencia del grupo (PDF pág. 242)', page: 242 },
+      { title: 'Cap. 9: Prejuicio (PDF pág. 282)', page: 282 },
+      { title: 'Cap. 10: Agresión (PDF pág. 323)', page: 323 },
+      { title: 'Cap. 11: Atracción e intimidad (PDF pág. 362)', page: 362 },
+      { title: 'Cap. 12: Ayuda (PDF pág. 406)', page: 406 },
+      { title: 'Cap. 13: Conflicto y pacificación (PDF pág. 445)', page: 445 },
+      { title: 'Cap. 14: Psicología social en la práctica clínica (PDF pág. 484)', page: 484 },
+      { title: 'Cap. 15: Psicología social en los tribunales (PDF pág. 516)', page: 516 },
+      { title: 'Cap. 16: Psicología social y futuro sostenible (PDF pág. 544)', page: 544 },
+      { title: 'Glosario (PDF pág. 610)', page: 610 }
+    ],
+    details: {
+      edition: '13.ª edición, McGraw-Hill Education, 2019',
+      pages: '617 páginas (PDF)',
+      scope: 'Fundamentos, investigación y aplicaciones de la psicología social a la conducta humana y a la práctica profesional.',
+      clinicalGuidance: 'Aporta marcos para comprender influencia social, prejuicio, obediencia, actitudes y conducta prosocial en la entrevista, la relación terapéutica y la intervención comunitaria.'
+    }
+  },
+  {
+    id: 'psicoterapias-contemporaneas-oblitas',
+    title: 'Psicoterapias Contemporáneas',
+    category: 'books',
+    categoryLabel: 'Tratado de Psicoterapia',
+    isBook: true,
+    code: 'LIB-PSI-OBL-01',
+    icon: '💬',
+    author: 'Luis A. Oblitas',
+    badge: 'Cengage Learning • 18 Capítulos',
+    cloudHosted: true,
+    coverImage: '/libros/PORTADA_Psiocterapias-Contemporanias-Luis A.OBLITAS.png',
+    localCoverUrl: '/libros/PORTADA_Psiocterapias-Contemporanias-Luis A.OBLITAS.png',
+    pdfUrl: '/libros/Psiocterapias-Contemporanias-Luis A.OBLITAS.pdf',
+    localPdfUrl: '/libros/Psiocterapias-Contemporanias-Luis A.OBLITAS.pdf',
+    areas: ['PSICOTERAPIA', 'PSICOLOGÍA CLÍNICA', 'SALUD MENTAL', 'FORMACIÓN CLÍNICA'],
+    academicAffiliation: 'Luis Armando Oblitas • Cengage Learning Latinoamérica',
+    summary: 'Panorámica de las principales corrientes psicoterapéuticas: proceso terapéutico, estilo personal del terapeuta, metodología de investigación, psicoanálisis, terapia cognitivo-conductual, terapia de conducta, enfoque centrado en la persona, terapia de grupo y de familia, terapia racional emotiva, logoterapia, terapia breve sistémica, psicoterapia corporal, transpersonal, espiritualidad, enfoque integracionista, terapia de posibilidades y constelaciones familiares. 18 capítulos.',
+    topics: [
+      'Aspectos básicos: proceso terapéutico, estilo del terapeuta e investigación',
+      'Enfoques clásicos: psicoanálisis, cognitivo-conductual y terapia de conducta',
+      'Enfoques contemporáneos: humanista, grupal, familiar, TREC, logoterapia y sistémico breve',
+      'Enfoques de vanguardia: psicoterapia corporal, transpersonal, espiritual, integracionista, terapia de posibilidades y constelaciones familiares',
+      'Criterios de indicación y comparación entre modelos'
+    ],
+    indexTree: [
+      { part: 'PRIMERA PARTE: Aspectos básicos', page: 23, items: [
+        { title: '1. El proceso terapéutico', page: 23 },
+        { title: '2. El estilo personal del terapeuta', page: 37 },
+        { title: '3. Metodología de investigación en psicoterapia', page: 51 }
+      ]},
+      { part: 'SEGUNDA PARTE: Enfoques clásicos', page: 87, items: [
+        { title: '4. Psicoanálisis', page: 87 },
+        { title: '5. Terapia cognitivo-conductual', page: 111 },
+        { title: '6. Terapia de conducta', page: 135 },
+        { title: '7. Más allá de la psicoterapia tradicional', page: 165 },
+        { title: '8. Psicoterapia de grupo', page: 179 },
+        { title: '9. Terapias de familia', page: 203 }
+      ]},
+      { part: 'TERCERA PARTE: Enfoques contemporáneos', page: 223, items: [
+        { title: '10. Terapia racional emotiva', page: 223 },
+        { title: '11. Logoterapia', page: 247 },
+        { title: '12. Psicoterapia breve sistémica', page: 267 },
+        { title: '13. La psicoterapia corporal y la clínica posreichiana', page: 287 }
+      ]},
+      { part: 'CUARTA PARTE: Enfoques de vanguardia', page: 327, items: [
+        { title: '14. Psicoterapia transpersonal', page: 327 },
+        { title: '15. Psicoterapia y espiritualidad', page: 353 },
+        { title: '16. Psicoterapia integracionista', page: 367 },
+        { title: '17. Terapia de posibilidades', page: 385 },
+        { title: '18. Terapia sistémica transgeneracional de Bert Hellinger: las constelaciones familiares', page: 411 }
+      ]}
+    ],
+    chapters: [
+      { title: 'Cap. 1: El proceso terapéutico (PDF pág. 23)', page: 23 },
+      { title: 'Cap. 2: El estilo personal del terapeuta (PDF pág. 37)', page: 37 },
+      { title: 'Cap. 3: Metodología de investigación en psicoterapia (PDF pág. 51)', page: 51 },
+      { title: 'Cap. 4: Psicoanálisis (PDF pág. 87)', page: 87 },
+      { title: 'Cap. 5: Terapia cognitivo-conductual (PDF pág. 111)', page: 111 },
+      { title: 'Cap. 6: Terapia de conducta (PDF pág. 135)', page: 135 },
+      { title: 'Cap. 7: Más allá de la psicoterapia tradicional (PDF pág. 165)', page: 165 },
+      { title: 'Cap. 8: Psicoterapia de grupo (PDF pág. 179)', page: 179 },
+      { title: 'Cap. 9: Terapias de familia (PDF pág. 203)', page: 203 },
+      { title: 'Cap. 10: Terapia racional emotiva (PDF pág. 223)', page: 223 },
+      { title: 'Cap. 11: Logoterapia (PDF pág. 247)', page: 247 },
+      { title: 'Cap. 12: Psicoterapia breve sistémica (PDF pág. 267)', page: 267 },
+      { title: 'Cap. 13: Psicoterapia corporal y clínica posreichiana (PDF pág. 287)', page: 287 },
+      { title: 'Cap. 14: Psicoterapia transpersonal (PDF pág. 327)', page: 327 },
+      { title: 'Cap. 15: Psicoterapia y espiritualidad (PDF pág. 353)', page: 353 },
+      { title: 'Cap. 16: Psicoterapia integracionista (PDF pág. 367)', page: 367 },
+      { title: 'Cap. 17: Terapia de posibilidades (PDF pág. 385)', page: 385 },
+      { title: 'Cap. 18: Constelaciones familiares de Bert Hellinger (PDF pág. 411)', page: 411 }
+    ],
+    details: {
+      edition: 'Cengage Learning Latinoamérica',
+      pages: '427 páginas (PDF)',
+      scope: 'Comparación histórica, teórica y técnica de los principales modelos psicoterapéuticos.',
+      clinicalGuidance: 'Facilita la elección razonada del modelo terapéutico según el problema, el contexto y las características del paciente, y la integración de técnicas de distintos enfoques.'
+    }
+  },
+  {
+    id: 'neurociencia-cognitiva-redolar',
+    title: 'Neurociencia Cognitiva',
+    category: 'books',
+    categoryLabel: 'Tratado de Neurociencia Cognitiva',
+    isBook: true,
+    code: 'LIB-NEU-RED-01',
+    icon: '🧠',
+    author: 'Diego Redolar Ripoll',
+    badge: 'Editorial Médica Panamericana • Obra de Referencia • 830 Páginas',
+    cloudHosted: true,
+    coverImage: '/libros/PORTADA_neurociencia-cognitiva-by-diego-redolar-ripoll.png',
+    localCoverUrl: '/libros/PORTADA_neurociencia-cognitiva-by-diego-redolar-ripoll.png',
+    pdfUrl: 'https://pub-f80b9608d3c840b094f0f3ba5b2599b0.r2.dev/neurociencia-cognitiva-by-diego-redolar-ripoll.pdf',
+    areas: ['NEUROCIENCIA', 'NEUROPSICOLOGÍA', 'COGNICIÓN', 'INVESTIGACIÓN', 'EVALUACIÓN CLÍNICA'],
+    academicAffiliation: 'Universitat Oberta de Catalunya • Editorial Médica Panamericana',
+    summary: 'Tratado de neurociencia cognitiva que conecta la biología del sistema nervioso con los procesos mentales: bases celulares y moleculares, técnicas de exploración, sistemas sensoriales, atención, percepción, memoria, aprendizaje, lenguaje, funciones ejecutivas, emoción, conciencia, plasticidad y desarrollo. 830 páginas.',
+    topics: [
+      'Bases celulares, moleculares y anatómicas del sistema nervioso',
+      'Métodos de estudio: neuroimagen, electrofisiología y lesión',
+      'Sistemas sensoriales y percepción',
+      'Atención, orientación y control ejecutivo',
+      'Memoria, aprendizaje y plasticidad sináptica',
+      'Lenguaje, lectura y comunicación',
+      'Funciones ejecutivas, toma de decisiones y cognición social',
+      'Emoción, motivación, conciencia y ritmos biológicos'
+    ],
+    chapters: [
+      { title: 'Inicio del documento (PDF pág. 1)', page: 1 }
+    ],
+    details: {
+      edition: 'Editorial Médica Panamericana',
+      pages: '830 páginas (PDF)',
+      scope: 'Fundamentos neurobiológicos de la cognición y su evaluación.',
+      clinicalGuidance: 'Base para interpretar hallazgos neuropsicológicos y de neuroimagen, comprender la organización funcional del cerebro y fundamentar la rehabilitación cognitiva.'
+    }
+  },
+  {
+    id: 'neuropsicologia-humana-kolb-whishaw',
+    title: 'Neuropsicología Humana',
+    category: 'books',
+    categoryLabel: 'Tratado de Neuropsicología Clínica',
+    isBook: true,
+    code: 'LIB-NEU-KOL-01',
+    icon: '🧠',
+    author: 'Bryan Kolb e Ian Q. Whishaw',
+    badge: 'Editorial Médica Panamericana • 7.ª Edición • 904 Páginas',
+    cloudHosted: true,
+    coverImage: '/libros/PORTADA_neuropsicologia-humana-7ed.png',
+    localCoverUrl: '/libros/PORTADA_neuropsicologia-humana-7ed.png',
+    pdfUrl: 'https://pub-f80b9608d3c840b094f0f3ba5b2599b0.r2.dev/neuropsicologia-humana-7ed.pdf',
+    areas: ['NEUROPSICOLOGÍA', 'NEUROCIENCIA', 'EVALUACIÓN CLÍNICA', 'REHABILITACIÓN', 'PSICOPATOLOGÍA'],
+    academicAffiliation: 'University of Lethbridge • Editorial Médica Panamericana, 7.ª edición (2017). ISBN 978-950-06-9678-4',
+    summary: 'Tratado de referencia en neuropsicología clínica: organización y desarrollo del sistema nervioso, plasticidad cerebral, evaluación neuropsicológica, trastornos del desarrollo, daño cerebral vascular y traumático, epilepsia, tumores, demencias, trastornos psiquiátricos y rehabilitación cognitiva. 904 páginas.',
+    topics: [
+      'Organización estructural y funcional del sistema nervioso',
+      'Desarrollo cerebral y plasticidad a lo largo del ciclo vital',
+      'Métodos de evaluación neuropsicológica',
+      'Trastornos del desarrollo y del aprendizaje',
+      'Daño cerebral adquirido: vascular, traumático y tumoral',
+      'Epilepsia y demencias',
+      'Neuropsicología de los trastornos psiquiátricos',
+      'Rehabilitación cognitiva y recuperación funcional'
+    ],
+    chapters: [
+      { title: 'Inicio del documento (PDF pág. 1)', page: 1 }
+    ],
+    details: {
+      edition: '7.ª edición, Editorial Médica Panamericana, 2017. ISBN 978-950-06-9678-4',
+      pages: '904 páginas (PDF)',
+      scope: 'Neuropsicología clínica: bases neurales, evaluación y rehabilitación de los trastornos cognitivos y conductuales.',
+      clinicalGuidance: 'Obra de consulta para fundamentar la evaluación neuropsicológica, la formulación de casos y el diseño de programas de rehabilitación cognitiva.'
+    }
+  },
+  {
     id: 'test-harris-lateralidad',
     title: 'TEST DE HARRIS ( OBSERVACIÓN DE LA LATERALIDAD)',
     category: 'tests',
@@ -4181,7 +4611,7 @@ function getConsciousnessDocHtml() {
                   <td>Estado de marcada reducción de la actividad espontánea y de las respuestas. Capponi advierte que no constituye un síndrome único, pues puede aparecer en diferentes condiciones clínicas.</td>
                 </tr>
                 <tr>
-                  <td><strong class="table-type-tag" style="background: rgba(239, 68, 68, 0.15); color: #dc2626;">Coma</strong></td>
+                  <td><strong class="table-type-tag" style="background: rgba(239, 68, 68, 0.15); color: #b91c1c;">Coma</strong></td>
                   <td>Ausencia de vigilia y de respuesta consciente al entorno. Requiere atención médica urgente.</td>
                 </tr>
               </tbody>
@@ -4195,7 +4625,7 @@ function getConsciousnessDocHtml() {
               <span>Somnolencia</span> <span>→</span>
               <span>Obnubilación</span> <span>→</span>
               <span>Estupor/sopor</span> <span>→</span>
-              <span style="color: #dc2626;">Coma</span>
+              <span style="color: #b91c1c;">Coma</span>
             </div>
             <p class="orientation-small-note" style="margin: 0.35rem 0 0 0;">
               No todos los pacientes evolucionan siguiendo esta secuencia. Además, el estupor no debe interpretarse exclusivamente como una alteración del nivel de conciencia, ya que también puede presentarse en estados de inhibición psicomotora (Capponi).
@@ -4346,7 +4776,7 @@ function getConsciousnessDocHtml() {
                 <td>Estado circulatorio y signos de compromiso general.</td>
               </tr>
               <tr>
-                <td><strong style="color: #dc2626;">Coma</strong></td>
+                <td><strong style="color: #b91c1c;">Coma</strong></td>
                 <td>Ausencia prolongada de vigilia y de respuesta consciente.</td>
                 <td>Respuesta neurológica y necesidad de soporte médico urgente.</td>
               </tr>
@@ -4375,8 +4805,8 @@ function getConsciousnessDocHtml() {
         </div>
 
         <!-- Signos de alarma & FAST -->
-        <div class="orientation-clinical-alert" style="margin-top: 1rem; background: rgba(239, 68, 68, 0.08); border-left-color: #ef4444;">
-          <h4 style="margin: 0 0 0.4rem 0; color: #dc2626; font-size: 0.92rem; font-weight: 800;">🚨 Signos de Alarma y Atención Urgente</h4>
+        <div class="orientation-clinical-alert" style="margin-top: 1rem; background: rgba(239, 68, 68, 0.08); border-left-color: #b91c1c;">
+          <h4 style="margin: 0 0 0.4rem 0; color: #b91c1c; font-size: 0.92rem; font-weight: 800;">🚨 Signos de Alarma y Atención Urgente</h4>
           <p style="margin: 0 0 0.5rem 0; font-size: 0.86rem; line-height: 1.55; color: var(--text-primary);">
             Una persona que no recupera la conciencia, presenta dificultad respiratoria, convulsiones prolongadas, signos de ACV o sospecha de golpe de calor necesita atención urgente.
           </p>
@@ -4538,7 +4968,7 @@ function getConsciousnessEvaluationDocHtml() {
                   <td>Puede requerir estímulos repetidos e intensos para obtener una respuesta.</td>
                 </tr>
                 <tr>
-                  <td><strong class="table-type-tag" style="background: rgba(239, 68, 68, 0.15); color: #dc2626;">Coma</strong></td>
+                  <td><strong class="table-type-tag" style="background: rgba(239, 68, 68, 0.15); color: #b91c1c;">Coma</strong></td>
                   <td>No presenta una respuesta consciente al entorno.</td>
                 </tr>
               </tbody>
@@ -4563,11 +4993,11 @@ function getConsciousnessEvaluationDocHtml() {
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0.75rem; text-align: center;">
               <div style="padding: 0.5rem; background: rgba(184, 241, 250, 0.4); border-radius: 10px; border: 1px solid rgba(0,0,0,0.08);">
                 <strong style="display: block; font-size: 0.82rem; color: #0e7490;">Apertura ocular</strong>
-                <span style="font-size: 1.15rem; font-weight: 800; color: #0891b2;">1 – 4 pts</span>
+                <span style="font-size: 1.15rem; font-weight: 800; color: #0e7490;">1 – 4 pts</span>
               </div>
               <div style="padding: 0.5rem; background: rgba(216, 250, 118, 0.35); border-radius: 10px; border: 1px solid rgba(0,0,0,0.08);">
                 <strong style="display: block; font-size: 0.82rem; color: #4d7c0f;">Respuesta verbal</strong>
-                <span style="font-size: 1.15rem; font-weight: 800; color: #65a30d;">1 – 5 pts</span>
+                <span style="font-size: 1.15rem; font-weight: 800; color: #3f6212;">1 – 5 pts</span>
               </div>
               <div style="padding: 0.5rem; background: rgba(210, 215, 253, 0.4); border-radius: 10px; border: 1px solid rgba(0,0,0,0.08);">
                 <strong style="display: block; font-size: 0.82rem; color: #4338ca;">Respuesta motora</strong>
@@ -4896,11 +5326,11 @@ function getAttentionDocHtml() {
               </thead>
               <tbody>
                 <tr>
-                  <td><strong class="table-type-tag" style="background: rgba(2, 132, 199, 0.12); color: #0284c7;">Red de alerta</strong></td>
+                  <td><strong class="table-type-tag" style="background: rgba(2, 132, 199, 0.12); color: #0369a1;">Red de alerta</strong></td>
                   <td>Mantener el estado de vigilancia y preparación para responder.</td>
                 </tr>
                 <tr>
-                  <td><strong class="table-type-tag" style="background: rgba(16, 185, 129, 0.12); color: #059669;">Red de orientación</strong></td>
+                  <td><strong class="table-type-tag" style="background: rgba(16, 185, 129, 0.12); color: #047857;">Red de orientación</strong></td>
                   <td>Dirigir la atención hacia estímulos relevantes.</td>
                 </tr>
                 <tr>
@@ -5076,7 +5506,7 @@ function getAttentionDocHtml() {
             <span class="alteration-num">3.A.1</span>
             <div>
               <h4 class="alteration-title">Hipoprosexia</h4>
-              <span class="alteration-tag" style="background: rgba(2, 132, 199, 0.1); color: #0284c7;">Por defecto / Disminución</span>
+              <span class="alteration-tag" style="background: rgba(2, 132, 199, 0.1); color: #0369a1;">Por defecto / Disminución</span>
             </div>
           </div>
           <p class="orientation-p">
@@ -5093,7 +5523,7 @@ function getAttentionDocHtml() {
             <span class="alteration-num">3.A.2</span>
             <div>
               <h4 class="alteration-title">Hiperprosexia</h4>
-              <span class="alteration-tag" style="background: rgba(245, 158, 11, 0.12); color: #b45309;">Inestabilidad o exceso aparente</span>
+              <span class="alteration-tag" style="background: rgba(245, 158, 11, 0.12); color: #92400e;">Inestabilidad o exceso aparente</span>
             </div>
           </div>
           <p class="orientation-p">
@@ -5110,7 +5540,7 @@ function getAttentionDocHtml() {
             <span class="alteration-num">3.A.3</span>
             <div>
               <h4 class="alteration-title">Aprosexia</h4>
-              <span class="alteration-tag" style="background: rgba(239, 68, 68, 0.12); color: #dc2626;">Por ausencia total</span>
+              <span class="alteration-tag" style="background: rgba(239, 68, 68, 0.12); color: #b91c1c;">Por ausencia total</span>
             </div>
           </div>
           <p class="orientation-p">
@@ -5296,7 +5726,7 @@ function getAttentionEvaluationDocHtml() {
             Se examina cómo responde la persona durante la entrevista y ante las tareas propuestas.
           </p>
           <div class="orientation-subcard">
-            <strong style="display: block; font-size: 0.82rem; color: #0284c7; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem;">Se observa sistemáticamente:</strong>
+            <strong style="display: block; font-size: 0.82rem; color: #0369a1; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem;">Se observa sistemáticamente:</strong>
             <ul class="orientation-bullet-list">
               <li><strong>Si responde cuando se le habla.</strong></li>
               <li><strong>Si logra mantener el hilo de la conversación.</strong></li>
@@ -5318,7 +5748,7 @@ function getAttentionEvaluationDocHtml() {
           <p class="orientation-p">
             Se pregunta por las dificultades atencionales, su <strong>inicio, duración, frecuencia y repercusión funcional</strong>. Conviene explorar si aparecen en diferentes contextos, por ejemplo, al estudiar, conversar, trabajar o realizar actividades cotidianas.
           </p>
-          <div class="orientation-subcard" style="background: rgba(2, 132, 199, 0.05); border-left: 3px solid #0284c7;">
+          <div class="orientation-subcard" style="background: rgba(2, 132, 199, 0.05); border-left: 3px solid #0369a1;">
             <p class="orientation-p" style="margin: 0; font-size: 0.86rem; color: var(--text-primary); line-height: 1.55;">
               💡 <strong>Indagación integral:</strong> También se indaga sobre <strong>cambios cognitivos, estado emocional, sueño, medicamentos, consumo de sustancias y antecedentes neurológicos</strong>, cuando sean pertinentes.
             </p>
@@ -5341,11 +5771,11 @@ function getAttentionEvaluationDocHtml() {
               </thead>
               <tbody>
                 <tr>
-                  <td><strong class="table-type-tag" style="background: rgba(2, 132, 199, 0.12); color: #0284c7;">Continuous Performance Test (CPT)</strong></td>
+                  <td><strong class="table-type-tag" style="background: rgba(2, 132, 199, 0.12); color: #0369a1;">Continuous Performance Test (CPT)</strong></td>
                   <td>Atención sostenida y capacidad para responder de manera consistente ante estímulos a lo largo del tiempo.</td>
                 </tr>
                 <tr>
-                  <td><strong class="table-type-tag" style="background: rgba(16, 185, 129, 0.12); color: #059669;">Trail Making Test</strong></td>
+                  <td><strong class="table-type-tag" style="background: rgba(16, 185, 129, 0.12); color: #047857;">Trail Making Test</strong></td>
                   <td>Velocidad de procesamiento, exploración visual y, especialmente en la parte B, alternancia atencional y flexibilidad cognitiva.</td>
                 </tr>
                 <tr>
@@ -5353,11 +5783,11 @@ function getAttentionEvaluationDocHtml() {
                   <td>Control inhibitorio y capacidad para manejar interferencias entre estímulos o respuestas en conflicto.</td>
                 </tr>
                 <tr>
-                  <td><strong class="table-type-tag" style="background: rgba(245, 158, 11, 0.12); color: #b45309;">Digit Span (retención de dígitos)</strong></td>
+                  <td><strong class="table-type-tag" style="background: rgba(245, 158, 11, 0.12); color: #92400e;">Digit Span (retención de dígitos)</strong></td>
                   <td>Atención inmediata y memoria de trabajo, según la modalidad y la tarea empleada.</td>
                 </tr>
                 <tr>
-                  <td><strong class="table-type-tag" style="background: rgba(239, 68, 68, 0.12); color: #dc2626;">Escalas clínicas de TDAH</strong></td>
+                  <td><strong class="table-type-tag" style="background: rgba(239, 68, 68, 0.12); color: #b91c1c;">Escalas clínicas de TDAH</strong></td>
                   <td>Frecuencia e intensidad de conductas relacionadas con inatención e hiperactividad-impulsividad.</td>
                 </tr>
               </tbody>
@@ -5820,25 +6250,25 @@ function getHarrisTestDocHtml() {
               <tr>
                 <td><strong>Mano (10 ítems)</strong></td>
                 <td>10 de 10 Derecha<br>7 a 9 Derecha<br>10 de 10 Izquierda<br>7 a 9 Izquierda<br>Otras combinaciones</td>
-                <td><strong style="color: #0284c7;">D</strong><br><strong style="color: #0284c7;">d</strong><br><strong style="color: #6366f1;">I</strong><br><strong style="color: #6366f1;">i</strong><br><strong style="color: #f59e0b;">A / M</strong></td>
+                <td><strong style="color: #0369a1;">D</strong><br><strong style="color: #0369a1;">d</strong><br><strong style="color: #4338ca;">I</strong><br><strong style="color: #4338ca;">i</strong><br><strong style="color: #92400e;">A / M</strong></td>
                 <td>Diestro completo manual<br>Diestro moderado / incompleto<br>Zurdo completo manual<br>Zurdo moderado / incompleto<br>Ambidextrismo / uso indistinto</td>
               </tr>
               <tr>
                 <td><strong>Pie (10 ítems)</strong></td>
                 <td>10 de 10 Derecha<br>7 a 9 Derecha<br>10 de 10 Izquierda<br>7 a 9 Izquierda<br>Otras combinaciones</td>
-                <td><strong style="color: #0284c7;">D</strong><br><strong style="color: #0284c7;">d</strong><br><strong style="color: #6366f1;">I</strong><br><strong style="color: #6366f1;">i</strong><br><strong style="color: #f59e0b;">A / M</strong></td>
+                <td><strong style="color: #0369a1;">D</strong><br><strong style="color: #0369a1;">d</strong><br><strong style="color: #4338ca;">I</strong><br><strong style="color: #4338ca;">i</strong><br><strong style="color: #92400e;">A / M</strong></td>
                 <td>Diestro podal completo<br>Diestro podal moderado<br>Zurdo podal completo<br>Zurdo podal moderado<br>Uso podal mixto / indistinto</td>
               </tr>
               <tr>
                 <td><strong>Ojo (3 ítems)</strong></td>
                 <td>3 de 3 Derecha<br>2 de 3 Derecha<br>3 de 3 Izquierda<br>2 de 3 Izquierda<br>Alternancia</td>
-                <td><strong style="color: #0284c7;">D</strong><br><strong style="color: #0284c7;">d</strong><br><strong style="color: #6366f1;">I</strong><br><strong style="color: #6366f1;">i</strong><br><strong style="color: #f59e0b;">A</strong></td>
+                <td><strong style="color: #0369a1;">D</strong><br><strong style="color: #0369a1;">d</strong><br><strong style="color: #4338ca;">I</strong><br><strong style="color: #4338ca;">i</strong><br><strong style="color: #92400e;">A</strong></td>
                 <td>Ojo director derecho consistente<br>Ojo derecho predominante<br>Ojo director izquierdo consistente<br>Ojo izquierdo predominante<br>Preferencia ocular ambivalente</td>
               </tr>
               <tr>
                 <td><strong>Oído (3 ítems)</strong></td>
                 <td>3 de 3 Derecha<br>2 de 3 Derecha<br>3 de 3 Izquierda<br>2 de 3 Izquierda<br>Alternancia</td>
-                <td><strong style="color: #0284c7;">D</strong><br><strong style="color: #0284c7;">d</strong><br><strong style="color: #6366f1;">I</strong><br><strong style="color: #6366f1;">i</strong><br><strong style="color: #f59e0b;">A</strong></td>
+                <td><strong style="color: #0369a1;">D</strong><br><strong style="color: #0369a1;">d</strong><br><strong style="color: #4338ca;">I</strong><br><strong style="color: #4338ca;">i</strong><br><strong style="color: #92400e;">A</strong></td>
                 <td>Oído director derecho consistente<br>Oído derecho predominante<br>Oído director izquierdo consistente<br>Oído izquierdo predominante<br>Preferencia auditiva ambivalente</td>
               </tr>
             </tbody>
@@ -6005,7 +6435,7 @@ class LibraryController {
     const normalizeStr = s => (s || '').toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
     LIBRARY_CATALOG.forEach(item => {
       if (!item._searchHaystack) {
-        item._searchHaystack = normalizeStr(`${item.title} ${item.code} ${item.author} ${item.summary} ${item.categoryLabel} ${(item.areas || []).join(' ')} ${(item.topics || []).join(' ')} ${(item.categories || []).join(' ')}`);
+        item._searchHaystack = normalizeStr(`${item.title} ${item.code} ${item.author} ${item.summary} ${item.categoryLabel} ${item.academicAffiliation || ''} ${item.badge || ''} ${(item.areas || []).join(' ')} ${(item.topics || []).join(' ')} ${(item.categories || []).join(' ')}`);
       }
     });
 
@@ -10048,7 +10478,7 @@ class ClinicController {
                 <div class="sheet-evolution-item-actions">
                   <button type="button" class="btn-note-action" data-zoom-drawing-id="${n.id}" title="Ver apunte a pantalla completa">🔍 Ampliar</button>
                   <button type="button" class="btn-note-action" data-dl-drawing-id="${n.id}" title="Descargar imagen">📥 Descargar</button>
-                  <button type="button" class="btn-note-action" data-delete-ev-id="${n.id}" title="Eliminar nota" style="color: #ef4444;">🗑️</button>
+                  <button type="button" class="btn-note-action" data-delete-ev-id="${n.id}" title="Eliminar nota" style="color: #b91c1c;">🗑️</button>
                 </div>
               </div>
               ${n.text ? `<p class="sheet-drawing-caption">${n.text}</p>` : ''}
@@ -10070,7 +10500,7 @@ class ClinicController {
                 <span class="sheet-note-type-pill text-pill">⌨️ Nota de Texto</span>
               </div>
               <div class="sheet-evolution-item-actions">
-                <button type="button" class="btn-note-action" data-delete-ev-id="${n.id}" title="Eliminar nota" style="color: #ef4444;">🗑️</button>
+                <button type="button" class="btn-note-action" data-delete-ev-id="${n.id}" title="Eliminar nota" style="color: #b91c1c;">🗑️</button>
               </div>
             </div>
             <p style="margin: 0; white-space: pre-wrap;">${n.text}</p>
@@ -10260,7 +10690,7 @@ class ClinicController {
                 <span class="notebook-fs-badge">${patient.name}</span>
               </div>
               <div class="notebook-fs-actions">
-                <button type="button" class="notebook-btn" id="btn-fs-save-evolution" style="background: #10b981; color: #ffffff; border-color: #10b981;">💾 Guardar Nota</button>
+                <button type="button" class="notebook-btn" id="btn-fs-save-evolution" style="background: #047857; color: #ffffff; border-color: #047857;">💾 Guardar Nota</button>
                 <button type="button" class="notebook-btn" id="btn-text-exit-fullscreen" title="Salir de Pantalla Completa">✕ Salir</button>
               </div>
             </div>
@@ -10296,7 +10726,7 @@ class ClinicController {
                   <button type="button" class="notebook-btn" id="btn-fs-add-page" title="Agregar nueva hoja">+ Hoja</button>
                 </div>
                 <button type="button" class="notebook-btn" id="btn-fs-download" title="Descargar apunte en PNG">📥 Descargar</button>
-                <button type="button" class="notebook-btn" id="btn-fs-quick-save" style="background: #10b981; color: #ffffff; border-color: #10b981;" title="Guardar nota manuscrita en historia">💾 Guardar</button>
+                <button type="button" class="notebook-btn" id="btn-fs-quick-save" style="background: #047857; color: #ffffff; border-color: #047857;" title="Guardar nota manuscrita en historia">💾 Guardar</button>
                 <button type="button" class="notebook-btn" id="btn-notebook-exit-fullscreen" title="Salir de Pantalla Completa">✕ Salir</button>
               </div>
             </div>
@@ -10606,7 +11036,7 @@ class ClinicController {
           const text = inputEvolution.value.trim();
           if (!text) {
             inputEvolution.focus();
-            inputEvolution.style.borderColor = '#ef4444';
+            inputEvolution.style.borderColor = '#b91c1c';
             setTimeout(() => { inputEvolution.style.borderColor = ''; }, 1500);
             return;
           }
@@ -10717,7 +11147,7 @@ class ClinicController {
           </div>
         </div>
         <div style="display: flex; gap: 0.5rem; align-items: center;">
-          <button type="button" id="btn-viewer-download" class="notebook-btn" style="background: #3b82f6; color: #fff; border: none; font-size: 0.8rem; height: 36px; padding: 0 0.85rem; border-radius: 8px; cursor: pointer;">📥 Descargar</button>
+          <button type="button" id="btn-viewer-download" class="notebook-btn" style="background: #1d4ed8; color: #fff; border: none; font-size: 0.8rem; height: 36px; padding: 0 0.85rem; border-radius: 8px; cursor: pointer;">📥 Descargar</button>
           <button type="button" id="btn-viewer-close" class="notebook-btn" style="background: rgba(255,255,255,0.15); color: #fff; border: 1px solid rgba(255,255,255,0.2); font-size: 0.8rem; height: 36px; padding: 0 0.85rem; border-radius: 8px; cursor: pointer;">✕ Cerrar</button>
         </div>
       </div>
@@ -11013,7 +11443,7 @@ class ClinicController {
                 <div>
                   <strong style="color: var(--text-primary); font-size: 0.92rem; display: block;">${p.name}</strong>
                   <div style="display: flex; align-items: center; gap: 0.4rem; margin-top: 0.15rem; flex-wrap: wrap;">
-                    <span style="font-size: 0.7rem; color: #059669; font-weight: 600; display: inline-flex; align-items: center; gap: 0.2rem; background: rgba(16, 185, 129, 0.08); padding: 0.1rem 0.45rem; border-radius: 9999px;">🔒 ${docBadge}</span>
+                    <span style="font-size: 0.7rem; color: #047857; font-weight: 600; display: inline-flex; align-items: center; gap: 0.2rem; background: rgba(16, 185, 129, 0.08); padding: 0.1rem 0.45rem; border-radius: 9999px;">🔒 ${docBadge}</span>
                     <span style="color: var(--text-tertiary); font-size: 0.75rem;">${ClinicController.escapeHtml((p.notes || '').substring(0, 32))}${(p.notes || '').length > 32 ? '...' : ''}</span>
                     ${disorderChips}
                     ${assessmentBadge}
@@ -11035,10 +11465,10 @@ class ClinicController {
               </div>
 
               <div style="display: flex; gap: 0.4rem; justify-content: flex-end;" onclick="event.stopPropagation();">
-                <button type="button" class="btn-row-action" data-open-sheet-btn="${p.id}" title="Ver hoja completa del paciente" style="font-weight: 600; color: #2563eb;">Ver Ficha</button>
-                <button type="button" class="btn-row-action" data-export-patient="${p.id}" title="Exportar este paciente en paquete cifrado .psios" style="color: #059669; font-weight: 600;">🔒 Exportar</button>
+                <button type="button" class="btn-row-action" data-open-sheet-btn="${p.id}" title="Ver hoja completa del paciente" style="font-weight: 600; color: #1d4ed8;">Ver Ficha</button>
+                <button type="button" class="btn-row-action" data-export-patient="${p.id}" title="Exportar este paciente en paquete cifrado .psios" style="color: #047857; font-weight: 600;">🔒 Exportar</button>
                 <button type="button" class="btn-row-action" data-appt-for-patient="${p.id}" title="Agendar cita con este paciente">+ Cita</button>
-                <button type="button" class="btn-row-action" data-delete-patient="${p.id}" title="Eliminar paciente" style="color: #ef4444;">✕</button>
+                <button type="button" class="btn-row-action" data-delete-patient="${p.id}" title="Eliminar paciente" style="color: #b91c1c;">✕</button>
               </div>
             </div>
           `;
@@ -11197,7 +11627,7 @@ class ClinicController {
 
           <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 0.4rem;">
             <span class="appt-badge">${modLabel}</span>
-            <button type="button" class="btn-row-action" data-delete-appt="${a.id}" title="Eliminar cita" style="padding: 0.2rem 0.5rem; font-size: 0.7rem; color: #ef4444;">✕</button>
+            <button type="button" class="btn-row-action" data-delete-appt="${a.id}" title="Eliminar cita" style="padding: 0.2rem 0.5rem; font-size: 0.7rem; color: #b91c1c;">✕</button>
           </div>
         </div>
       `;
@@ -11262,7 +11692,7 @@ class ClinicController {
 
       this.importDropzone.addEventListener('dragover', (e) => {
         e.preventDefault();
-        this.importDropzone.style.borderColor = '#10b981';
+        this.importDropzone.style.borderColor = '#047857';
         this.importDropzone.style.background = 'rgba(16, 185, 129, 0.08)';
       });
 
@@ -11691,7 +12121,7 @@ class LicenseModalController {
     if (!key) {
       if (this.feedbackHint) {
         this.feedbackHint.textContent = 'Por favor ingresa una clave de producto.';
-        this.feedbackHint.style.color = '#dc2626';
+        this.feedbackHint.style.color = '#b91c1c';
       }
       return;
     }
@@ -11709,12 +12139,12 @@ class LicenseModalController {
       this.updateUI();
       if (this.feedbackHint) {
         this.feedbackHint.textContent = `✓ Activada con éxito: ${lic.plan}. Garantía offline permanente.`;
-        this.feedbackHint.style.color = '#059669';
+        this.feedbackHint.style.color = '#047857';
       }
     } catch (err) {
       if (this.feedbackHint) {
         this.feedbackHint.textContent = `Error: ${err.message}`;
-        this.feedbackHint.style.color = '#dc2626';
+        this.feedbackHint.style.color = '#b91c1c';
       }
     } finally {
       if (this.btnActivate) {
@@ -13560,7 +13990,7 @@ class AppNavigationController {
       if (badgeColor === 'warning') {
         if (badgeEl) {
           badgeEl.style.background = 'rgba(245, 158, 11, 0.12)';
-          badgeEl.style.color = '#d97706';
+          badgeEl.style.color = '#92400e';
           badgeEl.style.borderColor = 'rgba(245, 158, 11, 0.25)';
         }
         if (iconBox) {
@@ -13570,7 +14000,7 @@ class AppNavigationController {
       } else if (badgeColor === 'info') {
         if (badgeEl) {
           badgeEl.style.background = 'rgba(59, 130, 246, 0.12)';
-          badgeEl.style.color = '#2563eb';
+          badgeEl.style.color = '#1d4ed8';
           badgeEl.style.borderColor = 'rgba(59, 130, 246, 0.25)';
         }
         if (iconBox) {
@@ -13580,7 +14010,7 @@ class AppNavigationController {
       } else {
         if (badgeEl) {
           badgeEl.style.background = 'rgba(239, 68, 68, 0.12)';
-          badgeEl.style.color = '#dc2626';
+          badgeEl.style.color = '#b91c1c';
           badgeEl.style.borderColor = 'rgba(239, 68, 68, 0.25)';
         }
         if (iconBox) {

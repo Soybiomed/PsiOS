@@ -1251,7 +1251,7 @@ function renderCitationsBanner(citations = []) {
   if (!citations || citations.length === 0) return '';
   return `
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       </div>
       ${citations.map(c => `
@@ -1655,7 +1655,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="88" title="Saltar directamente a la página 88 en Cap. 4: Confiabilidad en Pruebas Cronometradas y Débito Verbal (Pág. 88)">
@@ -2047,7 +2047,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="115" title="Saltar directamente a la página 115 en Cap. 5: Validez de Criterio y Escalas de Certeza Delirante (Pág. 115)">
@@ -2360,7 +2360,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="450" title="Saltar directamente a la página 450 en Cap. 15: Test Gestáltico Visomotor de Bender y Maduración Perceptiva (Pág. 450)">
@@ -2718,7 +2718,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="94" title="Saltar directamente a la página 94 en Cap. 4: Medición de Síntomas Psicóticos, Escala PANSS y Confiabilidad (Pág. 94)">
@@ -2995,7 +2995,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="418" title="Saltar directamente a la página 418 en Cap. 14: Indicadores de Límites del Yo y Autoimagen (Pág. 418)">
@@ -3274,7 +3274,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="375" title="Saltar directamente a la página 375 en Cap. 13: Baremos T >= 65, MMPI-2, MCMI y NEO-PI-R en Personalidad (Pág. 375)">
@@ -3562,7 +3562,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="135" title="Saltar directamente a la página 135 en Cap. 5: Sensibilidad, Especificidad y Entrevistas Estructuradas (Pág. 135)">
@@ -3796,7 +3796,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="128" title="Saltar directamente a la página 128 en Cap. 5: Puntos de Corte Psicométricos y Curvas ROC en TCA (Pág. 128)">
@@ -4043,7 +4043,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="498" title="Saltar directamente a la página 498 en Cap. 17: Escala BIS-11, Medición de la Impulsividad y Toma de Decisiones (Pág. 498)">
@@ -4195,7 +4195,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="220" title="Saltar directamente a la página 220 en Cap. 9: WAIS-IV Índice de Memoria de Trabajo IMT y Cálculo del EEM (Pág. 220)">
@@ -4318,7 +4318,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="490" title="Saltar directamente a la página 490 en Cap. 17: Curvas de Aprendizaje Verbal de Rey (RAVLT) y Retención a 30 Min (Pág. 490)">
@@ -4451,7 +4451,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="98" title="Saltar directamente a la página 98 en Cap. 4: Confiabilidad Inter-Evaluador Kappa Ponderado en Urgencias (Pág. 98)">
@@ -4580,7 +4580,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="120" title="Saltar directamente a la página 120 en Cap. 5: Sensibilidad (94-100%) y Especificidad (90-95%) del Algoritmo CAM (Pág. 120)">
@@ -4700,7 +4700,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="102" title="Saltar directamente a la página 102 en Cap. 4: Escalas de Depresión HDRS y BDI-II, Confiabilidad y EEM (Pág. 102)">
@@ -4842,7 +4842,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="135" title="Saltar directamente a la página 135 en Cap. 5: Validez Predictiva de Escalas Clínicas y Prevención del Error (Pág. 135)">
@@ -4969,7 +4969,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="105" title="Saltar directamente a la página 105 en Cap. 4: Inventarios de Ansiedad BAI y HARS, Baremos y Puntos de Corte (Pág. 105)">
@@ -5120,7 +5120,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       </div>
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="137" title="Saltar directamente a la página 137 en Cap. 5: Interpretación referida a normas y error de medida (Pág. 137)">
@@ -5241,7 +5241,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="118" title="Saltar directamente a la página 118 en Cap. 5: Psicometría de Cuestionarios Dicotómicos de Tamizaje (Pág. 118)">
@@ -5386,7 +5386,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="505" title="Saltar directamente a la página 505 en Cap. 18: Evaluación Psicológica Multimétodo y Directrices Éticas APA (Pág. 505)">
@@ -5514,7 +5514,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="95" title="Saltar directamente a la página 95 en Cap. 4: Estructura Factorial de la Escala SANS y Confiabilidad Interjueces (Pág. 95)">
@@ -5641,7 +5641,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="108" title="Saltar directamente a la página 108 en Cap. 4: Escala Y-BOCS en 10 Ítems, Alfa de Cronbach (0.89) y Baremos (Pág. 108)">
@@ -5758,7 +5758,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="90" title="Saltar directamente a la página 90 en Cap. 4: Confiabilidad Inter-Observador en Escalas de Síntomas Motores (Pág. 90)">
@@ -5884,7 +5884,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
 
         <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-          <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+          <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
             📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
           </div>
           <button type="button" class="btn-book-citation-jump" data-book-id="belloch-psicopatologia-vol1" data-page="130" title="Saltar a Belloch Vol. 1 Pág. 130">
@@ -5984,7 +5984,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="460" title="Saltar directamente a la página 460 en Cap. 15: Sistemas de Codificación Facial Objetiva (FACS de Ekman) (Pág. 460)">
@@ -6088,7 +6088,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
         
     <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+      <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
         📖 Citas Verificadas en Libros de la Biblioteca (Clic para abrir en Lector PDF Nativo):
       
         <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="325" title="Saltar directamente a la página 325 en Cap. 12: Evaluación del Desarrollo Socioemocional Infantil y Factores Protectores (Pág. 325)">
@@ -6365,7 +6365,7 @@ export const ADDITIONAL_DOCS_HTML = {
                 <td>13</td>
                 <td>84.1%</td>
                 <td>7</td>
-                <td><span class="status-badge" style="background: rgba(59, 130, 246, 0.1); color: #2563eb;">Promedio Normal-Alto</span></td>
+                <td><span class="status-badge" style="background: rgba(59, 130, 246, 0.1); color: #1d4ed8;">Promedio Normal-Alto</span></td>
               </tr>
               <tr>
                 <td><strong>0.00 σ (Media)</strong></td>
@@ -6375,7 +6375,7 @@ export const ADDITIONAL_DOCS_HTML = {
                 <td>10</td>
                 <td>50.0%</td>
                 <td>5</td>
-                <td><span class="status-badge" style="background: rgba(16, 185, 129, 0.12); color: #047857;">Promedio Típico Central</span></td>
+                <td><span class="status-badge" style="background: rgba(16, 185, 129, 0.12); color: #065f46;">Promedio Típico Central</span></td>
               </tr>
               <tr>
                 <td><strong>-1.00 σ</strong></td>
@@ -6385,7 +6385,7 @@ export const ADDITIONAL_DOCS_HTML = {
                 <td>7</td>
                 <td>15.9%</td>
                 <td>3</td>
-                <td><span class="status-badge" style="background: rgba(245, 158, 11, 0.12); color: #b45309;">Promedio Normal-Bajo</span></td>
+                <td><span class="status-badge" style="background: rgba(245, 158, 11, 0.12); color: #92400e;">Promedio Normal-Bajo</span></td>
               </tr>
               <tr>
                 <td><strong>-1.33 σ</strong></td>
@@ -6476,7 +6476,7 @@ export const ADDITIONAL_DOCS_HTML = {
         </div>
 
         <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-          <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+          <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
             📖 Citas Verificadas en la Biblioteca de PsiOS (Clic para abrir en Lector PDF Nativo):
           </div>
           <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="52" title="Consultar significado de puntuaciones brutas y baremos en Anastasi & Urbina">
@@ -6551,9 +6551,9 @@ export const ADDITIONAL_DOCS_HTML = {
         <!-- BOTONES PRESET RÁPIDOS -->
         <div style="display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 1.25rem;">
           <button type="button" class="gauss-preset-btn" data-ci="65" style="padding: 0.35rem 0.75rem; border-radius: 8px; border: 1px solid rgba(239, 68, 68, 0.3); background: rgba(239, 68, 68, 0.08); color: #b91c1c; font-size: 0.78rem; font-weight: 700; cursor: pointer;">CI 65 (Discapacidad Leve)</button>
-          <button type="button" class="gauss-preset-btn" data-ci="75" style="padding: 0.35rem 0.75rem; border-radius: 8px; border: 1px solid rgba(245, 158, 11, 0.3); background: rgba(245, 158, 11, 0.08); color: #b45309; font-size: 0.78rem; font-weight: 700; cursor: pointer;">CI 75 (Limítrofe / Borderline)</button>
+          <button type="button" class="gauss-preset-btn" data-ci="75" style="padding: 0.35rem 0.75rem; border-radius: 8px; border: 1px solid rgba(245, 158, 11, 0.3); background: rgba(245, 158, 11, 0.08); color: #92400e; font-size: 0.78rem; font-weight: 700; cursor: pointer;">CI 75 (Limítrofe / Borderline)</button>
           <button type="button" class="gauss-preset-btn" data-ci="90" style="padding: 0.35rem 0.75rem; border-radius: 8px; border: 1px solid rgba(59, 130, 246, 0.3); background: rgba(59, 130, 246, 0.08); color: #1d4ed8; font-size: 0.78rem; font-weight: 700; cursor: pointer;">CI 90 (Promedio Bajo)</button>
-          <button type="button" class="gauss-preset-btn" data-ci="100" style="padding: 0.35rem 0.75rem; border-radius: 8px; border: 1px solid rgba(16, 185, 129, 0.3); background: rgba(16, 185, 129, 0.08); color: #047857; font-size: 0.78rem; font-weight: 700; cursor: pointer;">CI 100 (Promedio Exacto μ)</button>
+          <button type="button" class="gauss-preset-btn" data-ci="100" style="padding: 0.35rem 0.75rem; border-radius: 8px; border: 1px solid rgba(16, 185, 129, 0.3); background: rgba(16, 185, 129, 0.08); color: #065f46; font-size: 0.78rem; font-weight: 700; cursor: pointer;">CI 100 (Promedio Exacto μ)</button>
           <button type="button" class="gauss-preset-btn" data-ci="115" style="padding: 0.35rem 0.75rem; border-radius: 8px; border: 1px solid rgba(59, 130, 246, 0.3); background: rgba(59, 130, 246, 0.08); color: #1d4ed8; font-size: 0.78rem; font-weight: 700; cursor: pointer;">CI 115 (Promedio Alto +1σ)</button>
           <button type="button" class="gauss-preset-btn" data-ci="130" style="padding: 0.35rem 0.75rem; border-radius: 8px; border: 1px solid rgba(147, 51, 234, 0.3); background: rgba(147, 51, 234, 0.08); color: #6b21a8; font-size: 0.78rem; font-weight: 700; cursor: pointer;">CI 130 (Superior +2σ)</button>
           <button type="button" class="gauss-preset-btn" data-ci="145" style="padding: 0.35rem 0.75rem; border-radius: 8px; border: 1px solid rgba(168, 85, 247, 0.3); background: rgba(168, 85, 247, 0.08); color: #7e22ce; font-size: 0.78rem; font-weight: 700; cursor: pointer;">CI 145 (Muy Superior / Genialidad)</button>
@@ -6561,7 +6561,7 @@ export const ADDITIONAL_DOCS_HTML = {
 
         <!-- SVG DE LA CAMPANA DE GAUSS -->
         <div style="width: 100%; overflow-x: auto; background: #ffffff; border-radius: 14px; padding: 0.5rem; box-shadow: inset 0 2px 6px rgba(0,0,0,0.03); border: 1px solid rgba(0,0,0,0.08);">
-          <svg id="gauss-svg-canvas" viewBox="0 0 900 420" width="100%" height="auto" style="display: block; max-height: 400px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+          <svg id="gauss-svg-canvas" viewBox="0 0 900 420" width="100%" style="display: block; height: auto; max-height: 400px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
             <defs>
               <linearGradient id="gradCurvaNormal" x1="0%" y1="0%" x2="0%" y2="100%">
                 <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.35" />
@@ -6607,10 +6607,10 @@ export const ADDITIONAL_DOCS_HTML = {
                   fill="url(#gradCurvaNormal)" stroke="#4f46e5" stroke-width="3" stroke-linecap="round" />
 
             <!-- PORCENTAJES DE ÁREA BAJO LA CURVA -->
-            <text x="200" y="310" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">2.14%</text>
-            <text x="300" y="275" text-anchor="middle" font-size="11" font-weight="700" fill="#d97706">13.59%</text>
-            <text x="400" y="210" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">34.13%</text>
-            <text x="500" y="210" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">34.13%</text>
+            <text x="200" y="310" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c">2.14%</text>
+            <text x="300" y="275" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">13.59%</text>
+            <text x="400" y="210" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">34.13%</text>
+            <text x="500" y="210" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">34.13%</text>
             <text x="600" y="275" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">13.59%</text>
             <text x="700" y="310" text-anchor="middle" font-size="11" font-weight="700" fill="#9333ea">2.14%</text>
 
@@ -6649,24 +6649,24 @@ export const ADDITIONAL_DOCS_HTML = {
             <text x="750" y="362" text-anchor="middle" font-size="11" font-weight="700" fill="#4f46e5">145</text>
 
             <!-- Puntuación T -->
-            <text x="50" y="384" font-size="11" font-weight="700" fill="#0891b2">Puntaje T:</text>
-            <text x="150" y="384" text-anchor="middle" font-size="11" font-weight="600" fill="#0891b2">20</text>
-            <text x="250" y="384" text-anchor="middle" font-size="11" font-weight="600" fill="#0891b2">30</text>
-            <text x="350" y="384" text-anchor="middle" font-size="11" font-weight="600" fill="#0891b2">40</text>
+            <text x="50" y="384" font-size="11" font-weight="700" fill="#0e7490">Puntaje T:</text>
+            <text x="150" y="384" text-anchor="middle" font-size="11" font-weight="600" fill="#0e7490">20</text>
+            <text x="250" y="384" text-anchor="middle" font-size="11" font-weight="600" fill="#0e7490">30</text>
+            <text x="350" y="384" text-anchor="middle" font-size="11" font-weight="600" fill="#0e7490">40</text>
             <text x="450" y="384" text-anchor="middle" font-size="11" font-weight="800" fill="#0e7490">50</text>
-            <text x="550" y="384" text-anchor="middle" font-size="11" font-weight="600" fill="#0891b2">60</text>
-            <text x="650" y="384" text-anchor="middle" font-size="11" font-weight="600" fill="#0891b2">70</text>
-            <text x="750" y="384" text-anchor="middle" font-size="11" font-weight="600" fill="#0891b2">80</text>
+            <text x="550" y="384" text-anchor="middle" font-size="11" font-weight="600" fill="#0e7490">60</text>
+            <text x="650" y="384" text-anchor="middle" font-size="11" font-weight="600" fill="#0e7490">70</text>
+            <text x="750" y="384" text-anchor="middle" font-size="11" font-weight="600" fill="#0e7490">80</text>
 
             <!-- Rangos Percentilares -->
-            <text x="50" y="406" font-size="11" font-weight="700" fill="#059669">Percentil (PR):</text>
-            <text x="150" y="406" text-anchor="middle" font-size="10" font-weight="600" fill="#059669">0.1%</text>
-            <text x="250" y="406" text-anchor="middle" font-size="10" font-weight="600" fill="#059669">2.3%</text>
-            <text x="350" y="406" text-anchor="middle" font-size="10" font-weight="600" fill="#059669">15.9%</text>
-            <text x="450" y="406" text-anchor="middle" font-size="11" font-weight="800" fill="#047857">50.0%</text>
-            <text x="550" y="406" text-anchor="middle" font-size="10" font-weight="600" fill="#059669">84.1%</text>
-            <text x="650" y="406" text-anchor="middle" font-size="10" font-weight="600" fill="#059669">97.7%</text>
-            <text x="750" y="406" text-anchor="middle" font-size="10" font-weight="600" fill="#059669">99.9%</text>
+            <text x="50" y="406" font-size="11" font-weight="700" fill="#065f46">Percentil (PR):</text>
+            <text x="150" y="406" text-anchor="middle" font-size="10" font-weight="600" fill="#065f46">0.1%</text>
+            <text x="250" y="406" text-anchor="middle" font-size="10" font-weight="600" fill="#065f46">2.3%</text>
+            <text x="350" y="406" text-anchor="middle" font-size="10" font-weight="600" fill="#065f46">15.9%</text>
+            <text x="450" y="406" text-anchor="middle" font-size="11" font-weight="800" fill="#065f46">50.0%</text>
+            <text x="550" y="406" text-anchor="middle" font-size="10" font-weight="600" fill="#065f46">84.1%</text>
+            <text x="650" y="406" text-anchor="middle" font-size="10" font-weight="600" fill="#065f46">97.7%</text>
+            <text x="750" y="406" text-anchor="middle" font-size="10" font-weight="600" fill="#065f46">99.9%</text>
           </svg>
         </div>
 
@@ -6679,14 +6679,14 @@ export const ADDITIONAL_DOCS_HTML = {
           </div>
 
           <div style="background: rgba(8, 145, 178, 0.08); border: 1px solid rgba(8, 145, 178, 0.2); border-radius: 12px; padding: 0.85rem; text-align: center;">
-            <div style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #0891b2; margin-bottom: 0.2rem;">Puntuación T</div>
+            <div style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #0e7490; margin-bottom: 0.2rem;">Puntuación T</div>
             <div id="gauss-val-t" style="font-size: 1.4rem; font-weight: 800; color: #0e7490;">50.0</div>
             <div style="font-size: 0.72rem; color: var(--text-tertiary);">Media = 50, DT = 10</div>
           </div>
 
           <div style="background: rgba(5, 150, 105, 0.08); border: 1px solid rgba(5, 150, 105, 0.2); border-radius: 12px; padding: 0.85rem; text-align: center;">
-            <div style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #059669; margin-bottom: 0.2rem;">Rango Percentil (PR)</div>
-            <div id="gauss-val-pr" style="font-size: 1.4rem; font-weight: 800; color: #047857;">50.0 %</div>
+            <div style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #065f46; margin-bottom: 0.2rem;">Rango Percentil (PR)</div>
+            <div id="gauss-val-pr" style="font-size: 1.4rem; font-weight: 800; color: #065f46;">50.0 %</div>
             <div style="font-size: 0.72rem; color: var(--text-tertiary);">Supera al 50.0%</div>
           </div>
 
@@ -6697,8 +6697,8 @@ export const ADDITIONAL_DOCS_HTML = {
           </div>
 
           <div style="background: rgba(245, 158, 11, 0.08); border: 1px solid rgba(245, 158, 11, 0.2); border-radius: 12px; padding: 0.85rem; text-align: center;">
-            <div style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #d97706; margin-bottom: 0.2rem;">Intervalo 95% (EEM 3.2)</div>
-            <div id="gauss-val-ci95" style="font-size: 1.25rem; font-weight: 800; color: #b45309;">94 - 106</div>
+            <div style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #92400e; margin-bottom: 0.2rem;">Intervalo 95% (EEM 3.2)</div>
+            <div id="gauss-val-ci95" style="font-size: 1.25rem; font-weight: 800; color: #92400e;">94 - 106</div>
             <div style="font-size: 0.72rem; color: var(--text-tertiary);">Puntuación Verdadera</div>
           </div>
         </div>
@@ -6706,7 +6706,7 @@ export const ADDITIONAL_DOCS_HTML = {
         <!-- CLASIFICACIÓN DIAGNÓSTICA CUALITATIVA -->
         <div style="margin-top: 1rem; padding: 0.85rem 1.15rem; background: #ffffff; border: 1px solid rgba(0,0,0,0.08); border-radius: 12px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem;">
           <span style="font-size: 0.88rem; font-weight: 700; color: var(--text-secondary);">Clasificación Cualitativa Normativa:</span>
-          <span id="gauss-val-diag" style="font-size: 0.95rem; font-weight: 800; padding: 0.35rem 0.85rem; border-radius: 8px; background: rgba(16, 185, 129, 0.15); color: #047857;">
+          <span id="gauss-val-diag" style="font-size: 0.95rem; font-weight: 800; padding: 0.35rem 0.85rem; border-radius: 8px; background: rgba(16, 185, 129, 0.15); color: #065f46;">
             Promedio / Rango Normal Típico
           </span>
         </div>
@@ -6945,7 +6945,7 @@ export const ADDITIONAL_DOCS_HTML = {
         <span class="orientation-section-badge">BIBLIOGRAFÍA VERIFICADA</span>
         <h3 class="orientation-sec-title">Citas Textuales en Anastasi & Urbina (7.ª Edición)</h3>
         <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-          <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+          <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
             📖 Citas en Anastasi & Urbina:
           </div>
           <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="88" title="Consultar cálculo de confiabilidad y error estándar en Anastasi & Urbina">
@@ -6975,7 +6975,7 @@ export const ADDITIONAL_DOCS_HTML = {
     <div class="orientation-doc-container">
       <div class="orientation-doc-header">
         <div class="modal-areas-row">
-          <span class="modal-type-pill" style="background: rgba(16, 185, 129, 0.15); color: #047857;">🧮 PROTOCOLO METODOLÓGICO & CALCULADORA DINÁMICA</span>
+          <span class="modal-type-pill" style="background: rgba(16, 185, 129, 0.15); color: #065f46;">🧮 PROTOCOLO METODOLÓGICO & CALCULADORA DINÁMICA</span>
           <span class="modal-area-pill">📐 ÁREA: PSICOMETRÍA</span>
           <span class="modal-area-pill">🩺 ÁREA: EVALUACIÓN CLÍNICA</span>
         </div>
@@ -6987,14 +6987,14 @@ export const ADDITIONAL_DOCS_HTML = {
         <div class="pedagogical-banner-text">
           💡 <strong>Calculadora Psicométrica en Tiempo Real:</strong> Modifique la puntuación observada, la desviación típica y el coeficiente de confiabilidad para estimar instantáneamente el EEM y los tres intervalos de confianza normativos (90%, 95% y 99%).
         </div>
-        <button type="button" class="pedagogical-link-btn" id="btn-back-eem-def" style="background: #059669;">
+        <button type="button" class="pedagogical-link-btn" id="btn-back-eem-def" style="background: #065f46;">
           <span>← Volver a Fundamentos de Confiabilidad</span>
         </button>
       </div>
 
       <!-- CALCULADORA DE EEM -->
       <section class="orientation-block-card" style="border: 2px solid rgba(16, 185, 129, 0.3); background: rgba(255, 255, 255, 0.9);">
-        <span class="orientation-section-badge" style="background: rgba(16, 185, 129, 0.12); color: #047857;">CALCULADORA DINÁMICA</span>
+        <span class="orientation-section-badge" style="background: rgba(16, 185, 129, 0.12); color: #065f46;">CALCULADORA DINÁMICA</span>
         <h3 class="orientation-sec-title">Estimador de Error Estándar de Medición</h3>
 
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-bottom: 1.25rem; padding: 1.1rem; background: rgba(16, 185, 129, 0.05); border-radius: 14px; border: 1px solid rgba(16, 185, 129, 0.15);">
@@ -7015,16 +7015,16 @@ export const ADDITIONAL_DOCS_HTML = {
 
           <div>
             <label for="eem-calc-rel" style="display: block; font-size: 0.84rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.35rem;">
-              Confiabilidad del Test (rxx): <span id="eem-calc-rel-val" style="color: #047857; font-weight: 800;">0.94</span>
+              Confiabilidad del Test (rxx): <span id="eem-calc-rel-val" style="color: #065f46; font-weight: 800;">0.94</span>
             </label>
-            <input type="range" id="eem-calc-rel" min="0.50" max="0.99" step="0.01" value="0.94" style="width: 100%; accent-color: #059669; cursor: pointer;">
+            <input type="range" id="eem-calc-rel" min="0.50" max="0.99" step="0.01" value="0.94" style="width: 100%; accent-color: #065f46; cursor: pointer;">
           </div>
         </div>
 
         <!-- TARJETAS DE RESULTADOS -->
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.85rem;">
           <div style="background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.2); border-radius: 12px; padding: 1rem; text-align: center;">
-            <div style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #047857; margin-bottom: 0.2rem;">Error Estándar (EEM)</div>
+            <div style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #065f46; margin-bottom: 0.2rem;">Error Estándar (EEM)</div>
             <div id="eem-out-val" style="font-size: 1.6rem; font-weight: 800; color: #065f46;">3.67</div>
             <div style="font-size: 0.72rem; color: var(--text-tertiary);">Margen elemental de error</div>
           </div>
@@ -7050,7 +7050,7 @@ export const ADDITIONAL_DOCS_HTML = {
 
         <div style="margin-top: 1rem; padding: 0.85rem 1.15rem; background: #ffffff; border: 1px solid rgba(0,0,0,0.08); border-radius: 12px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem;">
           <span style="font-size: 0.88rem; font-weight: 700; color: var(--text-secondary);">Idoneidad Psicométrica para Diagnóstico Individual:</span>
-          <span id="eem-out-verdict" style="font-size: 0.95rem; font-weight: 800; padding: 0.35rem 0.85rem; border-radius: 8px; background: rgba(16, 185, 129, 0.15); color: #047857;">
+          <span id="eem-out-verdict" style="font-size: 0.95rem; font-weight: 800; padding: 0.35rem 0.85rem; border-radius: 8px; background: rgba(16, 185, 129, 0.15); color: #065f46;">
             Excelente Confiabilidad (rxx ≥ 0.90) - Apta para Decisiones Clínicas
           </span>
         </div>
@@ -7061,7 +7061,7 @@ export const ADDITIONAL_DOCS_HTML = {
         <span class="orientation-section-badge">BIBLIOGRAFÍA VERIFICADA</span>
         <h3 class="orientation-sec-title">Citas Textuales en Anastasi & Urbina (7.ª Edición)</h3>
         <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; padding: 0.85rem 1rem; background: rgba(16, 185, 129, 0.06); border: 1px solid rgba(16, 185, 129, 0.2); border-radius: 12px;">
-          <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #047857; margin-bottom: 0.2rem;">
+          <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #065f46; margin-bottom: 0.2rem;">
             📖 Cita Verificada en Anastasi & Urbina:
           </div>
           <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="88" title="Consultar cálculo y reporte del error estándar en Anastasi & Urbina">
@@ -7078,14 +7078,14 @@ export const ADDITIONAL_DOCS_HTML = {
         <p class="orientation-p">
           ¿Cómo saber si la diferencia entre dos subtests (ej. Memoria de Trabajo vs. Comprensión Verbal) es real o debida al azar?
         </p>
-        <div style="background: rgba(0,0,0,0.02); border-left: 3px solid #059669; padding: 0.85rem 1rem; border-radius: 0 10px 10px 0; margin: 0.75rem 0;">
+        <div style="background: rgba(0,0,0,0.02); border-left: 3px solid #065f46; padding: 0.85rem 1rem; border-radius: 0 10px 10px 0; margin: 0.75rem 0;">
           <strong>Fórmula del EED:</strong> <code>EED = s · √(2 - r11 - r22)</code>
           <br>Una diferencia se considera estadísticamente significativa si <code>|X1 - X2| ≥ 1.96 · EED</code> (al nivel del 5%).
         </div>
       </section>
 
       <div style="display: flex; justify-content: flex-start; margin-top: 1rem;">
-        <button type="button" class="pedagogical-link-btn" id="btn-bottom-back-eem-def" style="background: #059669; padding: 0.8rem 1.4rem;">
+        <button type="button" class="pedagogical-link-btn" id="btn-bottom-back-eem-def" style="background: #065f46; padding: 0.8rem 1.4rem;">
           <span>← Volver a Fundamentos de Confiabilidad</span>
         </button>
       </div>
@@ -7189,7 +7189,7 @@ export const ADDITIONAL_DOCS_HTML = {
         <span class="orientation-section-badge">BIBLIOGRAFÍA VERIFICADA</span>
         <h3 class="orientation-sec-title">Citas Textuales en Anastasi & Urbina (7.ª Edición)</h3>
         <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-          <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+          <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
             📖 Cita en Anastasi & Urbina:
           </div>
           <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="115" title="Consultar validez de constructo y matriz MTMM en Anastasi & Urbina">
@@ -7295,7 +7295,7 @@ export const ADDITIONAL_DOCS_HTML = {
         <span class="orientation-section-badge">BIBLIOGRAFÍA VERIFICADA</span>
         <h3 class="orientation-sec-title">Citas Textuales en Anastasi & Urbina (7.ª Edición)</h3>
         <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; padding: 0.85rem 1rem; background: rgba(59, 130, 246, 0.06); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 12px;">
-          <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #2563eb; margin-bottom: 0.2rem;">
+          <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #1d4ed8; margin-bottom: 0.2rem;">
             📖 Cita en Anastasi & Urbina:
           </div>
           <button type="button" class="btn-book-citation-jump" data-book-id="tests-psicologicos-anastasi-urbina" data-page="180" title="Consultar modelos de Rasch y curvas de características de ítems en Anastasi & Urbina">
@@ -7317,7 +7317,7 @@ export const ADDITIONAL_DOCS_HTML = {
     <div class="orientation-doc-container">
       <div class="orientation-doc-header">
         <div class="modal-areas-row">
-          <span class="modal-type-pill" style="background: rgba(16, 185, 129, 0.15); color: #047857;">🌱 NEURODESARROLLO INFANTIL INTEGRAL (0-60 MESES)</span>
+          <span class="modal-type-pill" style="background: rgba(16, 185, 129, 0.15); color: #065f46;">🌱 NEURODESARROLLO INFANTIL INTEGRAL (0-60 MESES)</span>
           <span class="modal-area-pill">👶 ÁREA: DESARROLLO INFANTIL</span>
           <span class="modal-area-pill">🧠 ÁREA: NEURODESARROLLO</span>
           <span class="modal-area-pill">🩺 ÁREA: SEMIOLOGÍA CLÍNICA</span>
@@ -7330,7 +7330,7 @@ export const ADDITIONAL_DOCS_HTML = {
         <div class="pedagogical-banner-text">
           💡 <strong>Principio Holístico del Desarrollo:</strong> El desarrollo infantil no es un proceso lineal ni aislado, sino un fenómeno dinámico, multidimensional y sistémico. Nelson Ortiz define el desarrollo como la progresiva adquisición de habilidades motoras, adaptativas, comunicativas y afectivas resultantes de la maduración del Sistema Nervioso Central en continua interacción con el entorno sociocultural.
         </div>
-        <button type="button" class="pedagogical-link-btn" id="btn-goto-ead-eval" style="background: #059669;">
+        <button type="button" class="pedagogical-link-btn" id="btn-goto-ead-eval" style="background: #065f46;">
           <span>🚦 Ver Protocolo con Semáforo EAD-1 Interactivo</span>
           <span>→</span>
         </button>
@@ -7506,8 +7506,8 @@ export const ADDITIONAL_DOCS_HTML = {
               <tr style="background: rgba(16, 185, 129, 0.12); text-align: left;">
                 <th style="padding: 0.7rem; color: #065f46; border: 1px solid rgba(0,0,0,0.08);">Edad (Meses)</th>
                 <th style="padding: 0.7rem; color: #1e40af; border: 1px solid rgba(0,0,0,0.08); background: rgba(59, 130, 246, 0.08);">Área A: Motricidad Gruesa</th>
-                <th style="padding: 0.7rem; color: #b45309; border: 1px solid rgba(0,0,0,0.08); background: rgba(245, 158, 11, 0.08);">Área B: Fino-Adaptativa</th>
-                <th style="padding: 0.7rem; color: #047857; border: 1px solid rgba(0,0,0,0.08); background: rgba(16, 185, 129, 0.08);">Área C: Audición y Lenguaje</th>
+                <th style="padding: 0.7rem; color: #92400e; border: 1px solid rgba(0,0,0,0.08); background: rgba(245, 158, 11, 0.08);">Área B: Fino-Adaptativa</th>
+                <th style="padding: 0.7rem; color: #065f46; border: 1px solid rgba(0,0,0,0.08); background: rgba(16, 185, 129, 0.08);">Área C: Audición y Lenguaje</th>
                 <th style="padding: 0.7rem; color: #6b21a8; border: 1px solid rgba(0,0,0,0.08); background: rgba(147, 51, 234, 0.08);">Área D: Personal-Social</th>
               </tr>
             </thead>
@@ -7608,13 +7608,13 @@ export const ADDITIONAL_DOCS_HTML = {
 
         <div class="orientation-subcard">
           <div class="orientation-subcard-title">Nelson Ortiz Pinilla • Escala Abreviada de Desarrollo EAD-1 (Pág. 8)</div>
-          <p class="orientation-p" style="font-style: italic; border-left: 3px solid #10b981; padding-left: 0.8rem;">
+          <p class="orientation-p" style="font-style: italic; border-left: 3px solid #047857; padding-left: 0.8rem;">
             "El desarrollo psicomotor infantil es un proceso continuo que refleja la maduración del sistema nervioso central y su integración adaptativa con el medio físico y sociocultural. La detección precoz de cualquier retraso o desviación en las pautas evolutivas normales de motricidad, lenguaje o socialización constituye la herramienta preventiva más eficaz para evitar secuelas neurológicas permanentes en la infancia."
           </p>
         </div>
 
         <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; padding: 0.85rem 1rem; background: rgba(16, 185, 129, 0.06); border: 1px solid rgba(16, 185, 129, 0.2); border-radius: 12px;">
-          <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #047857; margin-bottom: 0.2rem;">
+          <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #065f46; margin-bottom: 0.2rem;">
             📖 Cita Verificada en la Biblioteca de PsiOS (Clic para abrir en Lector PDF Nativo):
           </div>
           <button type="button" class="btn-book-citation-jump" data-book-id="nelson-ortiz-escala-abreviada" data-page="8" title="Consultar fundamentos del neurodesarrollo en Nelson Ortiz">
@@ -7629,7 +7629,7 @@ export const ADDITIONAL_DOCS_HTML = {
       </section>
 
       <div style="display: flex; justify-content: flex-end; margin-top: 1rem;">
-        <button type="button" class="pedagogical-link-btn" id="btn-bottom-goto-ead-eval" style="background: #059669; padding: 0.8rem 1.4rem;">
+        <button type="button" class="pedagogical-link-btn" id="btn-bottom-goto-ead-eval" style="background: #065f46; padding: 0.8rem 1.4rem;">
           <span>🚦 Ir al Semáforo EAD-1 & Navegador Etario</span>
           <span>→</span>
         </button>
@@ -7645,7 +7645,7 @@ export const ADDITIONAL_DOCS_HTML = {
       <!-- ENCABEZADO PRINCIPAL -->
       <div class="orientation-doc-header">
         <div class="modal-areas-row">
-          <span class="modal-type-pill" style="background: rgba(16, 185, 129, 0.15); color: #047857;">🚦 PROTOCOLO CLÍNICO DE TAMIZAJE • EAD-1</span>
+          <span class="modal-type-pill" style="background: rgba(16, 185, 129, 0.15); color: #065f46;">🚦 PROTOCOLO CLÍNICO DE TAMIZAJE • EAD-1</span>
           <span class="modal-area-pill">👶 ÁREA: DESARROLLO INFANTIL</span>
           <span class="modal-area-pill">🧠 ÁREA: NEURODESARROLLO</span>
           <span class="modal-area-pill">🩺 ÁREA: EVALUACIÓN CLÍNICA</span>
@@ -7659,7 +7659,7 @@ export const ADDITIONAL_DOCS_HTML = {
         <div class="pedagogical-banner-text">
           💡 <strong>Guía Clínica Esencial:</strong> La EAD-1 es un instrumento de tamizaje rápido y acumulativo diseñado para detectar tempranamente desviaciones o retrasos en el neurodesarrollo infantil. Este protocolo estructurado le guía paso a paso desde el cálculo de la edad corregida hasta la obtención de puntuaciones directas y su clasificación inmediata en el Semáforo Oficial de Nelson Ortiz.
         </div>
-        <button type="button" class="pedagogical-link-btn" id="btn-back-ead-def" style="background: #059669;">
+        <button type="button" class="pedagogical-link-btn" id="btn-back-ead-def" style="background: #065f46;">
           <span>← Volver a Fundamentos de Neurodesarrollo</span>
         </button>
       </div>
@@ -7714,7 +7714,7 @@ export const ADDITIONAL_DOCS_HTML = {
               <span class="dim-icon">🏃‍♂️</span>
               <div>
                 <span class="dim-name">Área A: Motricidad Gruesa</span>
-                <div style="font-size: 0.72rem; color: #2563eb; font-weight: 700;">30 Ítems (Del 1 al 30)</div>
+                <div style="font-size: 0.72rem; color: #1d4ed8; font-weight: 700;">30 Ítems (Del 1 al 30)</div>
               </div>
             </div>
             <p class="orientation-p">
@@ -7722,12 +7722,12 @@ export const ADDITIONAL_DOCS_HTML = {
             </p>
           </div>
 
-          <div class="orientation-dim-item" style="border-top: 3px solid #d97706;">
+          <div class="orientation-dim-item" style="border-top: 3px solid #92400e;">
             <div class="dim-item-header">
               <span class="dim-icon">✍️</span>
               <div>
                 <span class="dim-name">Área B: Fino-Adaptativa</span>
-                <div style="font-size: 0.72rem; color: #d97706; font-weight: 700;">30 Ítems (Del 1 al 30)</div>
+                <div style="font-size: 0.72rem; color: #92400e; font-weight: 700;">30 Ítems (Del 1 al 30)</div>
               </div>
             </div>
             <p class="orientation-p">
@@ -7735,12 +7735,12 @@ export const ADDITIONAL_DOCS_HTML = {
             </p>
           </div>
 
-          <div class="orientation-dim-item" style="border-top: 3px solid #059669;">
+          <div class="orientation-dim-item" style="border-top: 3px solid #065f46;">
             <div class="dim-item-header">
               <span class="dim-icon">🗣️</span>
               <div>
                 <span class="dim-name">Área C: Audición y Lenguaje</span>
-                <div style="font-size: 0.72rem; color: #059669; font-weight: 700;">30 Ítems (Del 1 al 30)</div>
+                <div style="font-size: 0.72rem; color: #065f46; font-weight: 700;">30 Ítems (Del 1 al 30)</div>
               </div>
             </div>
             <p class="orientation-p">
@@ -7775,7 +7775,7 @@ export const ADDITIONAL_DOCS_HTML = {
           Antes de abrir la escala, es imprescindible determinar la edad exacta del niño en meses y días. Si el infante nació prematuro (antes de las 37 semanas de gestación), su sistema nervioso central aún no ha completado el tiempo de maduración intrauterina.
         </p>
 
-        <div class="orientation-subcard" style="border-left: 3px solid #059669; background: rgba(16, 185, 129, 0.04);">
+        <div class="orientation-subcard" style="border-left: 3px solid #065f46; background: rgba(16, 185, 129, 0.04);">
           <div class="orientation-subcard-title" style="color: #065f46;">Regla de Nelson Ortiz para Niños Prematuros (Pág. 18):</div>
           <p class="orientation-p" style="margin-bottom: 0.5rem;">
             En todo niño nacido con <strong>menos de 37 semanas de gestación</strong>, se debe calcular la <strong>Edad Corregida</strong> durante sus primeros <strong>24 meses de vida</strong> (2 años). A partir de los 2 años, se utiliza la edad cronológica real.
@@ -7803,7 +7803,7 @@ export const ADDITIONAL_DOCS_HTML = {
             </div>
 
             <div style="background: rgba(16, 185, 129, 0.1); border-radius: 8px; padding: 0.6rem; text-align: center;">
-              <div style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #047857;">Edad para Evaluación:</div>
+              <div style="font-size: 0.74rem; font-weight: 700; text-transform: uppercase; color: #065f46;">Edad para Evaluación:</div>
               <div id="ead-calc-result-age" style="font-size: 1.15rem; font-weight: 800; color: #065f46;">9.5 Meses</div>
               <div id="ead-calc-result-rango" style="font-size: 0.72rem; font-weight: 700; color: #1e40af;">Rango 4 (10 a 12m)</div>
             </div>
@@ -7862,7 +7862,7 @@ export const ADDITIONAL_DOCS_HTML = {
 
       <!-- SECCIÓN 4: SIMULADOR INTERACTIVO DE BAREMOS Y SEMÁFORO EN VIVO -->
       <section class="orientation-block-card" id="sec-ead-simulador-baremos" style="border: 2px solid rgba(16, 185, 129, 0.35); background: rgba(255, 255, 255, 0.95);">
-        <span class="orientation-section-badge" style="background: rgba(16, 185, 129, 0.15); color: #047857;">HERRAMIENTA CLÍNICA DINÁMICA</span>
+        <span class="orientation-section-badge" style="background: rgba(16, 185, 129, 0.15); color: #065f46;">HERRAMIENTA CLÍNICA DINÁMICA</span>
         <h3 class="orientation-sec-title">4. Simulador Interactivo de Puntuaciones y Semáforo EAD-1 en Tiempo Real</h3>
         <p class="orientation-lead-p">
           Seleccione el grupo de edad del niño e introduzca las puntuaciones directas obtenidas en cada área (0 a 30 puntos). El sistema calculará instantáneamente el puntaje total, clasificará cada dominio según los cortes de la Tabla 1 de Nelson Ortiz y activará el Semáforo Clínico con su recomendación:
@@ -7874,7 +7874,7 @@ export const ADDITIONAL_DOCS_HTML = {
             <span style="font-size: 1.3rem;">👶</span>
             <label for="ead-sim-age-select" style="font-weight: 800; font-size: 0.9rem; color: #065f46;">Seleccionar Grupo de Edad del Niño:</label>
           </div>
-          <select id="ead-sim-age-select" style="padding: 0.45rem 0.9rem; border-radius: 8px; border: 1.5px solid #059669; font-weight: 700; font-size: 0.88rem; color: #065f46; background: #ffffff; cursor: pointer;">
+          <select id="ead-sim-age-select" style="padding: 0.45rem 0.9rem; border-radius: 8px; border: 1.5px solid #065f46; font-weight: 700; font-size: 0.88rem; color: #065f46; background: #ffffff; cursor: pointer;">
             <option value="0">1. 1 a 3 Meses</option>
             <option value="1">2. 4 a 6 Meses</option>
             <option value="2">3. 7 a 9 Meses</option>
@@ -7896,7 +7896,7 @@ export const ADDITIONAL_DOCS_HTML = {
               <span id="ead-sim-badge-a" class="status-badge" style="background: rgba(239,68,68,0.15); color: #b91c1c; font-size: 0.72rem;">ALERTA</span>
             </div>
             <div style="display: flex; align-items: center; gap: 0.5rem;">
-              <input type="range" id="ead-sim-slider-a" min="0" max="30" value="11" style="flex: 1; accent-color: #2563eb; cursor: pointer;">
+              <input type="range" id="ead-sim-slider-a" min="0" max="30" value="11" style="flex: 1; accent-color: #1d4ed8; cursor: pointer;">
               <input type="number" id="ead-sim-input-a" min="0" max="30" value="11" style="width: 50px; text-align: center; font-weight: 800; border-radius: 6px; border: 1px solid rgba(0,0,0,0.15); padding: 0.25rem;">
             </div>
             <div id="ead-sim-norm-a" style="font-size: 0.72rem; color: var(--text-tertiary); margin-top: 0.35rem;">Cortes: Alerta ≤ 11, Medio 12-13</div>
@@ -7905,11 +7905,11 @@ export const ADDITIONAL_DOCS_HTML = {
           <!-- ÁREA B -->
           <div style="background: rgba(245, 158, 11, 0.05); border: 1.5px solid rgba(245, 158, 11, 0.25); border-radius: 12px; padding: 0.9rem;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.4rem;">
-              <span style="font-size: 0.82rem; font-weight: 800; color: #b45309;">✍️ Fino-Adaptativa (B)</span>
+              <span style="font-size: 0.82rem; font-weight: 800; color: #92400e;">✍️ Fino-Adaptativa (B)</span>
               <span id="ead-sim-badge-b" class="status-badge" style="background: rgba(59,130,246,0.15); color: #1d4ed8; font-size: 0.72rem;">MEDIO</span>
             </div>
             <div style="display: flex; align-items: center; gap: 0.5rem;">
-              <input type="range" id="ead-sim-slider-b" min="0" max="30" value="12" style="flex: 1; accent-color: #d97706; cursor: pointer;">
+              <input type="range" id="ead-sim-slider-b" min="0" max="30" value="12" style="flex: 1; accent-color: #92400e; cursor: pointer;">
               <input type="number" id="ead-sim-input-b" min="0" max="30" value="12" style="width: 50px; text-align: center; font-weight: 800; border-radius: 6px; border: 1px solid rgba(0,0,0,0.15); padding: 0.25rem;">
             </div>
             <div id="ead-sim-norm-b" style="font-size: 0.72rem; color: var(--text-tertiary); margin-top: 0.35rem;">Cortes: Alerta ≤ 9, Medio 10-12</div>
@@ -7918,11 +7918,11 @@ export const ADDITIONAL_DOCS_HTML = {
           <!-- ÁREA C -->
           <div style="background: rgba(16, 185, 129, 0.05); border: 1.5px solid rgba(16, 185, 129, 0.25); border-radius: 12px; padding: 0.9rem;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.4rem;">
-              <span style="font-size: 0.82rem; font-weight: 800; color: #047857;">🗣️ Lenguaje (C)</span>
+              <span style="font-size: 0.82rem; font-weight: 800; color: #065f46;">🗣️ Lenguaje (C)</span>
               <span id="ead-sim-badge-c" class="status-badge" style="background: rgba(59,130,246,0.15); color: #1d4ed8; font-size: 0.72rem;">MEDIO</span>
             </div>
             <div style="display: flex; align-items: center; gap: 0.5rem;">
-              <input type="range" id="ead-sim-slider-c" min="0" max="30" value="11" style="flex: 1; accent-color: #059669; cursor: pointer;">
+              <input type="range" id="ead-sim-slider-c" min="0" max="30" value="11" style="flex: 1; accent-color: #065f46; cursor: pointer;">
               <input type="number" id="ead-sim-input-c" min="0" max="30" value="11" style="width: 50px; text-align: center; font-weight: 800; border-radius: 6px; border: 1px solid rgba(0,0,0,0.15); padding: 0.25rem;">
             </div>
             <div id="ead-sim-norm-c" style="font-size: 0.72rem; color: var(--text-tertiary); margin-top: 0.35rem;">Cortes: Alerta ≤ 9, Medio 10-12</div>
@@ -7962,7 +7962,7 @@ export const ADDITIONAL_DOCS_HTML = {
           </div>
 
           <!-- BANNER DINÁMICO DE RECOMENDACIÓN CLÍNICA -->
-          <div id="ead-sim-verdict-banner" style="margin-top: 0.85rem; padding: 0.85rem 1.1rem; border-radius: 10px; background: rgba(239,68,68,0.08); border-left: 4px solid #ef4444; font-size: 0.85rem; line-height: 1.55; color: var(--text-primary);">
+          <div id="ead-sim-verdict-banner" style="margin-top: 0.85rem; padding: 0.85rem 1.1rem; border-radius: 10px; background: rgba(239,68,68,0.08); border-left: 4px solid #b91c1c; font-size: 0.85rem; line-height: 1.55; color: var(--text-primary);">
             <strong style="color: #b91c1c;">⚠️ ALERTA EN MOTRICIDAD GRUESA (Puntaje ≤ 11):</strong> Aunque el puntaje total se ubica en rango medio, la disarmonía en el Área A constituye un signo de sospecha patológica. <em>Conducta indicada por Nelson Ortiz:</em> Remitir a valoración neuropediátrica o fisioterapia para descartar alteración del tono muscular.
           </div>
         </div>
@@ -8013,7 +8013,7 @@ export const ADDITIONAL_DOCS_HTML = {
 
       <!-- SECCIÓN 6: TABLA NO. 1 OFICIAL COMPLETA DE BAREMOS NORMATIVOS -->
       <section class="orientation-block-card" id="sec-ead-tabla-maestra" style="border: 2px solid rgba(16, 185, 129, 0.25);">
-        <span class="orientation-section-badge" style="background: rgba(16, 185, 129, 0.12); color: #047857;">TABLA No. 1 OFICIAL (PÁGS. 48 Y 50 DEL MANUAL)</span>
+        <span class="orientation-section-badge" style="background: rgba(16, 185, 129, 0.12); color: #065f46;">TABLA No. 1 OFICIAL (PÁGS. 48 Y 50 DEL MANUAL)</span>
         <h3 class="orientation-sec-title">6. Resumen de Parámetros Normativos Oficiales (0 a 60 Meses)</h3>
         <p class="orientation-lead-p">
           Consulte la matriz completa de puntos de corte de Nelson Ortiz. La fila correspondiente al grupo etario seleccionado en el simulador se destaca visualmente:
@@ -8025,8 +8025,8 @@ export const ADDITIONAL_DOCS_HTML = {
               <tr style="background: rgba(16, 185, 129, 0.12); text-align: center;">
                 <th rowspan="2" style="padding: 0.75rem 0.6rem; border: 1px solid rgba(0,0,0,0.1); font-weight: 800; color: #065f46;">Grupo de Edad (Meses)</th>
                 <th colspan="4" style="padding: 0.5rem; border: 1px solid rgba(0,0,0,0.1); font-weight: 800; color: #1e40af; background: rgba(59, 130, 246, 0.08);">Motricidad Gruesa (A)</th>
-                <th colspan="4" style="padding: 0.5rem; border: 1px solid rgba(0,0,0,0.1); font-weight: 800; color: #b45309; background: rgba(245, 158, 11, 0.08);">Motricidad Fina (B) Adaptativa</th>
-                <th colspan="4" style="padding: 0.5rem; border: 1px solid rgba(0,0,0,0.1); font-weight: 800; color: #047857; background: rgba(16, 185, 129, 0.08);">Audición y Lenguaje (C)</th>
+                <th colspan="4" style="padding: 0.5rem; border: 1px solid rgba(0,0,0,0.1); font-weight: 800; color: #92400e; background: rgba(245, 158, 11, 0.08);">Motricidad Fina (B) Adaptativa</th>
+                <th colspan="4" style="padding: 0.5rem; border: 1px solid rgba(0,0,0,0.1); font-weight: 800; color: #065f46; background: rgba(16, 185, 129, 0.08);">Audición y Lenguaje (C)</th>
                 <th colspan="4" style="padding: 0.5rem; border: 1px solid rgba(0,0,0,0.1); font-weight: 800; color: #6b21a8; background: rgba(147, 51, 234, 0.08);">Personal-Social (D)</th>
                 <th colspan="4" style="padding: 0.5rem; border: 1px solid rgba(0,0,0,0.1); font-weight: 800; color: #0f172a; background: rgba(0,0,0,0.06);">Puntaje TOTAL</th>
               </tr>
@@ -8035,27 +8035,27 @@ export const ADDITIONAL_DOCS_HTML = {
                 <th style="padding: 0.4rem 0.3rem; background: rgba(239, 68, 68, 0.12); color: #b91c1c; border: 1px solid rgba(0,0,0,0.08);">Alerta</th>
                 <th style="padding: 0.4rem 0.3rem; background: rgba(59, 130, 246, 0.08); color: #1d4ed8; border: 1px solid rgba(0,0,0,0.08);">Medio</th>
                 <th style="padding: 0.4rem 0.3rem; background: rgba(14, 165, 233, 0.1); color: #0369a1; border: 1px solid rgba(0,0,0,0.08);">M.Alto</th>
-                <th style="padding: 0.4rem 0.3rem; background: rgba(16, 185, 129, 0.12); color: #047857; border: 1px solid rgba(0,0,0,0.08);">Alto</th>
+                <th style="padding: 0.4rem 0.3rem; background: rgba(16, 185, 129, 0.12); color: #065f46; border: 1px solid rgba(0,0,0,0.08);">Alto</th>
                 <!-- Fina -->
                 <th style="padding: 0.4rem 0.3rem; background: rgba(239, 68, 68, 0.12); color: #b91c1c; border: 1px solid rgba(0,0,0,0.08);">Alerta</th>
                 <th style="padding: 0.4rem 0.3rem; background: rgba(59, 130, 246, 0.08); color: #1d4ed8; border: 1px solid rgba(0,0,0,0.08);">Medio</th>
                 <th style="padding: 0.4rem 0.3rem; background: rgba(14, 165, 233, 0.1); color: #0369a1; border: 1px solid rgba(0,0,0,0.08);">M.Alto</th>
-                <th style="padding: 0.4rem 0.3rem; background: rgba(16, 185, 129, 0.12); color: #047857; border: 1px solid rgba(0,0,0,0.08);">Alto</th>
+                <th style="padding: 0.4rem 0.3rem; background: rgba(16, 185, 129, 0.12); color: #065f46; border: 1px solid rgba(0,0,0,0.08);">Alto</th>
                 <!-- Lenguaje -->
                 <th style="padding: 0.4rem 0.3rem; background: rgba(239, 68, 68, 0.12); color: #b91c1c; border: 1px solid rgba(0,0,0,0.08);">Alerta</th>
                 <th style="padding: 0.4rem 0.3rem; background: rgba(59, 130, 246, 0.08); color: #1d4ed8; border: 1px solid rgba(0,0,0,0.08);">Medio</th>
                 <th style="padding: 0.4rem 0.3rem; background: rgba(14, 165, 233, 0.1); color: #0369a1; border: 1px solid rgba(0,0,0,0.08);">M.Alto</th>
-                <th style="padding: 0.4rem 0.3rem; background: rgba(16, 185, 129, 0.12); color: #047857; border: 1px solid rgba(0,0,0,0.08);">Alto</th>
+                <th style="padding: 0.4rem 0.3rem; background: rgba(16, 185, 129, 0.12); color: #065f46; border: 1px solid rgba(0,0,0,0.08);">Alto</th>
                 <!-- Social -->
                 <th style="padding: 0.4rem 0.3rem; background: rgba(239, 68, 68, 0.12); color: #b91c1c; border: 1px solid rgba(0,0,0,0.08);">Alerta</th>
                 <th style="padding: 0.4rem 0.3rem; background: rgba(59, 130, 246, 0.08); color: #1d4ed8; border: 1px solid rgba(0,0,0,0.08);">Medio</th>
                 <th style="padding: 0.4rem 0.3rem; background: rgba(14, 165, 233, 0.1); color: #0369a1; border: 1px solid rgba(0,0,0,0.08);">M.Alto</th>
-                <th style="padding: 0.4rem 0.3rem; background: rgba(16, 185, 129, 0.12); color: #047857; border: 1px solid rgba(0,0,0,0.08);">Alto</th>
+                <th style="padding: 0.4rem 0.3rem; background: rgba(16, 185, 129, 0.12); color: #065f46; border: 1px solid rgba(0,0,0,0.08);">Alto</th>
                 <!-- Total -->
                 <th style="padding: 0.4rem 0.3rem; background: rgba(239, 68, 68, 0.12); color: #b91c1c; border: 1px solid rgba(0,0,0,0.08);">Alerta</th>
                 <th style="padding: 0.4rem 0.3rem; background: rgba(59, 130, 246, 0.08); color: #1d4ed8; border: 1px solid rgba(0,0,0,0.08);">Medio</th>
                 <th style="padding: 0.4rem 0.3rem; background: rgba(14, 165, 233, 0.1); color: #0369a1; border: 1px solid rgba(0,0,0,0.08);">M.Alto</th>
-                <th style="padding: 0.4rem 0.3rem; background: rgba(16, 185, 129, 0.12); color: #047857; border: 1px solid rgba(0,0,0,0.08);">Alto</th>
+                <th style="padding: 0.4rem 0.3rem; background: rgba(16, 185, 129, 0.12); color: #065f46; border: 1px solid rgba(0,0,0,0.08);">Alto</th>
               </tr>
             </thead>
             <tbody>
@@ -8065,23 +8065,23 @@ export const ADDITIONAL_DOCS_HTML = {
                 <td style="color: #b91c1c; font-weight: 700;">0 - 1</td>
                 <td>2 - 3</td>
                 <td>4 - 5</td>
-                <td style="color: #047857; font-weight: 700;">6+</td>
+                <td style="color: #065f46; font-weight: 700;">6+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 1</td>
                 <td>2 - 3</td>
                 <td>4 - 5</td>
-                <td style="color: #047857; font-weight: 700;">6+</td>
+                <td style="color: #065f46; font-weight: 700;">6+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 1</td>
                 <td>2 - 3</td>
                 <td>4 - 5</td>
-                <td style="color: #047857; font-weight: 700;">6+</td>
+                <td style="color: #065f46; font-weight: 700;">6+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 1</td>
                 <td>2 - 3</td>
                 <td>4 - 5</td>
-                <td style="color: #047857; font-weight: 700;">6+</td>
+                <td style="color: #065f46; font-weight: 700;">6+</td>
                 <td style="color: #b91c1c; font-weight: 800; background: rgba(239,68,68,0.06);">0 - 6</td>
                 <td style="font-weight: 700;">7 - 13</td>
                 <td>14 - 22</td>
-                <td style="color: #047857; font-weight: 800; background: rgba(16,185,129,0.06);">23+</td>
+                <td style="color: #065f46; font-weight: 800; background: rgba(16,185,129,0.06);">23+</td>
               </tr>
               <!-- RANGO 2 -->
               <tr data-ead-row-idx="1" style="text-align: center; border-bottom: 1px solid rgba(0,0,0,0.06); background: rgba(0,0,0,0.01); transition: all 0.2s ease;">
@@ -8089,23 +8089,23 @@ export const ADDITIONAL_DOCS_HTML = {
                 <td style="color: #b91c1c; font-weight: 700;">0 - 4</td>
                 <td>5 - 6</td>
                 <td>7 - 9</td>
-                <td style="color: #047857; font-weight: 700;">10+</td>
+                <td style="color: #065f46; font-weight: 700;">10+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 4</td>
                 <td>5 - 6</td>
                 <td>7 - 9</td>
-                <td style="color: #047857; font-weight: 700;">10+</td>
+                <td style="color: #065f46; font-weight: 700;">10+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 4</td>
                 <td>5 - 6</td>
                 <td>7 - 9</td>
-                <td style="color: #047857; font-weight: 700;">10+</td>
+                <td style="color: #065f46; font-weight: 700;">10+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 4</td>
                 <td>5 - 6</td>
                 <td>7 - 9</td>
-                <td style="color: #047857; font-weight: 700;">10+</td>
+                <td style="color: #065f46; font-weight: 700;">10+</td>
                 <td style="color: #b91c1c; font-weight: 800; background: rgba(239,68,68,0.06);">0 - 19</td>
                 <td style="font-weight: 700;">20 - 27</td>
                 <td>28 - 34</td>
-                <td style="color: #047857; font-weight: 800; background: rgba(16,185,129,0.06);">35+</td>
+                <td style="color: #065f46; font-weight: 800; background: rgba(16,185,129,0.06);">35+</td>
               </tr>
               <!-- RANGO 3 -->
               <tr data-ead-row-idx="2" style="text-align: center; border-bottom: 1px solid rgba(0,0,0,0.06); transition: all 0.2s ease;">
@@ -8113,23 +8113,23 @@ export const ADDITIONAL_DOCS_HTML = {
                 <td style="color: #b91c1c; font-weight: 700;">0 - 7</td>
                 <td>8 - 10</td>
                 <td>11 - 13</td>
-                <td style="color: #047857; font-weight: 700;">14+</td>
+                <td style="color: #065f46; font-weight: 700;">14+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 7</td>
                 <td>8 - 10</td>
                 <td>11 - 12</td>
-                <td style="color: #047857; font-weight: 700;">13+</td>
+                <td style="color: #065f46; font-weight: 700;">13+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 7</td>
                 <td>8 - 9</td>
                 <td>10 - 12</td>
-                <td style="color: #047857; font-weight: 700;">13+</td>
+                <td style="color: #065f46; font-weight: 700;">13+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 7</td>
                 <td>8 - 9</td>
                 <td>10 - 12</td>
-                <td style="color: #047857; font-weight: 700;">13+</td>
+                <td style="color: #065f46; font-weight: 700;">13+</td>
                 <td style="color: #b91c1c; font-weight: 800; background: rgba(239,68,68,0.06);">0 - 31</td>
                 <td style="font-weight: 700;">32 - 39</td>
                 <td>40 - 48</td>
-                <td style="color: #047857; font-weight: 800; background: rgba(16,185,129,0.06);">49+</td>
+                <td style="color: #065f46; font-weight: 800; background: rgba(16,185,129,0.06);">49+</td>
               </tr>
               <!-- RANGO 4 -->
               <tr data-ead-row-idx="3" style="text-align: center; border-bottom: 1px solid rgba(0,0,0,0.06); background: rgba(16, 185, 129, 0.08); transition: all 0.2s ease;">
@@ -8137,23 +8137,23 @@ export const ADDITIONAL_DOCS_HTML = {
                 <td style="color: #b91c1c; font-weight: 700;">0 - 11</td>
                 <td>12 - 13</td>
                 <td>14 - 16</td>
-                <td style="color: #047857; font-weight: 700;">17+</td>
+                <td style="color: #065f46; font-weight: 700;">17+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 9</td>
                 <td>10 - 12</td>
                 <td>13 - 14</td>
-                <td style="color: #047857; font-weight: 700;">15+</td>
+                <td style="color: #065f46; font-weight: 700;">15+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 9</td>
                 <td>10 - 12</td>
                 <td>13 - 14</td>
-                <td style="color: #047857; font-weight: 700;">15+</td>
+                <td style="color: #065f46; font-weight: 700;">15+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 9</td>
                 <td>10 - 12</td>
                 <td>13 - 14</td>
-                <td style="color: #047857; font-weight: 700;">15+</td>
+                <td style="color: #065f46; font-weight: 700;">15+</td>
                 <td style="color: #b91c1c; font-weight: 800; background: rgba(239,68,68,0.06);">0 - 42</td>
                 <td style="font-weight: 700;">43 - 49</td>
                 <td>50 - 56</td>
-                <td style="color: #047857; font-weight: 800; background: rgba(16,185,129,0.06);">57+</td>
+                <td style="color: #065f46; font-weight: 800; background: rgba(16,185,129,0.06);">57+</td>
               </tr>
               <!-- RANGO 5 -->
               <tr data-ead-row-idx="4" style="text-align: center; border-bottom: 1px solid rgba(0,0,0,0.06); transition: all 0.2s ease;">
@@ -8161,23 +8161,23 @@ export const ADDITIONAL_DOCS_HTML = {
                 <td style="color: #b91c1c; font-weight: 700;">0 - 13</td>
                 <td>14 - 16</td>
                 <td>17 - 19</td>
-                <td style="color: #047857; font-weight: 700;">20+</td>
+                <td style="color: #065f46; font-weight: 700;">20+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 12</td>
                 <td>13 - 15</td>
                 <td>16 - 18</td>
-                <td style="color: #047857; font-weight: 700;">19+</td>
+                <td style="color: #065f46; font-weight: 700;">19+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 12</td>
                 <td>13 - 14</td>
                 <td>15 - 17</td>
-                <td style="color: #047857; font-weight: 700;">18+</td>
+                <td style="color: #065f46; font-weight: 700;">18+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 12</td>
                 <td>13 - 14</td>
                 <td>15 - 17</td>
-                <td style="color: #047857; font-weight: 700;">18+</td>
+                <td style="color: #065f46; font-weight: 700;">18+</td>
                 <td style="color: #b91c1c; font-weight: 800; background: rgba(239,68,68,0.06);">0 - 51</td>
                 <td style="font-weight: 700;">52 - 60</td>
                 <td>61 - 69</td>
-                <td style="color: #047857; font-weight: 800; background: rgba(16,185,129,0.06);">70+</td>
+                <td style="color: #065f46; font-weight: 800; background: rgba(16,185,129,0.06);">70+</td>
               </tr>
               <!-- RANGO 6 -->
               <tr data-ead-row-idx="5" style="text-align: center; border-bottom: 1px solid rgba(0,0,0,0.06); background: rgba(0,0,0,0.01); transition: all 0.2s ease;">
@@ -8185,23 +8185,23 @@ export const ADDITIONAL_DOCS_HTML = {
                 <td style="color: #b91c1c; font-weight: 700;">0 - 16</td>
                 <td>17 - 19</td>
                 <td>20 - 23</td>
-                <td style="color: #047857; font-weight: 700;">24+</td>
+                <td style="color: #065f46; font-weight: 700;">24+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 14</td>
                 <td>15 - 18</td>
                 <td>19 - 20</td>
-                <td style="color: #047857; font-weight: 700;">21+</td>
+                <td style="color: #065f46; font-weight: 700;">21+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 13</td>
                 <td>14 - 17</td>
                 <td>18 - 20</td>
-                <td style="color: #047857; font-weight: 700;">21+</td>
+                <td style="color: #065f46; font-weight: 700;">21+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 14</td>
                 <td>15 - 17</td>
                 <td>18 - 22</td>
-                <td style="color: #047857; font-weight: 700;">23+</td>
+                <td style="color: #065f46; font-weight: 700;">23+</td>
                 <td style="color: #b91c1c; font-weight: 800; background: rgba(239,68,68,0.06);">0 - 61</td>
                 <td style="font-weight: 700;">62 - 71</td>
                 <td>72 - 83</td>
-                <td style="color: #047857; font-weight: 800; background: rgba(16,185,129,0.06);">84+</td>
+                <td style="color: #065f46; font-weight: 800; background: rgba(16,185,129,0.06);">84+</td>
               </tr>
               <!-- RANGO 7 -->
               <tr data-ead-row-idx="6" style="text-align: center; border-bottom: 1px solid rgba(0,0,0,0.06); transition: all 0.2s ease;">
@@ -8209,23 +8209,23 @@ export const ADDITIONAL_DOCS_HTML = {
                 <td style="color: #b91c1c; font-weight: 700;">0 - 19</td>
                 <td>20 - 23</td>
                 <td>24 - 27</td>
-                <td style="color: #047857; font-weight: 700;">28+</td>
+                <td style="color: #065f46; font-weight: 700;">28+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 18</td>
                 <td>19 - 21</td>
                 <td>22 - 24</td>
-                <td style="color: #047857; font-weight: 700;">25+</td>
+                <td style="color: #065f46; font-weight: 700;">25+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 17</td>
                 <td>18 - 21</td>
                 <td>22 - 24</td>
-                <td style="color: #047857; font-weight: 700;">25+</td>
+                <td style="color: #065f46; font-weight: 700;">25+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 18</td>
                 <td>19 - 22</td>
                 <td>23 - 27</td>
-                <td style="color: #047857; font-weight: 700;">28+</td>
+                <td style="color: #065f46; font-weight: 700;">28+</td>
                 <td style="color: #b91c1c; font-weight: 800; background: rgba(239,68,68,0.06);">0 - 74</td>
                 <td style="font-weight: 700;">75 - 86</td>
                 <td>87 - 100</td>
-                <td style="color: #047857; font-weight: 800; background: rgba(16,185,129,0.06);">101+</td>
+                <td style="color: #065f46; font-weight: 800; background: rgba(16,185,129,0.06);">101+</td>
               </tr>
               <!-- RANGO 8 -->
               <tr data-ead-row-idx="7" style="text-align: center; border-bottom: 1px solid rgba(0,0,0,0.06); background: rgba(0,0,0,0.01); transition: all 0.2s ease;">
@@ -8233,23 +8233,23 @@ export const ADDITIONAL_DOCS_HTML = {
                 <td style="color: #b91c1c; font-weight: 700;">0 - 22</td>
                 <td>23 - 26</td>
                 <td>27 - 29</td>
-                <td style="color: #047857; font-weight: 700;">30</td>
+                <td style="color: #065f46; font-weight: 700;">30</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 21</td>
                 <td>22 - 24</td>
                 <td>25 - 28</td>
-                <td style="color: #047857; font-weight: 700;">29+</td>
+                <td style="color: #065f46; font-weight: 700;">29+</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 21</td>
                 <td>22 - 25</td>
                 <td>26 - 29</td>
-                <td style="color: #047857; font-weight: 700;">30</td>
+                <td style="color: #065f46; font-weight: 700;">30</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 22</td>
                 <td>23 - 26</td>
                 <td>27 - 29</td>
-                <td style="color: #047857; font-weight: 700;">30</td>
+                <td style="color: #065f46; font-weight: 700;">30</td>
                 <td style="color: #b91c1c; font-weight: 800; background: rgba(239,68,68,0.06);">0 - 89</td>
                 <td style="font-weight: 700;">90 - 100</td>
                 <td>101 - 114</td>
-                <td style="color: #047857; font-weight: 800; background: rgba(16,185,129,0.06);">115+</td>
+                <td style="color: #065f46; font-weight: 800; background: rgba(16,185,129,0.06);">115+</td>
               </tr>
               <!-- RANGO 9 -->
               <tr data-ead-row-idx="8" style="text-align: center; transition: all 0.2s ease;">
@@ -8257,23 +8257,23 @@ export const ADDITIONAL_DOCS_HTML = {
                 <td style="color: #b91c1c; font-weight: 700;">0 - 26</td>
                 <td>27 - 29</td>
                 <td>30</td>
-                <td style="color: #047857; font-weight: 700;">30</td>
+                <td style="color: #065f46; font-weight: 700;">30</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 23</td>
                 <td>24 - 28</td>
                 <td>29</td>
-                <td style="color: #047857; font-weight: 700;">30</td>
+                <td style="color: #065f46; font-weight: 700;">30</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 24</td>
                 <td>25 - 28</td>
                 <td>29</td>
-                <td style="color: #047857; font-weight: 700;">30</td>
+                <td style="color: #065f46; font-weight: 700;">30</td>
                 <td style="color: #b91c1c; font-weight: 700;">0 - 25</td>
                 <td>26 - 28</td>
                 <td>29</td>
-                <td style="color: #047857; font-weight: 700;">30</td>
+                <td style="color: #065f46; font-weight: 700;">30</td>
                 <td style="color: #b91c1c; font-weight: 800; background: rgba(239,68,68,0.06);">0 - 101</td>
                 <td style="font-weight: 700;">102 - 113</td>
                 <td>114 - 119</td>
-                <td style="color: #047857; font-weight: 800; background: rgba(16,185,129,0.06);">120</td>
+                <td style="color: #065f46; font-weight: 800; background: rgba(16,185,129,0.06);">120</td>
               </tr>
             </tbody>
           </table>
@@ -8301,7 +8301,7 @@ export const ADDITIONAL_DOCS_HTML = {
           <button type="button" class="ead-age-tab-btn" data-range-idx="0" style="padding: 0.5rem 0.9rem; border-radius: 10px; border: 1px solid rgba(0,0,0,0.12); background: rgba(0,0,0,0.03); color: var(--text-primary); font-weight: 700; font-size: 0.84rem; cursor: pointer; transition: all 0.2s ease;">1. 0 a 3 Meses</button>
           <button type="button" class="ead-age-tab-btn" data-range-idx="1" style="padding: 0.5rem 0.9rem; border-radius: 10px; border: 1px solid rgba(0,0,0,0.12); background: rgba(0,0,0,0.03); color: var(--text-primary); font-weight: 700; font-size: 0.84rem; cursor: pointer; transition: all 0.2s ease;">2. 4 a 6 Meses</button>
           <button type="button" class="ead-age-tab-btn" data-range-idx="2" style="padding: 0.5rem 0.9rem; border-radius: 10px; border: 1px solid rgba(0,0,0,0.12); background: rgba(0,0,0,0.03); color: var(--text-primary); font-weight: 700; font-size: 0.84rem; cursor: pointer; transition: all 0.2s ease;">3. 7 a 9 Meses</button>
-          <button type="button" class="ead-age-tab-btn active" data-range-idx="3" style="padding: 0.5rem 0.9rem; border-radius: 10px; border: 1.5px solid #059669; background: #059669; color: #ffffff; font-weight: 700; font-size: 0.84rem; cursor: pointer; transition: all 0.2s ease;">4. 10 a 12 Meses</button>
+          <button type="button" class="ead-age-tab-btn active" data-range-idx="3" style="padding: 0.5rem 0.9rem; border-radius: 10px; border: 1.5px solid #065f46; background: #065f46; color: #ffffff; font-weight: 700; font-size: 0.84rem; cursor: pointer; transition: all 0.2s ease;">4. 10 a 12 Meses</button>
           <button type="button" class="ead-age-tab-btn" data-range-idx="4" style="padding: 0.5rem 0.9rem; border-radius: 10px; border: 1px solid rgba(0,0,0,0.12); background: rgba(0,0,0,0.03); color: var(--text-primary); font-weight: 700; font-size: 0.84rem; cursor: pointer; transition: all 0.2s ease;">5. 13 a 18 Meses</button>
           <button type="button" class="ead-age-tab-btn" data-range-idx="5" style="padding: 0.5rem 0.9rem; border-radius: 10px; border: 1px solid rgba(0,0,0,0.12); background: rgba(0,0,0,0.03); color: var(--text-primary); font-weight: 700; font-size: 0.84rem; cursor: pointer; transition: all 0.2s ease;">6. 19 a 24 Meses</button>
           <button type="button" class="ead-age-tab-btn" data-range-idx="6" style="padding: 0.5rem 0.9rem; border-radius: 10px; border: 1px solid rgba(0,0,0,0.12); background: rgba(0,0,0,0.03); color: var(--text-primary); font-weight: 700; font-size: 0.84rem; cursor: pointer; transition: all 0.2s ease;">7. 25 a 36 Meses</button>
@@ -8337,19 +8337,19 @@ export const ADDITIONAL_DOCS_HTML = {
               <tr>
                 <td><strong>1. Cubos de Madera</strong></td>
                 <td>10 cubos de madera maciza de 2.5 cm de arista (3 rojos, 3 azules y 4 amarillos).</td>
-                <td><span class="status-badge" style="background: rgba(245,158,11,0.12); color: #b45309;">Área B (Fina)</span></td>
+                <td><span class="status-badge" style="background: rgba(245,158,11,0.12); color: #92400e;">Área B (Fina)</span></td>
                 <td>Torre de 2, 4, 6 y 8 cubos; tren con chimenea, puente de 3 y puerta de 4.</td>
               </tr>
               <tr>
                 <td><strong>2. Cuentas y Cordón</strong></td>
                 <td>6 cuentas esféricas de 1.5 cm de diámetro con orificio central y cordón con punta endurecida.</td>
-                <td><span class="status-badge" style="background: rgba(245,158,11,0.12); color: #b45309;">Área B (Fina)</span></td>
+                <td><span class="status-badge" style="background: rgba(245,158,11,0.12); color: #92400e;">Área B (Fina)</span></td>
                 <td>Enhebrado de cuentas, destreza bimanual asimétrica y coordinación ojo-mano.</td>
               </tr>
               <tr>
                 <td><strong>3. Tijeras de Punta Roma</strong></td>
                 <td>Tijeras metálicas pequeñas de 10-12 cm con extremos redondeados de seguridad.</td>
-                <td><span class="status-badge" style="background: rgba(245,158,11,0.12); color: #b45309;">Área B (Fina)</span></td>
+                <td><span class="status-badge" style="background: rgba(245,158,11,0.12); color: #92400e;">Área B (Fina)</span></td>
                 <td>Corte libre de papel, flecos a los 3 años y corte sobre línea recta a los 4 años.</td>
               </tr>
               <tr>
@@ -8367,19 +8367,19 @@ export const ADDITIONAL_DOCS_HTML = {
               <tr>
                 <td><strong>6. Campanilla / Sonajero</strong></td>
                 <td>Campanilla pequeña con asa de sonido claro o maraca plástica no estridente.</td>
-                <td><span class="status-badge" style="background: rgba(16,185,129,0.12); color: #047857;">Área C (Lenguaje)</span></td>
+                <td><span class="status-badge" style="background: rgba(16,185,129,0.12); color: #065f46;">Área C (Lenguaje)</span></td>
                 <td>Localización sonora lateral, reflejo cócleo-palpebral y orientación auditiva.</td>
               </tr>
               <tr>
                 <td><strong>7. Figuras Geométricas</strong></td>
                 <td>Círculos, cuadrados y triángulos en madera/plástico en 2 tamaños (8 y 5 cm) y 3 colores.</td>
-                <td><span class="status-badge" style="background: rgba(245,158,11,0.12); color: #b45309;">Áreas B y C</span></td>
+                <td><span class="status-badge" style="background: rgba(245,158,11,0.12); color: #92400e;">Áreas B y C</span></td>
                 <td>Discriminación perceptiva de forma, tamaño y color, clasificación por atributos.</td>
               </tr>
               <tr>
                 <td><strong>8. 10 Objetos de Reconocimiento</strong></td>
                 <td>Moneda, botón grande, carro, vaca, caballo, muñeca, ping-pong, cuchara, llave, pato.</td>
-                <td><span class="status-badge" style="background: rgba(16,185,129,0.12); color: #047857;">Área C (Lenguaje)</span></td>
+                <td><span class="status-badge" style="background: rgba(16,185,129,0.12); color: #065f46;">Área C (Lenguaje)</span></td>
                 <td>Nombrar objetos por uso, vocabulario comprensivo y denominación receptiva.</td>
               </tr>
               <tr>
@@ -8391,13 +8391,13 @@ export const ADDITIONAL_DOCS_HTML = {
               <tr>
                 <td><strong>10. Cuentos Infantiles</strong></td>
                 <td>Libros ilustrados con páginas gruesas plastificadas y escenas cotidianas claras.</td>
-                <td><span class="status-badge" style="background: rgba(16,185,129,0.12); color: #047857;">Áreas C y D</span></td>
+                <td><span class="status-badge" style="background: rgba(16,185,129,0.12); color: #065f46;">Áreas C y D</span></td>
                 <td>Paso de hojas individualmente, relato descriptivo y señalar personajes nombrados.</td>
               </tr>
               <tr>
                 <td><strong>11. Papel y Lápiz / Crayones</strong></td>
                 <td>Hojas blancas de papel bond tamaño carta y crayones gruesos cilíndricos no tóxicos.</td>
-                <td><span class="status-badge" style="background: rgba(245,158,11,0.12); color: #b45309;">Área B (Fina)</span></td>
+                <td><span class="status-badge" style="background: rgba(245,158,11,0.12); color: #92400e;">Área B (Fina)</span></td>
                 <td>Garabato espontáneo, copia de línea vertical, círculo, cruz, cuadrado y figura humana.</td>
               </tr>
             </tbody>
@@ -8406,7 +8406,7 @@ export const ADDITIONAL_DOCS_HTML = {
 
         <!-- CITAS VERIFICADAS -->
         <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1.25rem; padding: 0.85rem 1rem; background: rgba(16, 185, 129, 0.06); border: 1px solid rgba(16, 185, 129, 0.2); border-radius: 12px;">
-          <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #047857; margin-bottom: 0.2rem;">
+          <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #065f46; margin-bottom: 0.2rem;">
             📖 Cita Verificada en la Biblioteca de PsiOS (Clic para abrir en Lector PDF Nativo):
           </div>
           <button type="button" class="btn-book-citation-jump" data-book-id="nelson-ortiz-escala-abreviada" data-page="21" title="Consultar administración y baremos en Nelson Ortiz">
@@ -8418,7 +8418,7 @@ export const ADDITIONAL_DOCS_HTML = {
 
       <!-- BOTÓN DE RETORNO AL FINAL -->
       <div style="display: flex; justify-content: flex-start; margin-top: 1rem;">
-        <button type="button" class="pedagogical-link-btn" id="btn-bottom-back-ead-def" style="background: #059669; padding: 0.8rem 1.4rem;">
+        <button type="button" class="pedagogical-link-btn" id="btn-bottom-back-ead-def" style="background: #065f46; padding: 0.8rem 1.4rem;">
           <span>← Volver a Fundamentos de Neurodesarrollo</span>
         </button>
       </div>
@@ -8432,7 +8432,7 @@ export const ADDITIONAL_DOCS_HTML = {
     <div class="orientation-doc-container">
       <div class="orientation-doc-header">
         <div class="modal-areas-row">
-          <span class="modal-type-pill" style="background: rgba(245, 158, 11, 0.15); color: #b45309;">✍️ MOTRICIDAD FINA & COORDINACIÓN VISOMOTRIZ</span>
+          <span class="modal-type-pill" style="background: rgba(245, 158, 11, 0.15); color: #92400e;">✍️ MOTRICIDAD FINA & COORDINACIÓN VISOMOTRIZ</span>
           <span class="modal-area-pill">👶 ÁREA: DESARROLLO INFANTIL</span>
           <span class="modal-area-pill">🧠 ÁREA: NEURODESARROLLO</span>
         </div>
@@ -8444,7 +8444,7 @@ export const ADDITIONAL_DOCS_HTML = {
         <div class="pedagogical-banner-text">
           💡 <strong>El Vínculo Ojo-Mano:</strong> La motricidad fino-adaptativa refleja la progresiva diferenciación cortical de la mano humana como instrumento del pensamiento y la praxis constructiva.
         </div>
-        <button type="button" class="pedagogical-link-btn" id="btn-goto-fina-eval" style="background: #d97706;">
+        <button type="button" class="pedagogical-link-btn" id="btn-goto-fina-eval" style="background: #92400e;">
           <span>🧱 Ver Batería de Bloques y Grafismo Evolutivo</span>
           <span>→</span>
         </button>
@@ -8521,7 +8521,7 @@ export const ADDITIONAL_DOCS_HTML = {
         <span class="orientation-section-badge">BIBLIOGRAFÍA VERIFICADA</span>
         <h3 class="orientation-sec-title">Citas Textuales en Nelson Ortiz Pinilla & Anastasi</h3>
         <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; padding: 0.85rem 1rem; background: rgba(245, 158, 11, 0.06); border: 1px solid rgba(245, 158, 11, 0.2); border-radius: 12px;">
-          <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #b45309; margin-bottom: 0.2rem;">
+          <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #92400e; margin-bottom: 0.2rem;">
             📖 Cita Verificada:
           </div>
           <button type="button" class="btn-book-citation-jump" data-book-id="nelson-ortiz-escala-abreviada" data-page="29" title="Consultar Área B en Nelson Ortiz">
@@ -8532,7 +8532,7 @@ export const ADDITIONAL_DOCS_HTML = {
       </section>
 
       <div style="display: flex; justify-content: flex-end; margin-top: 1rem;">
-        <button type="button" class="pedagogical-link-btn" id="btn-bottom-goto-fina-eval" style="background: #d97706; padding: 0.8rem 1.4rem;">
+        <button type="button" class="pedagogical-link-btn" id="btn-bottom-goto-fina-eval" style="background: #92400e; padding: 0.8rem 1.4rem;">
           <span>🧱 Ir a la Batería de Bloques y Grafismo</span>
           <span>→</span>
         </button>
@@ -8547,7 +8547,7 @@ export const ADDITIONAL_DOCS_HTML = {
     <div class="orientation-doc-container">
       <div class="orientation-doc-header">
         <div class="modal-areas-row">
-          <span class="modal-type-pill" style="background: rgba(245, 158, 11, 0.15); color: #b45309;">🧱 PROTOCOLO DE CONSTRUCCIÓN & GRAFISMO</span>
+          <span class="modal-type-pill" style="background: rgba(245, 158, 11, 0.15); color: #92400e;">🧱 PROTOCOLO DE CONSTRUCCIÓN & GRAFISMO</span>
           <span class="modal-area-pill">👶 ÁREA: DESARROLLO INFANTIL</span>
           <span class="modal-area-pill">🩺 ÁREA: EVALUACIÓN CLÍNICA</span>
         </div>
@@ -8559,7 +8559,7 @@ export const ADDITIONAL_DOCS_HTML = {
         <div class="pedagogical-banner-text">
           💡 <strong>Pruebas Estandarizadas de Destreza Adaptativa:</strong> La construcción con cubos de madera (2.5 cm de arista) y las tareas de tijeras y enhebrado son los mejores indicadores clínicos de la función visoconstructiva infantil.
         </div>
-        <button type="button" class="pedagogical-link-btn" id="btn-back-fina-def" style="background: #d97706;">
+        <button type="button" class="pedagogical-link-btn" id="btn-back-fina-def" style="background: #92400e;">
           <span>← Volver a Fundamentos de Motricidad Fina</span>
         </button>
       </div>
@@ -8633,7 +8633,7 @@ export const ADDITIONAL_DOCS_HTML = {
         <span class="orientation-section-badge">BIBLIOGRAFÍA VERIFICADA</span>
         <h3 class="orientation-sec-title">Citas Textuales en Nelson Ortiz (EAD-1)</h3>
         <div class="orientation-citations-banner" style="display: flex; gap: 0.6rem; flex-wrap: wrap; padding: 0.85rem 1rem; background: rgba(245, 158, 11, 0.06); border: 1px solid rgba(245, 158, 11, 0.2); border-radius: 12px;">
-          <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #b45309; margin-bottom: 0.2rem;">
+          <div style="width: 100%; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #92400e; margin-bottom: 0.2rem;">
             📖 Cita Verificada en Nelson Ortiz:
           </div>
           <button type="button" class="btn-book-citation-jump" data-book-id="nelson-ortiz-escala-abreviada" data-page="27" title="Consultar baremos de motricidad fina y grafismo en Nelson Ortiz">
@@ -8655,7 +8655,7 @@ export const ADDITIONAL_DOCS_HTML = {
       </section>
 
       <div style="display: flex; justify-content: flex-start; margin-top: 1rem;">
-        <button type="button" class="pedagogical-link-btn" id="btn-bottom-back-fina-def" style="background: #d97706; padding: 0.8rem 1.4rem;">
+        <button type="button" class="pedagogical-link-btn" id="btn-bottom-back-fina-def" style="background: #92400e; padding: 0.8rem 1.4rem;">
           <span>← Volver a Fundamentos de Motricidad Fina</span>
         </button>
       </div>
@@ -9476,11 +9476,11 @@ function setupBlockABModalListeners(itemId, modalContent, controller) {
       } else if (ci >= 90) {
         diagText = 'Promedio / Rango Normal Típico';
         diagBg = 'rgba(16, 185, 129, 0.15)';
-        diagColor = '#047857';
+        diagColor = '#065f46';
       } else if (ci >= 80) {
         diagText = 'Promedio Bajo';
         diagBg = 'rgba(245, 158, 11, 0.15)';
-        diagColor = '#b45309';
+        diagColor = '#92400e';
       } else if (ci >= 70) {
         diagText = 'Capacidad Intelectual Limítrofe (Borderline)';
         diagBg = 'rgba(249, 115, 22, 0.18)';
@@ -9590,11 +9590,11 @@ function setupBlockABModalListeners(itemId, modalContent, controller) {
         if (rxx >= 0.90) {
           outVerdict.textContent = 'Excelente Confiabilidad (rxx ≥ 0.90) - Apta para Decisiones Clínicas Individuales';
           outVerdict.style.background = 'rgba(16, 185, 129, 0.15)';
-          outVerdict.style.color = '#047857';
+          outVerdict.style.color = '#065f46';
         } else if (rxx >= 0.80) {
           outVerdict.textContent = 'Confiabilidad Moderada (0.80 ≤ rxx < 0.90) - Aceptable para Cribado / Investigación';
           outVerdict.style.background = 'rgba(245, 158, 11, 0.15)';
-          outVerdict.style.color = '#b45309';
+          outVerdict.style.color = '#92400e';
         } else {
           outVerdict.textContent = 'Confiabilidad Deficiente (rxx < 0.80) - Inadecuada para Diagnóstico Individual';
           outVerdict.style.background = 'rgba(239, 68, 68, 0.15)';
@@ -9648,15 +9648,15 @@ function setupBlockABModalListeners(itemId, modalContent, controller) {
 
       if (outAge) {
         if (isPrem) {
-          outAge.innerHTML = `<span style="color: #d97706; font-weight: 800;">${corrMeses.toFixed(1)} Meses</span> <span style="font-size: 0.75rem; color: #b45309;">(Ajuste: -${semPrem} semanas por prematurez)</span>`;
+          outAge.innerHTML = `<span style="color: #92400e; font-weight: 800;">${corrMeses.toFixed(1)} Meses</span> <span style="font-size: 0.75rem; color: #92400e;">(Ajuste: -${semPrem} semanas por prematurez)</span>`;
         } else {
-          outAge.innerHTML = `<span style="color: #059669; font-weight: 800;">${cronMeses.toFixed(1)} Meses</span> <span style="font-size: 0.75rem; color: #047857;">(Nacido a término / Sin ajuste)</span>`;
+          outAge.innerHTML = `<span style="color: #065f46; font-weight: 800;">${cronMeses.toFixed(1)} Meses</span> <span style="font-size: 0.75rem; color: #065f46;">(Nacido a término / Sin ajuste)</span>`;
         }
       }
 
       if (outRango) {
         const rName = EAD1_TABLE_1_DATA[rangoIdx] ? EAD1_TABLE_1_DATA[rangoIdx].age : '1 a 3 Meses';
-        outRango.innerHTML = `<span style="color: #2563eb; font-weight: 800;">Rango ${rangoIdx + 1}: ${rName}</span>`;
+        outRango.innerHTML = `<span style="color: #1d4ed8; font-weight: 800;">Rango ${rangoIdx + 1}: ${rName}</span>`;
       }
     }
 
@@ -9701,7 +9701,7 @@ function setupBlockABModalListeners(itemId, modalContent, controller) {
         if (val <= cutoffs.alerta) {
           label = 'Alerta (< P5)';
           bg = 'rgba(239, 68, 68, 0.18)';
-          color = '#dc2626';
+          color = '#b91c1c';
           hasAlertArea = true;
         } else if (val <= cutoffs.medio) {
           label = 'Medio (P5-P50)';
@@ -9714,7 +9714,7 @@ function setupBlockABModalListeners(itemId, modalContent, controller) {
         } else {
           label = 'Alto (> P95)';
           bg = 'rgba(16, 185, 129, 0.18)';
-          color = '#047857';
+          color = '#065f46';
         }
 
         if (badge) {
@@ -9757,7 +9757,7 @@ function setupBlockABModalListeners(itemId, modalContent, controller) {
       } else {
         totalLabel = `ALTO (≥ ${totalCutoffs.alto})`;
         totalBg = 'rgba(16, 185, 129, 0.2)';
-        totalColor = '#047857';
+        totalColor = '#065f46';
       }
 
       if (totalBadge) {
@@ -9771,7 +9771,7 @@ function setupBlockABModalListeners(itemId, modalContent, controller) {
           verdictBanner.style.background = 'rgba(239, 68, 68, 0.08)';
           verdictBanner.style.borderColor = 'rgba(239, 68, 68, 0.3)';
           verdictBanner.innerHTML = `
-            <div style="font-size: 1.1rem; font-weight: 800; color: #dc2626; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.4rem;">
+            <div style="font-size: 1.1rem; font-weight: 800; color: #b91c1c; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.4rem;">
               <span>🚨</span>
               <span>CRITERIO DE ALERTA OPORTUNA (REMISIÓN INMEDIATA)</span>
             </div>
@@ -9784,7 +9784,7 @@ function setupBlockABModalListeners(itemId, modalContent, controller) {
           verdictBanner.style.background = 'rgba(16, 185, 129, 0.08)';
           verdictBanner.style.borderColor = 'rgba(16, 185, 129, 0.3)';
           verdictBanner.innerHTML = `
-            <div style="font-size: 1.1rem; font-weight: 800; color: #047857; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.4rem;">
+            <div style="font-size: 1.1rem; font-weight: 800; color: #065f46; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.4rem;">
               <span>✅</span>
               <span>DESARROLLO NEUROEVOLUTIVO DENTRO DE LOS PARÁMETROS ESPERADOS</span>
             </div>
@@ -9802,7 +9802,7 @@ function setupBlockABModalListeners(itemId, modalContent, controller) {
         rows.forEach((r, idx) => {
           if (idx === rangeIdx) {
             r.style.background = 'rgba(16, 185, 129, 0.15)';
-            r.style.outline = '2px solid #059669';
+            r.style.outline = '2px solid #065f46';
             r.style.fontWeight = '700';
           } else {
             r.style.background = idx % 2 === 0 ? 'rgba(0,0,0,0.02)' : 'transparent';
@@ -9849,7 +9849,7 @@ function setupBlockABModalListeners(itemId, modalContent, controller) {
         <div style="background: rgba(255, 255, 255, 0.9); border: 1.5px solid rgba(59, 130, 246, 0.25); border-radius: 14px; padding: 1.25rem; box-shadow: 0 4px 14px rgba(0,0,0,0.03);">
           <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(0,0,0,0.06); padding-bottom: 0.75rem; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
             <div>
-              <span style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #2563eb; letter-spacing: 0.05em;">GRUPO ETARIO SELECCIONADO:</span>
+              <span style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; color: #1d4ed8; letter-spacing: 0.05em;">GRUPO ETARIO SELECCIONADO:</span>
               <h4 style="margin: 0.15rem 0; font-size: 1.2rem; font-weight: 800; color: var(--text-primary);">${data.range}</h4>
               <p style="margin: 0; font-size: 0.82rem; color: var(--text-secondary); font-style: italic;">${data.subtitle}</p>
             </div>
@@ -9863,7 +9863,7 @@ function setupBlockABModalListeners(itemId, modalContent, controller) {
                 <span class="dim-icon">🏃‍♂️</span>
                 <div>
                   <span class="dim-name">Área A: Motricidad Gruesa</span>
-                  <div style="font-size: 0.72rem; color: #2563eb; font-weight: 700;">Tono, Postura y Locomoción</div>
+                  <div style="font-size: 0.72rem; color: #1d4ed8; font-weight: 700;">Tono, Postura y Locomoción</div>
                 </div>
               </div>
               <p class="orientation-p" style="font-weight: 700; color: var(--text-primary); margin-bottom: 0.35rem;">${data.areas.gruesa.item}</p>
@@ -9878,12 +9878,12 @@ function setupBlockABModalListeners(itemId, modalContent, controller) {
             </div>
 
             <!-- ÁREA B: MOTRICIDAD FINO-ADAPTATIVA -->
-            <div class="orientation-dim-item" style="border-top: 3px solid #d97706;">
+            <div class="orientation-dim-item" style="border-top: 3px solid #92400e;">
               <div class="dim-item-header">
                 <span class="dim-icon">✍️</span>
                 <div>
                   <span class="dim-name">Área B: Fino-Adaptativa</span>
-                  <div style="font-size: 0.72rem; color: #d97706; font-weight: 700;">Coordinación Óculo-Manual & Prensión</div>
+                  <div style="font-size: 0.72rem; color: #92400e; font-weight: 700;">Coordinación Óculo-Manual & Prensión</div>
                 </div>
               </div>
               <p class="orientation-p" style="font-weight: 700; color: var(--text-primary); margin-bottom: 0.35rem;">${data.areas.fina.item}</p>
@@ -9892,18 +9892,18 @@ function setupBlockABModalListeners(itemId, modalContent, controller) {
                 <div style="font-size: 0.82rem; color: var(--text-primary); margin-bottom: 0.35rem;">${data.areas.fina.material}</div>
                 <div style="font-size: 0.75rem; font-weight: 700; color: var(--text-secondary);">Procedimiento de Aplicación:</div>
                 <div style="font-size: 0.82rem; color: var(--text-primary); margin-top: 0.2rem;">${data.areas.fina.procedimiento}</div>
-                <div style="font-size: 0.75rem; font-weight: 700; color: #b45309; margin-top: 0.4rem;">Criterio de Aprobación (1 punto):</div>
+                <div style="font-size: 0.75rem; font-weight: 700; color: #92400e; margin-top: 0.4rem;">Criterio de Aprobación (1 punto):</div>
                 <div style="font-size: 0.82rem; color: var(--text-primary);">${data.areas.fina.criterio}</div>
               </div>
             </div>
 
             <!-- ÁREA C: AUDICIÓN Y LENGUAJE -->
-            <div class="orientation-dim-item" style="border-top: 3px solid #059669;">
+            <div class="orientation-dim-item" style="border-top: 3px solid #065f46;">
               <div class="dim-item-header">
                 <span class="dim-icon">🗣️</span>
                 <div>
                   <span class="dim-name">Área C: Audición y Lenguaje</span>
-                  <div style="font-size: 0.72rem; color: #059669; font-weight: 700;">Comprensión, Léxico y Expresión</div>
+                  <div style="font-size: 0.72rem; color: #065f46; font-weight: 700;">Comprensión, Léxico y Expresión</div>
                 </div>
               </div>
               <p class="orientation-p" style="font-weight: 700; color: var(--text-primary); margin-bottom: 0.35rem;">${data.areas.lenguaje.item}</p>
@@ -9912,7 +9912,7 @@ function setupBlockABModalListeners(itemId, modalContent, controller) {
                 <div style="font-size: 0.82rem; color: var(--text-primary); margin-bottom: 0.35rem;">${data.areas.lenguaje.material}</div>
                 <div style="font-size: 0.75rem; font-weight: 700; color: var(--text-secondary);">Procedimiento de Aplicación:</div>
                 <div style="font-size: 0.82rem; color: var(--text-primary); margin-top: 0.2rem;">${data.areas.lenguaje.procedimiento}</div>
-                <div style="font-size: 0.75rem; font-weight: 700; color: #047857; margin-top: 0.4rem;">Criterio de Aprobación (1 punto):</div>
+                <div style="font-size: 0.75rem; font-weight: 700; color: #065f46; margin-top: 0.4rem;">Criterio de Aprobación (1 punto):</div>
                 <div style="font-size: 0.82rem; color: var(--text-primary);">${data.areas.lenguaje.criterio}</div>
               </div>
             </div>
@@ -9947,9 +9947,9 @@ function setupBlockABModalListeners(itemId, modalContent, controller) {
           const idx = parseInt(b.getAttribute('data-range-idx'), 10);
           if (idx === rangeIdx) {
             b.classList.add('active');
-            b.style.background = '#059669';
+            b.style.background = '#065f46';
             b.style.color = '#ffffff';
-            b.style.borderColor = '#059669';
+            b.style.borderColor = '#065f46';
           } else {
             b.classList.remove('active');
             b.style.background = 'rgba(0,0,0,0.03)';
