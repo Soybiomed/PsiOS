@@ -1228,6 +1228,318 @@ export const ADDITIONAL_CLINICAL_CATALOG = [
       "Trastornos de la personalidad y del sueño",
       "Medicina psiquiátrica de urgencia: suicidio y urgencias en adultos"
     ]
+  },
+  // =========================================================================
+  // SEMIOLOGÍA: LENGUAJE Y HABLA
+  // =========================================================================
+  {
+    id: 'sem-lenguaje-habla', title: 'Semiología del lenguaje y el habla',
+    category: 'psicopatologia', categoryLabel: 'Definición Semiológica',
+    isClinicalEntity: true, code: 'SEM-LENG-01', icon: '🗣️',
+    author: 'Semiología Psiquiátrica — Capponi, Belloch & APIR',
+    badge: 'Elemento del Vivenciar — Lenguaje y Comunicación',
+    areas: ['ELEMENTOS DEL VIVENCIAR', 'PSICOPATOLOGÍA', 'SEMIOLOGÍA', 'EXAMEN MENTAL', 'NEUROPSICOLOGÍA'],
+    academicAffiliation: 'Ricardo Capponi · Manual Belloch (Vol. 1) · APIR',
+    summary: 'Definición: Alteraciones en la producción, comprensión y uso del lenguaje oral y escrito. Incluye afasias (expresiva, receptiva, global, anómica), disartria (alteración motora del habla), mutismo (ausencia de habla), ecolalia (repetición), neologismos (palabras inventadas), parafasias (sustituciones), verbigeración (repetición estereotipada), palilalia (repetición de la propia palabra) y logorrea (fluidez excesiva). Distinguir entre trastorno del lenguaje (lingüístico) y trastorno del habla (motor/articulatorio).',
+    topics: ['Afasia expresiva (Broca) y receptiva (Wernicke)', 'Disartria y disfonía', 'Mutismo acinético y selectivo', 'Ecolalia y palilalia', 'Neologismos y parafasias', 'Logorrea y verbigeración', 'Evaluación del lenguaje (Token Test, Boston Naming)'],
+    categories: ['Psicopatología', 'Neuropsicología', 'Semiología']
+  },
+  {
+    id: 'eval-sem-lenguaje', title: 'Evaluación semiológica del lenguaje y el habla',
+    category: 'evaluacion', categoryLabel: 'Protocolo de Evaluación',
+    isClinicalEntity: true, isEvaluationProtocol: true, code: 'EVAL-LENG-01', icon: '🗣️',
+    author: 'Semiología Psiquiátrica — Capponi, Belloch & APIR',
+    badge: 'Protocolo de Evaluación — Lenguaje',
+    areas: ['EVALUACIÓN CLÍNICA', 'NEUROPSICOLOGÍA', 'SEMIOLOGÍA', 'EXAMEN MENTAL'],
+    academicAffiliation: 'Ricardo Capponi · Manual Belloch (Vol. 1) · APIR',
+    summary: 'Protocolo: Evaluar fluencia, comprensión, repetición, denominación, lectura y escritura. Observar articulación, prosodia, volumen y velocidad. Registrar parafasias, neologismos, perseveraciones. Aplicar pruebas estandarizadas (Boston Naming Test, Token Test, fluencia verbal). Diferenciar afasia de disartria, mutismo y trastorno formal del pensamiento.',
+    topics: ['Fluencia y comprensión', 'Repetición y denominación', 'Lectura y escritura', 'Articulación y prosodia', 'Pruebas estandarizadas (BNT, Token Test, fluencia)'],
+    categories: ['Evaluación Clínica', 'Neuropsicología', 'Semiología']
+  },
+  // =========================================================================
+  // SEMIOLOGÍA: PSICOMOTRICIDAD
+  // =========================================================================
+  {
+    id: 'sem-psicomotricidad', title: 'Semiología de la psicomotricidad',
+    category: 'psicopatologia', categoryLabel: 'Definición Semiológica',
+    isClinicalEntity: true, code: 'SEM-PSICOM-01', icon: '💃',
+    author: 'Semiología Psiquiátrica — Capponi, Belloch & APIR',
+    badge: 'Elemento del Vivenciar — Psicomotricidad',
+    areas: ['ELEMENTOS DEL VIVENCIAR', 'PSICOPATOLOGÍA', 'SEMIOLOGÍA', 'EXAMEN MENTAL', 'NEUROLOGÍA'],
+    academicAffiliation: 'Ricardo Capponi · Manual Belloch (Vol. 1) · APIR',
+    summary: 'Definición: Alteraciones en la motricidad, el tono, la postura y la expresión gestual. Incluye acatisia (inquietud motora), catatonía (estupor, flexibilidad cérea, negativismo), estereotipias (movimientos repetitivos), manierismos (gestos extraños), tics, temblor, distonía, parkinsonismo, discinesia tardía, agitación psicomotriz, inhibición motora (estupor) y automatismos.',
+    topics: ['Acatisia y agitación psicomotriz', 'Catatonía: estupor, flexibilidad cérea, negativismo', 'Estereotipias y manierismos', 'Tics y temblor', 'Discinesia tardía y parkinsonismo farmacológico', 'Inhibición motora y estupor'],
+    categories: ['Psicopatología', 'Neurología', 'Semiología']
+  },
+  {
+    id: 'eval-sem-psicomotricidad', title: 'Evaluación semiológica de la psicomotricidad',
+    category: 'evaluacion', categoryLabel: 'Protocolo de Evaluación',
+    isClinicalEntity: true, isEvaluationProtocol: true, code: 'EVAL-PSICOM-01', icon: '💃',
+    author: 'Semiología Psiquiátrica — Capponi, Belloch & APIR',
+    badge: 'Protocolo de Evaluación — Psicomotricidad',
+    areas: ['EVALUACIÓN CLÍNICA', 'NEUROLOGÍA', 'SEMIOLOGÍA', 'EXAMEN MENTAL'],
+    academicAffiliation: 'Ricardo Capponi · Manual Belloch (Vol. 1) · APIR',
+    summary: 'Protocolo: Observar marcha, postura, gestualidad, expresión facial y movimientos involuntarios. Evaluar tono muscular, reflejos y coordinación. Registrar acatisia, catatonía (Bush-Francis), discinesia (AIMS), parkinsonismo (UPDRS). Diferenciar efectos farmacológicos de síntomas psiquiátricos.',
+    topics: ['Observación de marcha y postura', 'Expresión facial y gestualidad', 'Movimientos involuntarios (AIMS, BARS)', 'Catatonía (Bush-Francis)', 'Parkinsonismo (UPDRS)'],
+    categories: ['Evaluación Clínica', 'Neurología', 'Semiología']
+  },
+  // =========================================================================
+  // SEMIOLOGÍA: INSIGHT / ANOSOGNOSIA
+  // =========================================================================
+  {
+    id: 'sem-insight', title: 'Semiología del insight y la anosognosia',
+    category: 'psicopatologia', categoryLabel: 'Definición Semiológica',
+    isClinicalEntity: true, code: 'SEM-INSIGHT-01', icon: '🔍',
+    author: 'Semiología Psiquiátrica — Capponi, Belloch & APIR',
+    badge: 'Elemento del Vivenciar — Conciencia de enfermedad',
+    areas: ['ELEMENTOS DEL VIVENCIAR', 'PSICOPATOLOGÍA', 'SEMIOLOGÍA', 'EXAMEN MENTAL', 'PSIQUIATRÍA'],
+    academicAffiliation: 'Ricardo Capponi · Manual Belloch (Vol. 1) · APIR',
+    summary: 'Definición: El insight (conciencia de enfermedad) es el reconocimiento por parte del paciente de que tiene un trastorno mental. La anosognosia es la falta de conciencia de la enfermedad. Se evalúa en grados: completo (reconoce enfermedad y necesidad de tratamiento), parcial (reconoce síntomas pero los atribuye a causas externas), ausente (niega la enfermedad). Fundamental en esquizofrenia, trastorno bipolar, demencias y adicciones.',
+    topics: ['Insight completo, parcial y ausente', 'Anosognosia en esquizofrenia y demencias', 'Atribución de síntomas', 'Impacto en adherencia al tratamiento', 'Escala de insight (SUMD)'],
+    categories: ['Psicopatología', 'Psiquiatría', 'Semiología']
+  },
+  {
+    id: 'eval-sem-insight', title: 'Evaluación del insight y la anosognosia',
+    category: 'evaluacion', categoryLabel: 'Protocolo de Evaluación',
+    isClinicalEntity: true, isEvaluationProtocol: true, code: 'EVAL-INSIGHT-01', icon: '🔍',
+    author: 'Semiología Psiquiátrica — Capponi, Belloch & APIR',
+    badge: 'Protocolo de Evaluación — Insight',
+    areas: ['EVALUACIÓN CLÍNICA', 'PSIQUIATRÍA', 'SEMIOLOGÍA', 'EXAMEN MENTAL'],
+    academicAffiliation: 'Ricardo Capponi · Manual Belloch (Vol. 1) · APIR',
+    summary: 'Protocolo: Preguntar al paciente si cree que tiene un problema de salud mental, qué causa atribuye, si acepta tratamiento. Usar la Escala de Conciencia de Trastorno Mental (SUMD) o la escala de insight de David. Registrar grado de insight (0–3) y anosognosia. Correlacionar con adherencia y pronóstico.',
+    topics: ['Entrevista sobre conciencia de enfermedad', 'Escala SUMD', 'Escala de insight de David', 'Adherencia y pronóstico'],
+    categories: ['Evaluación Clínica', 'Psiquiatría', 'Semiología']
+  },
+  // =========================================================================
+  // SEMIOLOGÍA: JUICIO Y RAZONAMIENTO
+  // =========================================================================
+  {
+    id: 'sem-juicio', title: 'Semiología del juicio y el razonamiento',
+    category: 'psicopatologia', categoryLabel: 'Definición Semiológica',
+    isClinicalEntity: true, code: 'SEM-JUICIO-01', icon: '⚖️',
+    author: 'Semiología Psiquiátrica — Capponi, Belloch & APIR',
+    badge: 'Elemento del Vivenciar — Juicio y Razonamiento',
+    areas: ['ELEMENTOS DEL VIVENCIAR', 'PSICOPATOLOGÍA', 'SEMIOLOGÍA', 'EXAMEN MENTAL', 'NEUROPSICOLOGÍA'],
+    academicAffiliation: 'Ricardo Capponi · Manual Belloch (Vol. 1) · APIR',
+    summary: 'Definición: El juicio es la capacidad de evaluar situaciones y tomar decisiones adecuadas. El razonamiento es el proceso de inferencia lógica. Alteraciones: juicio deteriorado (incapacidad de evaluar consecuencias), razonamiento concreto (incapacidad de abstracción), razonamiento delirante (inferencias ilógicas a partir de premisas falsas), juicio social deteriorado. Fundamental en la evaluación de capacidad civil y riesgo.',
+    topics: ['Juicio personal y social', 'Razonamiento abstracto vs. concreto', 'Razonamiento delirante', 'Proverbios y similitudes', 'Capacidad civil y toma de decisiones'],
+    categories: ['Psicopatología', 'Neuropsicología', 'Semiología']
+  },
+  {
+    id: 'eval-sem-juicio', title: 'Evaluación del juicio y el razonamiento',
+    category: 'evaluacion', categoryLabel: 'Protocolo de Evaluación',
+    isClinicalEntity: true, isEvaluationProtocol: true, code: 'EVAL-JUICIO-01', icon: '⚖️',
+    author: 'Semiología Psiquiátrica — Capponi, Belloch & APIR',
+    badge: 'Protocolo de Evaluación — Juicio y Razonamiento',
+    areas: ['EVALUACIÓN CLÍNICA', 'NEUROPSICOLOGÍA', 'SEMIOLOGÍA', 'EXAMEN MENTAL'],
+    academicAffiliation: 'Ricardo Capponi · Manual Belloch (Vol. 1) · APIR',
+    summary: 'Protocolo: Evaluar juicio con preguntas hipotéticas ("¿Qué haría si encontrara un sobre con dinero?"). Evaluar abstracción con proverbios y similitudes (WAIS). Registrar razonamiento concreto o delirante. Valorar capacidad de toma de decisiones y riesgo. Correlacionar con deterioro cognitivo y psicosis.',
+    topics: ['Preguntas hipotéticas de juicio', 'Proverbios y similitudes (WAIS)', 'Razonamiento concreto/delirante', 'Capacidad de toma de decisiones'],
+    categories: ['Evaluación Clínica', 'Neuropsicología', 'Semiología']
+  },
+  // =========================================================================
+  // SEMIOLOGÍA: CONDUCTA Y SOCIALIZACIÓN
+  // =========================================================================
+  {
+    id: 'sem-conducta', title: 'Semiología de la conducta y la socialización',
+    category: 'psicopatologia', categoryLabel: 'Definición Semiológica',
+    isClinicalEntity: true, code: 'SEM-COND-01', icon: '👥',
+    author: 'Semiología Psiquiátrica — Capponi, Belloch & APIR',
+    badge: 'Elemento del Vivenciar — Conducta y Socialización',
+    areas: ['ELEMENTOS DEL VIVENCIAR', 'PSICOPATOLOGÍA', 'SEMIOLOGÍA', 'EXAMEN MENTAL', 'PSICOLOGÍA SOCIAL'],
+    academicAffiliation: 'Ricardo Capponi · Manual Belloch (Vol. 1) · APIR',
+    summary: 'Definición: Alteraciones en la conducta social, la interacción interpersonal y la adaptación al entorno. Incluye aislamiento social, retraimiento, desinhibición, conducta inapropiada, agresividad, impulsividad, dependencia, manipulación, conducta regresiva y conducta ritualista. Fundamental en trastornos de personalidad, psicosis, demencias y TEA.',
+    topics: ['Aislamiento y retraimiento social', 'Desinhibición y conducta inapropiada', 'Agresividad e impulsividad', 'Dependencia y manipulación', 'Conducta regresiva y ritualista'],
+    categories: ['Psicopatología', 'Psicología Social', 'Semiología']
+  },
+  {
+    id: 'eval-sem-conducta', title: 'Evaluación de la conducta y la socialización',
+    category: 'evaluacion', categoryLabel: 'Protocolo de Evaluación',
+    isClinicalEntity: true, isEvaluationProtocol: true, code: 'EVAL-COND-01', icon: '👥',
+    author: 'Semiología Psiquiátrica — Capponi, Belloch & APIR',
+    badge: 'Protocolo de Evaluación — Conducta',
+    areas: ['EVALUACIÓN CLÍNICA', 'PSICOLOGÍA SOCIAL', 'SEMIOLOGÍA', 'EXAMEN MENTAL'],
+    academicAffiliation: 'Ricardo Capponi · Manual Belloch (Vol. 1) · APIR',
+    summary: 'Protocolo: Observar interacción con el examinador, familiares y entorno. Registrar conducta social, adaptación, impulsividad, agresividad. Usar escalas de conducta (NPI, CMAI en demencias). Evaluar riesgo heteroagresivo y autoagresivo. Correlacionar con diagnóstico y plan de tratamiento.',
+    topics: ['Observación de interacción social', 'Escalas de conducta (NPI, CMAI)', 'Riesgo heteroagresivo', 'Adaptación al entorno'],
+    categories: ['Evaluación Clínica', 'Psicología Social', 'Semiología']
+  },
+  // =========================================================================
+  // NEURODESARROLLO: TEORÍAS DEL DESARROLLO
+  // =========================================================================
+  {
+    id: 'dev-piaget', title: 'Teoría del desarrollo cognitivo de Piaget',
+    category: 'psicopatologia', categoryLabel: 'Concepto de Desarrollo',
+    isClinicalEntity: true, code: 'DEV-PIAGET-01', icon: '👶',
+    author: 'Jean Piaget (1936, 1952)', year: 1952,
+    badge: 'Desarrollo — Cognición',
+    areas: ['NEURODESARROLLO', 'PSICOLOGÍA DEL DESARROLLO', 'COGNICIÓN', 'PEDAGOGÍA'],
+    academicAffiliation: 'Santrock, Psicología del Desarrollo en la Infancia · Piaget',
+    summary: 'Definición: Teoría constructivista del desarrollo cognitivo con 4 estadios: sensoriomotor (0–2 años), preoperacional (2–7), operaciones concretas (7–11) y operaciones formales (11+). Conceptos clave: esquemas, asimilación, acomodación, equilibración, objeto permanente, egocentrismo, conservación, reversibilidad.',
+    topics: ['Estadio sensoriomotor y objeto permanente', 'Estadio preoperacional y egocentrismo', 'Operaciones concretas y conservación', 'Operaciones formales y pensamiento hipotético-deductivo', 'Asimilación, acomodación y equilibración'],
+    categories: ['Neurodesarrollo', 'Psicología del Desarrollo', 'Cognición']
+  },
+  {
+    id: 'dev-vygotsky', title: 'Teoría sociocultural de Vygotsky',
+    category: 'psicopatologia', categoryLabel: 'Concepto de Desarrollo',
+    isClinicalEntity: true, code: 'DEV-VYGOTSKY-01', icon: '👶',
+    author: 'Lev Vygotsky (1934, 1978)', year: 1978,
+    badge: 'Desarrollo — Sociocultural',
+    areas: ['NEURODESARROLLO', 'PSICOLOGÍA DEL DESARROLLO', 'COGNICIÓN', 'EDUCACIÓN'],
+    academicAffiliation: 'Santrock, Psicología del Desarrollo en la Infancia · Vygotsky',
+    summary: 'Definición: El desarrollo cognitivo se construye a través de la interacción social y cultural. Conceptos clave: zona de desarrollo próximo (ZDP), andamiaje (scaffolding), mediación, lenguaje privado, funciones psicológicas superiores. El aprendizaje precede al desarrollo.',
+    topics: ['Zona de desarrollo próximo (ZDP)', 'Andamiaje (scaffolding)', 'Mediación y lenguaje', 'Funciones psicológicas superiores', 'Aprendizaje vs. desarrollo'],
+    categories: ['Neurodesarrollo', 'Psicología del Desarrollo', 'Cognición']
+  },
+  {
+    id: 'dev-erikson', title: 'Teoría psicosocial de Erikson',
+    category: 'psicopatologia', categoryLabel: 'Concepto de Desarrollo',
+    isClinicalEntity: true, code: 'DEV-ERIKSON-01', icon: '👶',
+    author: 'Erik Erikson (1950, 1968)', year: 1968,
+    badge: 'Desarrollo — Psicosocial',
+    areas: ['NEURODESARROLLO', 'PSICOLOGÍA DEL DESARROLLO', 'PERSONALIDAD', 'PSICOTERAPIA'],
+    academicAffiliation: 'Santrock, Psicología del Desarrollo en la Infancia · Erikson',
+    summary: 'Definición: Desarrollo psicosocial en 8 estadios a lo largo de la vida, cada uno con una crisis: confianza vs. desconfianza (0–1), autonomía vs. vergüenza (1–3), iniciativa vs. culpa (3–6), laboriosidad vs. inferioridad (6–12), identidad vs. confusión (12–18), intimidad vs. aislamiento (18–40), generatividad vs. estancamiento (40–65), integridad vs. desesperación (65+).',
+    topics: ['8 estadios psicosociales', 'Crisis de identidad', 'Intimidad y generatividad', 'Integridad vs. desesperación', 'Aplicación clínica en terapia'],
+    categories: ['Neurodesarrollo', 'Psicología del Desarrollo', 'Personalidad']
+  },
+  {
+    id: 'dev-apego', title: 'Teoría del apego (Bowlby y Ainsworth)',
+    category: 'psicopatologia', categoryLabel: 'Concepto de Desarrollo',
+    isClinicalEntity: true, code: 'DEV-APEGO-01', icon: '👶',
+    author: 'John Bowlby (1969) y Mary Ainsworth (1978)', year: 1978,
+    badge: 'Desarrollo — Apego',
+    areas: ['NEURODESARROLLO', 'PSICOLOGÍA DEL DESARROLLO', 'VÍNCULO', 'PSICOTERAPIA'],
+    academicAffiliation: 'Santrock, Psicología del Desarrollo en la Infancia · Bowlby & Ainsworth',
+    summary: 'Definición: El apego es el vínculo emocional entre el bebé y el cuidador. Ainsworth identificó 4 estilos: seguro, evitativo, ambivalente/resistente y desorganizado. Los modelos internos de trabajo (internal working models) influyen en las relaciones adultas. La "Situación del Extraño" es el método de evaluación clásico.',
+    topics: ['Estilos de apego (seguro, evitativo, ambivalente, desorganizado)', 'Modelos internos de trabajo', 'Situación del Extraño', 'Apego en la adultez', 'Aplicación clínica'],
+    categories: ['Neurodesarrollo', 'Psicología del Desarrollo', 'Vínculo']
+  },
+  // =========================================================================
+  // PROTOCOLOS DE INTERVENCIÓN (nueva categoría)
+  // =========================================================================
+  {
+    id: 'int-psicofarmacologia', title: 'Psicofarmacología: clases y mecanismos',
+    category: 'intervencion', categoryLabel: 'Protocolo de Intervención',
+    isClinicalEntity: true, code: 'INT-PSICOFARM-01', icon: '💊',
+    author: 'Kaplan & Sadock, Sinopsis de Psiquiatría',
+    badge: 'Intervención — Psicofarmacología',
+    areas: ['INTERVENCIÓN', 'PSICOFARMACOLOGÍA', 'PSIQUIATRÍA', 'NEUROCIENCIA'],
+    academicAffiliation: 'Kaplan & Sadock, Sinopsis de Psiquiatría · Psicofarmacología',
+    summary: 'Definición: Clases de psicofármacos: antidepresivos (ISRS, IRSN, tricíclicos, IMAO), antipsicóticos (típicos y atípicos), ansiolíticos (benzodiacepinas, buspirona), estabilizadores del ánimo (litio, valproato, lamotrigina), estimulantes (metilfenidato, anfetaminas) y otros (ketamina, esketamina). Mecanismos de acción, indicaciones, efectos secundarios y monitorización.',
+    topics: ['Antidepresivos (ISRS, IRSN, tricíclicos, IMAO)', 'Antipsicóticos (típicos y atípicos)', 'Ansiolíticos (benzodiacepinas, buspirona)', 'Estabilizadores del ánimo (litio, valproato)', 'Estimulantes y otros (ketamina)', 'Efectos secundarios y monitorización'],
+    categories: ['Intervención', 'Psicofarmacología', 'Psiquiatría']
+  },
+  {
+    id: 'int-tcc', title: 'Terapia Cognitivo-Conductual (TCC): técnicas',
+    category: 'intervencion', categoryLabel: 'Protocolo de Intervención',
+    isClinicalEntity: true, code: 'INT-TCC-01', icon: '🧠',
+    author: 'Beck (1976) y Ellis (1962)',
+    badge: 'Intervención — TCC',
+    areas: ['INTERVENCIÓN', 'PSICOTERAPIA', 'TCC', 'PSICOLOGÍA CLÍNICA'],
+    academicAffiliation: 'Oblitas, Psicoterapias Contemporáneas · TCC',
+    summary: 'Definición: Técnicas de TCC: reestructuración cognitiva, activación conductual, exposición (gradual e intensiva), prevención de respuesta, entrenamiento en solución de problemas, relajación, programación de actividades, registro de pensamientos automáticos, experimentos conductuales. Aplicaciones: depresión, ansiedad, TOC, TEPT, insomnio.',
+    topics: ['Reestructuración cognitiva', 'Activación conductual', 'Exposición y prevención de respuesta', 'Solución de problemas', 'Registro de pensamientos automáticos', 'Experimentos conductuales'],
+    categories: ['Intervención', 'Psicoterapia', 'TCC']
+  },
+  {
+    id: 'int-tercera-generacion', title: 'Terapias de tercera generación (ACT, DBT, MBCT)',
+    category: 'intervencion', categoryLabel: 'Protocolo de Intervención',
+    isClinicalEntity: true, code: 'INT-3G-01', icon: '🧘',
+    author: 'Hayes (ACT), Linehan (DBT), Segal (MBCT)',
+    badge: 'Intervención — Tercera Generación',
+    areas: ['INTERVENCIÓN', 'PSICOTERAPIA', 'MINDFULNESS', 'PSICOLOGÍA CLÍNICA'],
+    academicAffiliation: 'Oblitas, Psicoterapias Contemporáneas · Terapias de Tercera Generación',
+    summary: 'Definición: Terapias basadas en aceptación, mindfulness y valores. ACT (Terapia de Aceptación y Compromiso): defusión cognitiva, aceptación, valores, acción comprometida. DBT (Terapia Dialéctico-Conductual): mindfulness, tolerancia al malestar, regulación emocional, efectividad interpersonal. MBCT (Terapia Cognitiva Basada en Mindfulness): prevención de recaídas en depresión.',
+    topics: ['ACT: defusión, aceptación, valores, acción comprometida', 'DBT: mindfulness, tolerancia al malestar, regulación emocional', 'MBCT: prevención de recaídas', 'MBSR: reducción del estrés', 'Mindfulness y aceptación'],
+    categories: ['Intervención', 'Psicoterapia', 'Mindfulness']
+  },
+  {
+    id: 'int-emdr', title: 'EMDR · Desensibilización y Reprocesamiento por Movimientos Oculares',
+    category: 'intervencion', categoryLabel: 'Protocolo de Intervención',
+    isClinicalEntity: true, code: 'INT-EMDR-01', icon: '👁️',
+    author: 'Francine Shapiro (1989)',
+    badge: 'Intervención — EMDR',
+    areas: ['INTERVENCIÓN', 'PSICOTERAPIA', 'TRAUMA', 'TEPT'],
+    academicAffiliation: 'Oblitas, Psicoterapias Contemporáneas · EMDR',
+    summary: 'Definición: Protocolo de 8 fases para el tratamiento del trauma: historia, preparación, evaluación, desensibilización, instalación, body scan, cierre y reevaluación. Utiliza estimulación bilateral (movimientos oculares, tapping, tonos). Eficaz para TEPT, trauma complejo y recuerdos disfuncionales.',
+    topics: ['8 fases del protocolo EMDR', 'Estimulación bilateral', 'Procesamiento adaptativo de la información', 'Indicaciones y contraindicaciones', 'EMDR en trauma complejo'],
+    categories: ['Intervención', 'Psicoterapia', 'Trauma']
+  },
+  {
+    id: 'int-rehab-cognitiva', title: 'Rehabilitación y estimulación cognitiva',
+    category: 'intervencion', categoryLabel: 'Protocolo de Intervención',
+    isClinicalEntity: true, code: 'INT-REHABCOG-01', icon: '🧩',
+    author: 'Kolb & Whishaw, Neuropsicología Humana',
+    badge: 'Intervención — Rehabilitación Cognitiva',
+    areas: ['INTERVENCIÓN', 'NEUROPSICOLOGÍA', 'REHABILITACIÓN', 'DEMENCIAS'],
+    academicAffiliation: 'Kolb & Whishaw, Neuropsicología Humana · Rehabilitación Cognitiva',
+    summary: 'Definición: Intervenciones para mejorar o compensar funciones cognitivas afectadas (memoria, atención, funciones ejecutivas, lenguaje). Incluye restitución (entrenamiento), compensación (estrategias), sustitución (dispositivos) y optimización. Aplicaciones: TCE, ictus, demencias, esquizofrenia.',
+    topics: ['Restitución, compensación y sustitución', 'Entrenamiento de memoria y atención', 'Estrategias compensatorias', 'Estimulación cognitiva en demencias', 'Uso de tecnología y dispositivos'],
+    categories: ['Intervención', 'Neuropsicología', 'Rehabilitación']
+  },
+  {
+    id: 'int-crisis', title: 'Intervención en crisis y primeros auxilios psicológicos',
+    category: 'intervencion', categoryLabel: 'Protocolo de Intervención',
+    isClinicalEntity: true, code: 'INT-CRISIS-01', icon: '🚨',
+    author: 'OMS, OPS y APA',
+    badge: 'Intervención — Crisis',
+    areas: ['INTERVENCIÓN', 'CRISIS', 'URGENCIAS', 'SALUD MENTAL'],
+    academicAffiliation: 'Kaplan & Sadock, Sinopsis de Psiquiatría · Intervención en Crisis',
+    summary: 'Definición: Intervención breve y focalizada ante una crisis (acontecimiento estresante que supera los recursos de afrontamiento). Incluye: evaluación del riesgo (suicidio, heteroagresión), estabilización, contención, movilización de recursos, plan de seguridad y derivación. Primeros auxilios psicológicos (PAP): contacto, seguridad, calma, autoeficacia, conexión, esperanza.',
+    topics: ['Evaluación de riesgo suicida y heteroagresivo', 'Estabilización y contención', 'Plan de seguridad', 'Primeros auxilios psicológicos (PAP)', 'Derivación y seguimiento'],
+    categories: ['Intervención', 'Crisis', 'Urgencias']
+  },
+  {
+    id: 'int-psicoeducacion', title: 'Psicoeducación en salud mental',
+    category: 'intervencion', categoryLabel: 'Protocolo de Intervención',
+    isClinicalEntity: true, code: 'INT-PSICOED-01', icon: '📚',
+    author: 'Kaplan & Sadock, Sinopsis de Psiquiatría',
+    badge: 'Intervención — Psicoeducación',
+    areas: ['INTERVENCIÓN', 'PSICOEDUCACIÓN', 'SALUD MENTAL', 'FAMILIA'],
+    academicAffiliation: 'Kaplan & Sadock, Sinopsis de Psiquiatría · Psicoeducación',
+    summary: 'Definición: Intervención que proporciona información sobre el trastorno mental, el tratamiento y las estrategias de afrontamiento al paciente y la familia. Mejora la adherencia, reduce recaídas y el estigma. Aplicaciones: esquizofrenia, trastorno bipolar, depresión, TEA, TCA, demencias.',
+    topics: ['Información sobre el trastorno', 'Tratamiento y adherencia', 'Estrategias de afrontamiento', 'Reducción del estigma', 'Implicación de la familia'],
+    categories: ['Intervención', 'Psicoeducación', 'Salud Mental']
+  },
+  // =========================================================================
+  // NEUROCIENCIA COGNITIVA (conceptos de Redolar)
+  // =========================================================================
+  {
+    id: 'neuro-neurotransmisores', title: 'Neurotransmisores y sistemas cerebrales',
+    category: 'psicopatologia', categoryLabel: 'Concepto de Neurociencia',
+    isClinicalEntity: true, code: 'NEURO-NT-01', icon: '🧬',
+    author: 'Diego Redolar, Neurociencia Cognitiva',
+    badge: 'Neurociencia — Neurotransmisores',
+    areas: ['NEUROCIENCIA', 'NEUROPSICOLOGÍA', 'PSICOFARMACOLOGÍA', 'CEREBRO'],
+    academicAffiliation: 'Redolar, Neurociencia Cognitiva · Neurotransmisores',
+    summary: 'Definición: Principales neurotransmisores: dopamina (recompensa, motivación, movimiento), serotonina (ánimo, sueño, apetito), noradrenalina (atención, alerta), GABA (inhibición), glutamato (excitación, memoria), acetilcolina (memoria, atención). Sistemas: mesolímbico, mesocortical, nigroestriado, tuberoinfundibular. Relevancia clínica en psicofarmacología.',
+    topics: ['Dopamina y sistemas dopaminérgicos', 'Serotonina y ánimo', 'Noradrenalina y atención', 'GABA y glutamato', 'Acetilcolina y memoria', 'Relevancia psicofarmacológica'],
+    categories: ['Neurociencia', 'Neuropsicología', 'Psicofarmacología']
+  },
+  {
+    id: 'neuro-plasticidad', title: 'Plasticidad cerebral y neurogénesis',
+    category: 'psicopatologia', categoryLabel: 'Concepto de Neurociencia',
+    isClinicalEntity: true, code: 'NEURO-PLAST-01', icon: '🧬',
+    author: 'Diego Redolar, Neurociencia Cognitiva',
+    badge: 'Neurociencia — Plasticidad',
+    areas: ['NEUROCIENCIA', 'NEUROPSICOLOGÍA', 'REHABILITACIÓN', 'CEREBRO'],
+    academicAffiliation: 'Redolar, Neurociencia Cognitiva · Plasticidad',
+    summary: 'Definición: La plasticidad cerebral es la capacidad del cerebro de modificar su estructura y función en respuesta a la experiencia, el aprendizaje o la lesión. Incluye plasticidad sináptica (LTP, LTD), neurogénesis (hipocampo), reorganización cortical y recuperación funcional. Base de la rehabilitación neuropsicológica.',
+    topics: ['Plasticidad sináptica (LTP/LTD)', 'Neurogénesis hipocampal', 'Reorganización cortical', 'Recuperación funcional tras lesión', 'Implicaciones terapéuticas'],
+    categories: ['Neurociencia', 'Neuropsicología', 'Rehabilitación']
+  },
+  {
+    id: 'neuro-lateralizacion', title: 'Lateralización cerebral y dominancia hemisférica',
+    category: 'psicopatologia', categoryLabel: 'Concepto de Neurociencia',
+    isClinicalEntity: true, code: 'NEURO-LAT-01', icon: '🧬',
+    author: 'Diego Redolar, Neurociencia Cognitiva',
+    badge: 'Neurociencia — Lateralización',
+    areas: ['NEUROCIENCIA', 'NEUROPSICOLOGÍA', 'LENGUAJE', 'CEREBRO'],
+    academicAffiliation: 'Redolar, Neurociencia Cognitiva · Lateralización',
+    summary: 'Definición: La lateralización es la especialización funcional de los hemisferios cerebrales. El hemisferio izquierdo predomina en lenguaje, lógica y análisis; el derecho en procesamiento visuoespacial, emociones y prosodia. La dominancia manual (diestro/zurdo) se relaciona con la lateralización del lenguaje. Evaluación: test de Harris, Edinburgh Handedness Inventory.',
+    topics: ['Especialización hemisférica', 'Dominancia del lenguaje', 'Dominancia manual (Harris, Edinburgh)', 'Lateralidad cruzada', 'Relevancia clínica (dislexia, afasia)'],
+    categories: ['Neurociencia', 'Neuropsicología', 'Lenguaje']
   }
 ];
 
