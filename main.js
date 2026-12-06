@@ -6878,8 +6878,9 @@ class LibraryController {
         <img src="${resolvedCover}" alt="Portada ${item.title}" class="lib-card-cover-thumb" loading="lazy" onerror="this.style.display='none'" />
       ` : '';
 
-      const physicalPdfBtnHtml = (item.id === 'test-harris-lateralidad' && item.pdfUrl) ? `
-        <a href="${item.pdfUrl}" download="TEST DE HARRIS ( OBSERVACION DE LA LATERALIDAD).pdf" class="lib-card-physical-download-btn" title="Descargar test original en formato PDF para impresión" onclick="event.stopPropagation()">
+      const isTestItem = Boolean(item.isTest || item.category === 'tests');
+      const physicalPdfBtnHtml = (isTestItem && item.pdfUrl) ? `
+        <a href="${item.pdfUrl}" download="${item.pdfUrl.split('/').pop()}" class="lib-card-physical-download-btn" title="Descargar test en formato PDF para impresión" onclick="event.stopPropagation()">
           <span class="pdf-pulse-badge"><span class="pdf-red-dot"></span>PDF</span>
           <span>Físico</span>
         </a>
