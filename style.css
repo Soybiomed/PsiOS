@@ -12102,3 +12102,95 @@ th,
 .dark-theme .psios-dt-input,
 .dark-theme .psios-dt-patient-select { background: rgba(30, 41, 59, 0.85); color: #e2e8f0; border-color: rgba(148, 163, 184, 0.25); }
 .dark-theme .psios-dt-option:has(input:checked) { background: rgba(59, 130, 246, 0.25); color: #bfdbfe; }
+
+/* === Search highlighting === */
+.lib-search-highlight {
+  background: rgba(251, 191, 36, 0.35);
+  color: inherit;
+  font-weight: 700;
+  padding: 0 1px;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(251, 191, 36, 0.5);
+}
+
+.dark-theme .lib-search-highlight {
+  background: rgba(251, 191, 36, 0.25);
+  box-shadow: 0 0 0 1px rgba(251, 191, 36, 0.4);
+}
+
+/* Search input focus ring */
+#library-search-input:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+  border-color: rgba(59, 130, 246, 0.6);
+}
+
+/* Search shortcut hint */
+.library-search-shortcut {
+  position: absolute;
+  right: 3rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.7rem;
+  color: var(--text-tertiary);
+  background: rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 4px;
+  padding: 0.1rem 0.35rem;
+  pointer-events: none;
+  font-family: monospace;
+}
+
+.dark-theme .library-search-shortcut {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* === Search history dropdown === */
+.lib-search-history {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 0.35rem;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  padding: 0.4rem;
+  z-index: 100;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.dark-theme .lib-search-history {
+  background: rgba(30, 41, 59, 0.95);
+  border-color: rgba(148, 163, 184, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.lib-search-history-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.lib-search-history-item:hover {
+  background: rgba(59, 130, 246, 0.1);
+}
+
+.lib-search-history-item::before {
+  content: '??';
+  margin-right: 0.5rem;
+  opacity: 0.6;
+}

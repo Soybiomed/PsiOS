@@ -6361,6 +6361,23 @@ function getHarrisTestDocHtml() {
   `;
 }
 
+// Levenshtein distance for fuzzy search
+function levenshtein(a, b) {
+  if (a === b) return 0;
+  if (!a.length) return b.length;
+  if (!b.length) return a.length;
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    let cur = [i];
+    for (let j = 1; j <= b.length; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost);
+    }
+    prev = cur;
+  }
+  return prev[b.length];
+}
+
 class LibraryController {
   constructor() {
     this.catalog = LIBRARY_CATALOG;
@@ -6441,7 +6458,10 @@ class LibraryController {
     const normalizeStr = s => (s || '').toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
     LIBRARY_CATALOG.forEach(item => {
       if (!item._searchHaystack) {
-        item._searchHaystack = normalizeStr(`${item.title} ${item.code} ${item.author} ${item.summary} ${item.categoryLabel} ${item.academicAffiliation || ''} ${item.badge || ''} ${(item.areas || []).join(' ')} ${(item.topics || []).join(' ')} ${(item.categories || []).join(' ')}`);
+        const detailsText = item.details ? Object.values(item.details).map(v => typeof v === 'string' ? v : (Array.isArray(v) ? v.join(' ') : '')).join(' ') : '';
+        const refsText = (item.references || []).join(' ');
+        const chaptersText = (item.chapters || []).map(c => c.title || '').join(' ');
+        item._searchHaystack = normalizeStr(`${item.title} ${item.code} ${item.author} ${item.summary} ${item.categoryLabel} ${item.academicAffiliation || ''} ${item.badge || ''} ${(item.areas || []).join(' ')} ${(item.topics || []).join(' ')} ${(item.categories || []).join(' ')} ${detailsText} ${refsText} ${chaptersText}`);
       }
     });
 
@@ -6465,10 +6485,17 @@ class LibraryController {
         if (this.searchClear) {
           this.searchClear.style.display = this.currentSearch ? 'block' : 'none';
         }
-        if (searchRaf) cancelAnimationFrame(searchRaf);
-        searchRaf = requestAnimationFrame(() => {
-          this.render();
-        });
+        this.hideSearchHistory();
+        this.render();
+      });
+      this.searchInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          this.saveSearchHistory(this.searchInput.value);
+          this.hideSearchHistory();
+        }
+      });
+      this.searchInput.addEventListener('blur', () => {
+        this.saveSearchHistory(this.searchInput.value);
       });
     }
 
@@ -6506,6 +6533,40 @@ class LibraryController {
           const id = card.getAttribute('data-resource-id');
           if (id) this.openResourceModal(id);
         }
+      });
+    }
+
+    // Keyboard shortcuts for search
+    document.addEventListener('keydown', (e) => {
+      // "/" or Ctrl+K to focus search
+      if ((e.key === '/' && !e.ctrlKey && !e.metaKey && document.activeElement !== this.searchInput) ||
+          ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k')) {
+        if (this.searchInput) {
+          e.preventDefault();
+          this.searchInput.focus();
+          this.searchInput.select();
+        }
+      }
+      // Esc to clear search
+      if (e.key === 'Escape' && document.activeElement === this.searchInput) {
+        if (this.searchInput) {
+          this.searchInput.value = '';
+          this.searchInput.blur();
+        }
+        this.currentSearch = '';
+        if (this.searchClear) this.searchClear.style.display = 'none';
+        this.render();
+      }
+    });
+
+    // Search history
+    this.searchHistory = this.loadSearchHistory();
+    this.searchHistoryEl = document.getElementById('library-search-history');
+    if (this.searchInput) {
+      this.searchInput.addEventListener('focus', () => this.showSearchHistory());
+      this.searchInput.addEventListener('blur', () => {
+        // Delay to allow click on history item
+        setTimeout(() => this.hideSearchHistory(), 200);
       });
     }
 
@@ -6770,6 +6831,78 @@ class LibraryController {
     }
   }
 
+  // Highlight search terms in text (returns safe HTML)
+  loadSearchHistory() {
+    try {
+      const raw = localStorage.getItem('psios_library_search_history');
+      return raw ? JSON.parse(raw) : [];
+    } catch { return []; }
+  }
+
+  saveSearchHistory(term) {
+    term = (term || '').trim();
+    if (!term || term.length < 2) return;
+    let h = this.loadSearchHistory().filter(t => t.toLowerCase() !== term.toLowerCase());
+    h.unshift(term);
+    h = h.slice(0, 10);
+    try { localStorage.setItem('psios_library_search_history', JSON.stringify(h)); } catch {}
+    this.searchHistory = h;
+  }
+
+  showSearchHistory() {
+    if (!this.searchHistoryEl) return;
+    const h = this.loadSearchHistory();
+    if (h.length === 0 || (this.searchInput && this.searchInput.value.trim())) {
+      this.searchHistoryEl.style.display = 'none';
+      return;
+    }
+    this.searchHistoryEl.innerHTML = h.map(t => `<button type="button" class="lib-search-history-item" data-term="${this.escapeHtml(t)}">${this.escapeHtml(t)}</button>`).join('');
+    this.searchHistoryEl.style.display = 'block';
+    this.searchHistoryEl.querySelectorAll('.lib-search-history-item').forEach(btn => {
+      btn.addEventListener('mousedown', (e) => {
+        e.preventDefault();
+        const term = btn.getAttribute('data-term');
+        if (this.searchInput) {
+          this.searchInput.value = term;
+          this.currentSearch = term.trim().toLowerCase();
+          if (this.searchClear) this.searchClear.style.display = 'block';
+          this.render();
+          this.hideSearchHistory();
+        }
+      });
+    });
+  }
+
+  hideSearchHistory() {
+    if (this.searchHistoryEl) this.searchHistoryEl.style.display = 'none';
+  }
+
+  highlightText(text) {
+    if (!text || !this.currentSearch) return this.escapeHtml(text);
+    const terms = this.currentSearch.trim().toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').split(/\\s+/).filter(Boolean);
+    if (terms.length === 0) return this.escapeHtml(text);
+    // Build accent-insensitive regex
+    const accentMap = { a: '[a\u00e1\u00e0\u00e2\u00e4\u00e3]', e: '[e\u00e9\u00e8\u00ea\u00eb]', i: '[i\u00ed\u00ec\u00ee\u00ef]', o: '[o\u00f3\u00f2\u00f4\u00f6\u00f5]', u: '[u\u00fa\u00f9\u00fb\u00fc]', n: '[n\u00f1]', c: '[c\u00e7]' };
+    const buildPattern = (term) => {
+      return term.split('').map(ch => {
+        const lower = ch.toLowerCase();
+        if (accentMap[lower]) return accentMap[lower];
+        return ch.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&');
+      }).join('');
+    };
+    const patterns = terms.map(buildPattern);
+    const re = new RegExp('(' + patterns.join('|') + ')', 'gi');
+    return this.escapeHtml(text).replace(re, '<mark class="lib-search-highlight">$1</mark>');
+  }
+
+  escapeHtml(text) {
+    return String(text == null ? '' : text)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
   render() {
     if (!this.cardsGrid) return;
 
@@ -6835,12 +6968,45 @@ class LibraryController {
 
       if (!this.currentSearch) return true;
       const normSearch = normalizeStr(this.currentSearch);
-      return (item._searchHaystack || '').includes(normSearch);
+      const terms = normSearch.split(/\\s+/).filter(Boolean);
+      if (terms.length === 0) return true;
+      // Multi-word AND: every term must appear somewhere in the haystack
+      const hay = item._searchHaystack || '';
+      // Exact match first
+      if (terms.every(t => hay.includes(t))) return true;
+      // Fuzzy fallback: allow 1 edit distance for terms >= 4 chars
+      return terms.every(t => {
+        if (t.length < 4) return hay.includes(t);
+        // Check if any word in haystack is within edit distance 1
+        const words = hay.split(/\\s+/);
+        return words.some(w => levenshtein(w, t) <= 1) || hay.includes(t);
+      });
     });
 
     // Alphabetical Sorting Application
     const sortedList = [...filtered];
-    if (this.currentSort === 'asc') {
+    if (this.currentSearch && this.currentSort === 'none') {
+      // Sort by relevance when searching (without explicit sort)
+      const normSearch = normalizeStr(this.currentSearch);
+      const terms = normSearch.split(/\\s+/).filter(Boolean);
+      const score = (item) => {
+        const t = normalizeStr(item.title || '');
+        const a = normalizeStr(item.author || '');
+        const topics = normalizeStr((item.topics || []).join(' '));
+        const hay = item._searchHaystack || '';
+        let s = 0;
+        for (const term of terms) {
+          if (t.includes(term)) s += 10;
+          if (a.includes(term)) s += 5;
+          if (topics.includes(term)) s += 3;
+          if (hay.includes(term)) s += 1;
+        }
+        // Bonus for exact full match in title
+        if (t.includes(normSearch)) s += 20;
+        return s;
+      };
+      sortedList.sort((a, b) => score(b) - score(a) || a.title.localeCompare(b.title, 'es', { sensitivity: 'base', numeric: true }));
+    } else if (this.currentSort === 'asc') {
       sortedList.sort((a, b) => a.title.localeCompare(b.title, 'es', { sensitivity: 'base', numeric: true }));
     } else if (this.currentSort === 'desc') {
       sortedList.sort((a, b) => b.title.localeCompare(a.title, 'es', { sensitivity: 'base', numeric: true }));
@@ -6857,7 +7023,7 @@ class LibraryController {
         <div style="grid-column: 1 / -1; padding: 3rem 1.5rem; text-align: center; background: rgba(255,255,255,0.7); border-radius: 20px; border: 1px dashed rgba(0,0,0,0.1);">
           <span style="font-size: 2.2rem; display: block; margin-bottom: 0.75rem;">🔍</span>
           <strong style="font-size: 1.1rem; color: var(--text-primary); display: block; margin-bottom: 0.35rem;">No se encontraron libros</strong>
-          <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0 0 1rem 0;">No hay resultados para "${this.currentSearch}". Intenta con Capponi, Belloch, APIR, Psicopatología o Semiología.</p>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0 0 1rem 0;">No hay resultados para "${this.currentSearch}".\n          <p style="font-size: 0.8rem; color: var(--text-tertiary); margin: 0 0 1rem 0;">Sugerencias: prueba con t�rminos como <em>depresi�n</em>, <em>memoria</em>, <em>ansiedad</em>, <em>neuropsicolog�a</em>, <em>desarrollo</em>, <em>evaluaci�n</em> o <em>PHQ-9</em>.</p> Intenta con Capponi, Belloch, APIR, Psicopatología o Semiología.</p>
           <button type="button" class="btn-row-action" id="btn-empty-clear-search">Limpiar Búsqueda</button>
         </div>
       `;
@@ -6917,8 +7083,8 @@ class LibraryController {
               </div>
               <span class="lib-card-code">${item.code}</span>
             </div>
-            <h3 class="lib-card-title">${item.title}</h3>
-            <p class="lib-card-author">${item.author}</p>
+            <h3 class="lib-card-title">${this.highlightText(item.title)}</h3>
+            <p class="lib-card-author">${this.highlightText(item.author)}</p>
             ${item.academicAffiliation ? `<p class="lib-card-affiliation">${item.academicAffiliation}</p>` : ''}
             ${item.isClinicalEntity && item.summary.includes('\n') 
               ? `<div class="lib-card-specs-box">${item.summary.split('\n').map(line => {
@@ -6930,7 +7096,7 @@ class LibraryController {
                   }
                   return `<div class="lib-card-spec-line">${line}</div>`;
                 }).join('')}</div>` 
-              : `<p class="lib-card-desc">${item.summary}</p>`}
+              : `<p class="lib-card-desc">${this.highlightText(item.summary)}</p>`}
             ${topicsBadgesHtml}
           </div>
           <div class="lib-card-footer">
