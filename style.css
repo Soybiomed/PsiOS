@@ -11815,3 +11815,290 @@ th,
   box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.7), 0 4px 14px rgba(15, 23, 42, 0.06);
 }
 
+
+/* ==========================================================================
+   PsiOS · Tests digitales (digital-test-engine.js)
+   Tema blanco clínico, liquid glass y acentos azul/verde.
+   ========================================================================== */
+.psios-digital-test {
+  margin-top: 1.1rem;
+  padding: 1.1rem;
+  border: 1px solid rgba(37, 99, 235, 0.18);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(18px) saturate(170%);
+  -webkit-backdrop-filter: blur(18px) saturate(170%);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.8), 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.psios-dt-hero {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid rgba(37, 99, 235, 0.14);
+}
+
+.psios-dt-hero-main { flex: 1 1 320px; min-width: 0; }
+.psios-dt-badge {
+  display: inline-block;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+  background: rgba(37, 99, 235, 0.1);
+  color: #1d4ed8;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+}
+.psios-dt-hero h3 {
+  margin: 0.4rem 0 0.15rem;
+  font-size: 1.05rem;
+  line-height: 1.3;
+  color: var(--text-primary, #1e293b);
+}
+.psios-dt-author { margin: 0; font-size: 0.74rem; color: var(--text-tertiary, #64748b); font-weight: 600; }
+.psios-dt-summary { margin: 0.45rem 0 0; font-size: 0.8rem; line-height: 1.5; color: var(--text-secondary, #475569); }
+.psios-dt-instructions {
+  margin: 0.5rem 0 0;
+  padding: 0.55rem 0.7rem;
+  border-left: 3px solid #3b82f6;
+  border-radius: 0 10px 10px 0;
+  background: rgba(59, 130, 246, 0.06);
+  font-size: 0.76rem;
+  line-height: 1.45;
+  color: var(--text-secondary, #475569);
+}
+.psios-dt-hero-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  min-width: 150px;
+}
+.psios-dt-hero-meta > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.35rem 0.55rem;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.7);
+  font-size: 0.68rem;
+}
+.psios-dt-hero-meta span { color: var(--text-tertiary, #64748b); font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; }
+.psios-dt-hero-meta strong { color: var(--text-primary, #1e293b); text-align: right; }
+
+.psios-dt-patient {
+  margin-top: 0.9rem;
+  padding: 0.75rem 0.85rem;
+  border: 1px dashed rgba(37, 99, 235, 0.25);
+  border-radius: 13px;
+  background: rgba(37, 99, 235, 0.035);
+}
+.psios-dt-patient-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #1d4ed8;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.55rem;
+}
+.psios-dt-progress {
+  padding: 0.15rem 0.5rem;
+  border-radius: 9999px;
+  background: rgba(148, 163, 184, 0.16);
+  color: #475569;
+  font-size: 0.64rem;
+  text-transform: none;
+  letter-spacing: 0;
+}
+.psios-dt-progress.complete { background: rgba(16, 185, 129, 0.16); color: #047857; }
+.psios-dt-patient-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 0.55rem;
+}
+.psios-dt-patient-field { display: flex; flex-direction: column; gap: 0.2rem; font-size: 0.68rem; font-weight: 700; color: var(--text-secondary, #475569); }
+.psios-dt-patient-field input {
+  width: 100%;
+  padding: 0.45rem 0.55rem;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.42);
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 0.78rem;
+  font-family: inherit;
+}
+.psios-dt-patient-field input:focus,
+.psios-dt-input:focus { outline: 2px solid rgba(37, 99, 235, 0.35); outline-offset: 1px; border-color: #3b82f6; }
+
+.psios-dt-form { margin-top: 0.4rem; }
+.psios-dt-section {
+  margin: 0.95rem 0 0;
+  padding: 0.8rem 0.85rem 0.55rem;
+  border: 1px solid rgba(37, 99, 235, 0.13);
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.55);
+}
+.psios-dt-section legend {
+  padding: 0 0.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+.psios-dt-section-title { font-size: 0.84rem; font-weight: 800; color: #1d4ed8; }
+.psios-dt-section legend small { font-size: 0.68rem; font-weight: 500; color: var(--text-tertiary, #64748b); }
+
+.psios-dt-item {
+  padding: 0.55rem 0;
+  border-bottom: 1px solid rgba(226, 232, 240, 0.85);
+}
+.psios-dt-item:last-child { border-bottom: none; }
+.psios-dt-item-label {
+  display: block;
+  margin: 0 0 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--text-primary, #1e293b);
+}
+.psios-dt-item--field { display: flex; flex-direction: column; gap: 0.25rem; }
+.psios-dt-input {
+  max-width: 260px;
+  padding: 0.4rem 0.5rem;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.42);
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 0.78rem;
+  font-family: inherit;
+}
+.psios-dt-unit { font-size: 0.66rem; color: var(--text-tertiary, #64748b); }
+
+.psios-dt-options { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.psios-dt-options--grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.psios-dt-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.34rem 0.55rem;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.9);
+  font-size: 0.72rem;
+  color: var(--text-secondary, #475569);
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+.psios-dt-options--grid .psios-dt-option { border-radius: 9px; }
+.psios-dt-option:hover { border-color: rgba(37, 99, 235, 0.45); background: rgba(37, 99, 235, 0.055); }
+.psios-dt-option:has(input:checked) {
+  border-color: #2563eb;
+  background: rgba(37, 99, 235, 0.12);
+  color: #1d4ed8;
+  font-weight: 700;
+  box-shadow: inset 0 0 0 1px rgba(37, 99, 235, 0.2);
+}
+.psios-dt-option input { accent-color: #2563eb; margin: 0; }
+
+.psios-dt-result-wrap { margin-top: 0.85rem; }
+.psios-dt-result {
+  display: flex;
+  gap: 0.85rem;
+  align-items: flex-start;
+  padding: 0.85rem 0.95rem;
+  border-radius: 13px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  background: rgba(148, 163, 184, 0.09);
+  font-size: 0.78rem;
+  color: var(--text-secondary, #475569);
+}
+.psios-dt-result--ok { border-color: rgba(16, 185, 129, 0.35); background: rgba(16, 185, 129, 0.09); }
+.psios-dt-result--alert { border-color: rgba(239, 68, 68, 0.4); background: rgba(239, 68, 68, 0.08); }
+.psios-dt-result--error { border-color: rgba(217, 119, 6, 0.4); background: rgba(245, 158, 11, 0.1); color: #92400e; font-weight: 600; }
+.psios-dt-result-empty { font-size: 0.76rem; color: var(--text-tertiary, #64748b); padding: 0.5rem 0.2rem; }
+.psios-dt-result-score {
+  font-size: 1.9rem;
+  font-weight: 800;
+  line-height: 1;
+  color: #0f172a;
+  min-width: 58px;
+  text-align: center;
+}
+.psios-dt-result-score small { font-size: 0.8rem; font-weight: 700; color: var(--text-tertiary, #64748b); }
+.psios-dt-result--ok .psios-dt-result-score { color: #047857; }
+.psios-dt-result--alert .psios-dt-result-score { color: #b91c1c; }
+.psios-dt-result-body strong { display: block; font-size: 0.84rem; color: var(--text-primary, #1e293b); margin-bottom: 0.15rem; }
+.psios-dt-result-body p { margin: 0; line-height: 1.45; }
+.psios-dt-breakdown { display: flex; flex-wrap: wrap; gap: 0.35rem 0.75rem; margin-top: 0.4rem; font-size: 0.7rem; }
+.psios-dt-breakdown strong { display: inline; font-size: inherit; }
+
+.psios-dt-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.85rem;
+}
+.psios-dt-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.55rem 0.85rem;
+  border-radius: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.42);
+  background: rgba(255, 255, 255, 0.92);
+  color: #334155;
+  font-size: 0.75rem;
+  font-weight: 700;
+  font-family: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+.psios-dt-btn:hover { border-color: rgba(37, 99, 235, 0.45); background: rgba(37, 99, 235, 0.06); color: #1d4ed8; }
+.psios-dt-btn.primary { background: #2563eb; border-color: #1d4ed8; color: #ffffff; }
+.psios-dt-btn.primary:hover { background: #1d4ed8; color: #ffffff; }
+
+.psios-dt-save-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+  padding-top: 0.65rem;
+  border-top: 1px dashed rgba(148, 163, 184, 0.4);
+}
+.psios-dt-save-row label { display: flex; flex-direction: column; gap: 0.2rem; font-size: 0.68rem; font-weight: 700; color: var(--text-secondary, #475569); min-width: 210px; }
+.psios-dt-patient-select {
+  padding: 0.45rem 0.5rem;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.42);
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 0.76rem;
+  font-family: inherit;
+}
+.psios-dt-disclaimer { margin: 0.7rem 0 0; font-size: 0.67rem; line-height: 1.45; color: #b45309; }
+
+.dark-theme .psios-digital-test { background: rgba(15, 23, 42, 0.72); border-color: rgba(148, 163, 184, 0.25); }
+.dark-theme .psios-dt-hero h3,
+.dark-theme .psios-dt-item-label,
+.dark-theme .psios-dt-result-body strong,
+.dark-theme .psios-dt-result-score { color: #e2e8f0; }
+.dark-theme .psios-dt-summary,
+.dark-theme .psios-dt-instructions,
+.dark-theme .psios-dt-result { color: #cbd5e1; }
+.dark-theme .psios-dt-patient,
+.dark-theme .psios-dt-section { background: rgba(30, 41, 59, 0.55); border-color: rgba(148, 163, 184, 0.2); }
+.dark-theme .psios-dt-hero-meta > div,
+.dark-theme .psios-dt-option,
+.dark-theme .psios-dt-btn,
+.dark-theme .psios-dt-patient-field input,
+.dark-theme .psios-dt-input,
+.dark-theme .psios-dt-patient-select { background: rgba(30, 41, 59, 0.85); color: #e2e8f0; border-color: rgba(148, 163, 184, 0.25); }
+.dark-theme .psios-dt-option:has(input:checked) { background: rgba(59, 130, 246, 0.25); color: #bfdbfe; }

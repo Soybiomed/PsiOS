@@ -8,6 +8,8 @@ import { getStoredFirebaseConfig, setStoredFirebaseConfig } from './firebase/fir
 import { patientCryptoService } from './patient-crypto-service.js';
 import { ADDITIONAL_CLINICAL_CATALOG, ADDITIONAL_DOCS_HTML, setupAdditionalModalListeners } from './clinical-concepts-data.js';
 import { injectAssessmentWidget } from './assessment-widgets.js';
+import { injectDigitalTest } from './digital-test-engine.js';
+import { buildClinicalTestCatalogEntries } from './clinical-tests-data.js';
 import { CLINICAL_PROBLEM_OPTIONS, CLINICAL_PROBLEM_DISCLAIMER } from './clinical-problems-data.js';
 
 
@@ -3163,7 +3165,11 @@ const LIBRARY_CATALOG = [
       'Dificultades del Aprendizaje y Lectoescritura',
       'Semiología del Esquema Corporal'
     ]
-  }
+  },
+  // Instrumentos y tests digitales extraídos de los manuales de la biblioteca.
+  // Cada entrada se acompaña de formulario virtual (digital-test-engine.js)
+  // y de su hoja PDF en /recursos/tests/.
+  ...buildClinicalTestCatalogEntries()
 ];
 
 LIBRARY_CATALOG.push(...ADDITIONAL_CLINICAL_CATALOG);
@@ -7319,6 +7325,11 @@ class LibraryController {
     // Widgets de evaluación puntuables (C-SSRS, Y-BOCS, MMSE, GCS, CAM, CAGE, LSAS, SAS/BARS, alfa de Cronbach)
     if (this.modalContent) {
       injectAssessmentWidget(item.id, this.modalContent, window.psiosClinic || this);
+    }
+
+    // Tests digitales con formulario propio, cálculo y PDF (PHQ-9, GAD-7, etc.)
+    if (this.modalContent && item.digitalTestId) {
+      injectDigitalTest(item.id, this.modalContent, window.psiosClinic || this);
     }
 
     // Listener universal para todos los botones de salto a libros con data-book-id
