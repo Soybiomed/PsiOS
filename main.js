@@ -6820,6 +6820,8 @@ class LibraryController {
         matchesCat = (item.areas || []).includes('PROCESOS PSICOLÓGICOS') || (item.categories || []).some(c => c.toLowerCase().includes('procesos'));
       } else if (this.currentCategory === 'evaluacion') {
         matchesCat = (item.areas || []).includes('EVALUACIÓN CLÍNICA') || (item.categories || []).some(c => c.toLowerCase().includes('evaluación'));
+      } else if (this.currentCategory === 'evaluacion-riesgo') {
+        matchesCat = (item.areas || []).includes('EVALUACIÓN DE RIESGO') || (item.categories || []).some(c => c.toLowerCase().includes('evaluación de riesgo')) || (item.categories || []).some(c => c.toLowerCase().includes('riesgo'));
       } else if (this.currentCategory === 'tests') {
         matchesCat = item.isTest || item.category === 'tests' || (item.areas || []).includes('PSICOMETRÍA') ||
           ['tests-psicologicos-anastasi-urbina', 'psicometria-teoria-medida-baremos',
