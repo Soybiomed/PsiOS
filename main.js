@@ -7039,7 +7039,28 @@ class LibraryController {
       return;
     }
 
-    this.cardsGrid.innerHTML = sortedList.map(item => {
+    // Dictionary-style definition for the top search result
+    let definitionHtml = '';
+    if (this.currentSearch && sortedList.length > 0) {
+      const topItem = sortedList[0];
+      const defText = topItem.summary || topItem.categoryLabel || '';
+      const areasText = (topItem.areas || []).slice(0, 4).join(' · ');
+      definitionHtml = `
+        <div class="lib-search-definition" style="grid-column: 1 / -1;">
+          <div class="lib-search-definition-head">
+            <span class="lib-search-definition-kicker">📖 Definición</span>
+            <span class="lib-search-definition-code">${this.escapeHtml(topItem.code || '')}</span>
+          </div>
+          <h3 class="lib-search-definition-title">${this.highlightText(topItem.title)}</h3>
+          ${topItem.author ? `<p class="lib-search-definition-author">${this.highlightText(topItem.author)}</p>` : ''}
+          ${topItem.categoryLabel ? `<span class="lib-search-definition-cat">${this.escapeHtml(topItem.categoryLabel)}</span>` : ''}
+          <p class="lib-search-definition-body">${this.highlightText(defText)}</p>
+          ${areasText ? `<div class="lib-search-definition-areas">${areasText.split(' · ').map(a => `<span>${this.escapeHtml(a)}</span>`).join('')}</div>` : ''}
+        </div>
+      `;
+    }
+
+    this.cardsGrid.innerHTML = definitionHtml + sortedList.map(item => {
       const hasCover = Boolean(item.coverImage || item.coverUrl);
       const resolvedCover = hasCover ? LibraryAssetResolver.resolveCoverUrl(item) : '';
       const coverThumbHtml = resolvedCover ? `
