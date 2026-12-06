@@ -2009,6 +2009,8 @@ export function buildClinicalTestCatalogEntries() {
     author: def.author,
     badge: def.badge,
     staticAsset: true,
+    cloudHosted: true,
+    pdfUrl: `https://pub-f80b9608d3c840b094f0f3ba5b2599b0.r2.dev/${def.pdfFile}`,
     areas: def.areas,
     academicAffiliation: def.academicAffiliation,
     summary: def.summary,
