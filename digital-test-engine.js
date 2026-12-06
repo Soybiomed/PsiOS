@@ -9,15 +9,6 @@
 
 import { getClinicalTestDef } from './clinical-tests-data.js';
 
-const ASSET_BASE = (() => {
-  try {
-    if (typeof import.meta !== 'undefined' && import.meta.env && import.meta.env.BASE_URL) {
-      return import.meta.env.BASE_URL.replace(/\/?$/, '/');
-    }
-  } catch { /* entorno sin bundler */ }
-  return './';
-})();
-
 const esc = (value) => String(value == null ? '' : value)
   .replace(/&/g, '&amp;')
   .replace(/</g, '&lt;')
@@ -179,67 +170,6 @@ function renderResult(def, result) {
     </div>`;
 }
 
-function buildPrintableHtml(def, values, result) {
-  const date = values.__date || new Date().toLocaleDateString('es-ES');
-  const rows = [];
-  (def.sections || []).forEach(section => {
-    rows.push(`<h3>${esc(section.title)}</h3>`);
-    if (section.instruction) rows.push(`<p class="muted">${esc(section.instruction)}</p>`);
-    section.items.forEach(item => {
-      const direct = values[item.id];
-      if (item.options && item.options.length) {
-        rows.push(`<div class="item"><div class="q">${esc(item.text)}</div><div class="opts">${item.options.map(o => `<span class="opt ${direct === o.value ? 'sel' : ''}">${direct === o.value ? '☒' : '☐'} ${esc(o.label)}</span>`).join('')}</div></div>`);
-      } else {
-        rows.push(`<div class="item"><div class="q">${esc(item.text)}</div><div class="blank">${esc(direct || '')}</div></div>`);
-      }
-    });
-  });
-  return `<!doctype html>
-<html lang="es"><head><meta charset="utf-8" /><title>${esc(def.title)} · PsiOS</title>
-<style>
-  @page { size: A4; margin: 14mm; }
-  * { box-sizing: border-box; }
-  body { font-family: "Segoe UI", Arial, sans-serif; color: #0f172a; font-size: 10.5pt; line-height: 1.45; }
-  header { border-bottom: 3px solid #2563eb; padding-bottom: 8px; margin-bottom: 12px; }
-  .kicker { color: #2563eb; font-weight: 800; letter-spacing: .08em; font-size: 8pt; text-transform: uppercase; }
-  h1 { font-size: 17pt; margin: 4px 0; }
-  h2 { font-size: 12pt; margin: 4px 0 0; color: #334155; font-weight: 600; }
-  h3 { font-size: 11pt; color: #1d4ed8; margin: 14px 0 5px; padding-bottom: 3px; border-bottom: 1px solid #dbeafe; }
-  .meta { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 16px; margin: 10px 0; font-size: 9.5pt; }
-  .meta div { border-bottom: 1px dotted #cbd5e1; padding: 3px 0; }
-  .muted { color: #64748b; font-size: 9pt; margin: 2px 0 6px; }
-  .item { margin: 5px 0 8px; page-break-inside: avoid; }
-  .q { font-weight: 600; margin-bottom: 3px; }
-  .opts { display: flex; flex-wrap: wrap; gap: 4px 12px; }
-  .opt { font-size: 9.5pt; }
-  .opt.sel { font-weight: 700; color: #1d4ed8; }
-  .blank { border-bottom: 1px solid #94a3b8; height: 18px; max-width: 240px; }
-  .result { margin-top: 12px; border: 1px solid #bfdbfe; background: #eff6ff; border-radius: 8px; padding: 10px; }
-  .result.alert { border-color: #fecaca; background: #fef2f2; }
-  .result strong { display: block; font-size: 11pt; }
-  footer { margin-top: 18px; padding-top: 8px; border-top: 1px solid #e2e8f0; font-size: 7.5pt; color: #64748b; }
-</style></head>
-<body>
-<header>
-  <div class="kicker">PsiOS · Instrumento de evaluación clínica</div>
-  <h1>${esc(def.title)}</h1>
-  <h2>${esc(def.author || '')} · ${esc(def.details?.edition || '')}</h2>
-</header>
-<div class="meta">
-  <div><strong>Nombre:</strong> ${esc(values.__name || '')}</div>
-  <div><strong>Edad / curso:</strong> ${esc(values.__age || '')}</div>
-  <div><strong>Fecha:</strong> ${esc(date)}</div>
-  <div><strong>Evaluador:</strong> ${esc(values.__examiner || '')}</div>
-</div>
-<p class="muted">${esc(def.instructions || '')}</p>
-${rows.join('\n')}
-<div class="result ${result?.alert ? 'alert' : ''}">
-  <strong>Resultado: ${esc(result?.total ?? '—')}${def.scoring?.max != null ? ' / ' + esc(def.scoring.max) : ''} · ${esc(result?.level || 'Sin calcular')}</strong>
-  <div>${esc(result?.text || '')}</div>
-</div>
-<footer>${esc(def.details?.scope || '')} ${esc(def.details?.clinicalGuidance || '')}<br/>Plantilla PsiOS de registro y cribado. No sustituye el manual original, los baremos locales ni el juicio clínico profesional.</footer>
-</body></html>`;
-}
 
 export function injectDigitalTest(idOrCatalogId, container, controller = null) {
   const def = getClinicalTestDef(idOrCatalogId);
@@ -267,8 +197,6 @@ export function injectDigitalTest(idOrCatalogId, container, controller = null) {
     </form>
     <div class="psios-dt-result-wrap">${renderResult(def, null)}</div>
     <div class="psios-dt-actions">
-      <button type="button" class="psios-dt-btn psios-dt-print">🖨 Imprimir / PDF</button>
-      <a class="psios-dt-btn" href="${esc(`${ASSET_BASE}recursos/tests/${def.pdfFile}`)}" download>⬇ PDF del test</a>
       <button type="button" class="psios-dt-btn psios-dt-clear">Limpiar</button>
       <button type="button" class="psios-dt-btn primary psios-dt-calc">Calcular resultado</button>
     </div>
@@ -350,22 +278,6 @@ export function injectDigitalTest(idOrCatalogId, container, controller = null) {
     lastResult = null;
     resultWrap.innerHTML = renderResult(def, null);
     refreshProgress();
-  });
-
-  root.querySelector('.psios-dt-print').addEventListener('click', () => {
-    if (!lastResult || lastResult.error) compute();
-    const values = { ...collectValues(form).values, ...getPatientValues() };
-    const html = buildPrintableHtml(def, values, lastResult);
-    const win = window.open('', '_blank', 'width=920,height=1200');
-    if (!win) {
-      resultWrap.innerHTML = '<div class="psios-dt-result psios-dt-result--error">El navegador bloqueó la ventana de impresión. Permita las ventanas emergentes para generar el PDF.</div>';
-      return;
-    }
-    win.document.open();
-    win.document.write(html);
-    win.document.close();
-    win.focus();
-    setTimeout(() => { try { win.print(); } catch { /* el usuario puede imprimir manualmente */ } }, 350);
   });
 
   root.querySelector('.psios-dt-save').addEventListener('click', () => {

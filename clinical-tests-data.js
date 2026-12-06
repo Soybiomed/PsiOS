@@ -2008,8 +2008,6 @@ export function buildClinicalTestCatalogEntries() {
     icon: def.icon,
     author: def.author,
     badge: def.badge,
-    pdfUrl: `${APP_BASE}recursos/tests/${def.pdfFile}`,
-    localPdfUrl: `${APP_BASE}recursos/tests/${def.pdfFile}`,
     staticAsset: true,
     areas: def.areas,
     academicAffiliation: def.academicAffiliation,
