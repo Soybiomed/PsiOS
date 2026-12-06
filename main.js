@@ -10,6 +10,7 @@ import { ADDITIONAL_CLINICAL_CATALOG, ADDITIONAL_DOCS_HTML, setupAdditionalModal
 import { injectAssessmentWidget } from './assessment-widgets.js';
 import { injectDigitalTest } from './digital-test-engine.js';
 import { buildClinicalTestCatalogEntries } from './clinical-tests-data.js';
+import { getDictionaryDefinition } from './clinical-dictionary.js';
 import { CLINICAL_PROBLEM_OPTIONS, CLINICAL_PROBLEM_DISCLAIMER } from './clinical-problems-data.js';
 
 
@@ -7039,25 +7040,51 @@ class LibraryController {
       return;
     }
 
-    // Dictionary-style definition for the top search result
+    // Dictionary-style definition for the search term
     let definitionHtml = '';
-    if (this.currentSearch && sortedList.length > 0) {
-      const topItem = sortedList[0];
-      const defText = topItem.summary || topItem.categoryLabel || '';
-      const areasText = (topItem.areas || []).slice(0, 4).join(' · ');
-      definitionHtml = `
-        <div class="lib-search-definition" style="grid-column: 1 / -1;">
-          <div class="lib-search-definition-head">
-            <span class="lib-search-definition-kicker">📖 Definición</span>
-            <span class="lib-search-definition-code">${this.escapeHtml(topItem.code || '')}</span>
+    if (this.currentSearch) {
+      const dictEntry = getDictionaryDefinition(this.currentSearch);
+      if (dictEntry) {
+        const sensesHtml = (dictEntry.senses || []).map(s => `
+          <div class="lib-search-def-sense">
+            <span class="lib-search-def-sense-ctx">${this.escapeHtml(s.context)}</span>
+            <p>${this.escapeHtml(s.text)}</p>
           </div>
-          <h3 class="lib-search-definition-title">${this.highlightText(topItem.title)}</h3>
-          ${topItem.author ? `<p class="lib-search-definition-author">${this.highlightText(topItem.author)}</p>` : ''}
-          ${topItem.categoryLabel ? `<span class="lib-search-definition-cat">${this.escapeHtml(topItem.categoryLabel)}</span>` : ''}
-          <p class="lib-search-definition-body">${this.highlightText(defText)}</p>
-          ${areasText ? `<div class="lib-search-definition-areas">${areasText.split(' · ').map(a => `<span>${this.escapeHtml(a)}</span>`).join('')}</div>` : ''}
-        </div>
-      `;
+        `).join('');
+        const relatedHtml = (dictEntry.related || []).length > 0
+          ? `<div class="lib-search-def-related"><span class="lib-search-def-related-label">Términos relacionados:</span> ${dictEntry.related.map(r => `<span class="lib-search-def-tag">${this.escapeHtml(r)}</span>`).join('')}</div>`
+          : '';
+        definitionHtml = `
+          <div class="lib-search-definition" style="grid-column: 1 / -1;">
+            <div class="lib-search-definition-head">
+              <span class="lib-search-definition-kicker">📖 Diccionario</span>
+              <span class="lib-search-definition-code">${this.escapeHtml(dictEntry.term)}</span>
+            </div>
+            <h3 class="lib-search-definition-title">${this.escapeHtml(dictEntry.term)}</h3>
+            <p class="lib-search-definition-body">${this.escapeHtml(dictEntry.definition)}</p>
+            ${sensesHtml ? `<div class="lib-search-def-senses">${sensesHtml}</div>` : ''}
+            ${relatedHtml}
+          </div>
+        `;
+      } else if (sortedList.length > 0) {
+        // Fallback: show top result summary as before
+        const topItem = sortedList[0];
+        const defText = topItem.summary || topItem.categoryLabel || '';
+        const areasText = (topItem.areas || []).slice(0, 4).join(' · ');
+        definitionHtml = `
+          <div class="lib-search-definition" style="grid-column: 1 / -1;">
+            <div class="lib-search-definition-head">
+              <span class="lib-search-definition-kicker">📖 Definición</span>
+              <span class="lib-search-definition-code">${this.escapeHtml(topItem.code || '')}</span>
+            </div>
+            <h3 class="lib-search-definition-title">${this.highlightText(topItem.title)}</h3>
+            ${topItem.author ? `<p class="lib-search-definition-author">${this.highlightText(topItem.author)}</p>` : ''}
+            ${topItem.categoryLabel ? `<span class="lib-search-definition-cat">${this.escapeHtml(topItem.categoryLabel)}</span>` : ''}
+            <p class="lib-search-definition-body">${this.highlightText(defText)}</p>
+            ${areasText ? `<div class="lib-search-definition-areas">${areasText.split(' · ').map(a => `<span>${this.escapeHtml(a)}</span>`).join('')}</div>` : ''}
+          </div>
+        `;
+      }
     }
 
     this.cardsGrid.innerHTML = definitionHtml + sortedList.map(item => {

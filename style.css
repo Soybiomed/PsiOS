@@ -12313,3 +12313,88 @@ th,
 .dark-theme .lib-search-definition-areas span {
   background: rgba(255, 255, 255, 0.06);
 }
+
+/* === Dictionary senses & related === */
+.lib-search-def-senses {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.dark-theme .lib-search-def-senses {
+  border-top-color: rgba(255, 255, 255, 0.08);
+}
+
+.lib-search-def-sense {
+  margin-bottom: 0.6rem;
+}
+
+.lib-search-def-sense:last-child {
+  margin-bottom: 0;
+}
+
+.lib-search-def-sense-ctx {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #2563eb;
+  background: rgba(59, 130, 246, 0.1);
+  padding: 0.15rem 0.5rem;
+  border-radius: 6px;
+  margin-bottom: 0.25rem;
+  letter-spacing: 0.03em;
+}
+
+.dark-theme .lib-search-def-sense-ctx {
+  color: #60a5fa;
+  background: rgba(96, 165, 250, 0.15);
+}
+
+.lib-search-def-sense p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin: 0.2rem 0 0 0;
+}
+
+.lib-search-def-related {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  font-size: 0.8rem;
+}
+
+.dark-theme .lib-search-def-related {
+  border-top-color: rgba(255, 255, 255, 0.08);
+}
+
+.lib-search-def-related-label {
+  color: var(--text-tertiary);
+  font-weight: 600;
+  margin-right: 0.4rem;
+}
+
+.lib-search-def-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  color: #2563eb;
+  background: rgba(59, 130, 246, 0.08);
+  padding: 0.15rem 0.5rem;
+  border-radius: 6px;
+  margin: 0.15rem 0.2rem;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.lib-search-def-tag:hover {
+  background: rgba(59, 130, 246, 0.18);
+}
+
+.dark-theme .lib-search-def-tag {
+  color: #60a5fa;
+  background: rgba(96, 165, 250, 0.12);
+}
+
+.dark-theme .lib-search-def-tag:hover {
+  background: rgba(96, 165, 250, 0.22);
+}
